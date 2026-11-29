@@ -1,7 +1,178 @@
 {
-  "updated_at": "2026-11-28T04:39:10Z",
-  "count": 38,
+  "updated_at": "2026-11-29T03:44:25Z",
+  "count": 47,
   "items": [
+    {
+      "id": "a8ed389cf242",
+      "title": "Unkernel: Real Linux Kernel Compiled to WebAssembly",
+      "url": "https://unkernel.dev",
+      "source": "HN",
+      "category": "Repo/Code",
+      "score": 9,
+      "stars_or_votes": 580,
+      "summary_vi": "Dự án biên dịch nhân Linux nguyên bản sang WebAssembly, cho phép chạy cả hệ điều hành Linux trực tiếp trong trình duyệt hoặc runtime Wasm. Giải pháp mở ra khả năng chạy sandbox phân lập bảo mật cực cao mà không cần đến máy ảo nặng nề.",
+      "use_case_vi": "Xây dựng môi trường sandbox an toàn để chạy thử code người dùng hoặc tạo nền tảng học lệnh shell tương tác trên web.",
+      "tags": [
+        "WebAssembly",
+        "Linux",
+        "Sandbox"
+      ],
+      "published_at": "2026-11-28T03:19:20Z",
+      "fetched_at": "2026-11-29T03:35:07Z",
+      "is_curated": true
+    },
+    {
+      "id": "82d791fb8b44",
+      "title": "Does Task Framing Change How Claude Code Works?",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "source": "HN",
+      "category": "AI Skills",
+      "score": 8,
+      "stars_or_votes": 935,
+      "summary_vi": "Nghiên cứu thực nghiệm chỉ ra cách đặt ngữ cảnh và cấu trúc câu lệnh (framing) ảnh hưởng trực tiếp đến hành vi của Claude Code. Việc tinh chỉnh sắc thái mô tả nhiệm vụ có thể hạn chế tình trạng mô hình tự ý từ chối tác vụ hoặc phá vỡ cấu trúc code ban đầu.",
+      "use_case_vi": "Áp dụng để tối ưu system prompt và prompt giao việc cho AI coding agent, giúp code sinh ra nhất quán và ít lỗi hồi quy hơn.",
+      "tags": [
+        "Claude",
+        "AI Agent",
+        "Prompting"
+      ],
+      "published_at": "2026-11-28T10:37:40Z",
+      "fetched_at": "2026-11-29T03:35:07Z",
+      "is_curated": true
+    },
+    {
+      "id": "8a952e6dea4c",
+      "title": "Google DeepCrossAttention: 3x Faster Residual Connections",
+      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "source": "HN",
+      "category": "AI Skills",
+      "score": 8,
+      "stars_or_votes": 601,
+      "summary_vi": "Google Research giới thiệu DeepCrossAttention nhằm tái cấu trúc các kết nối residual trong mô hình Transformer, giúp tăng tốc độ xử lý lên đến 3 lần. Kỹ thuật này duy trì chất lượng mô hình tương đương nhưng giảm đáng kể chi phí tính toán khi inference.",
+      "use_case_vi": "Tham khảo để thử nghiệm và tối ưu hóa kiến trúc mạng nơ-ron sâu trong các dự án phát triển mô hình AI nội bộ.",
+      "tags": [
+        "Transformer",
+        "Deep Learning",
+        "Optimization"
+      ],
+      "published_at": "2026-11-27T23:06:29Z",
+      "fetched_at": "2026-11-29T03:35:07Z",
+      "is_curated": true
+    },
+    {
+      "id": "699839fb3828",
+      "title": "Malicious GGUF Models on Hugging Face",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "source": "HN",
+      "category": "Mẹo & Thủ thuật",
+      "score": 8,
+      "stars_or_votes": 279,
+      "summary_vi": "Cảnh báo bảo mật phân tích phương thức tin tặc chèn mã độc vào các tệp mô hình định dạng GGUF trên Hugging Face nhằm tấn công máy người dùng. Đây là bài học thực tế về rủi ro chuỗi cung ứng mở trong làn sóng chạy mô hình AI cục bộ.",
+      "use_case_vi": "Thiết lập quy trình quét mã độc và kiểm tra hash trước khi tải hay thực thi bất kỳ checkpoint GGUF nào từ cộng đồng.",
+      "tags": [
+        "Security",
+        "LLM",
+        "GGUF"
+      ],
+      "published_at": "2026-11-28T11:57:04Z",
+      "fetched_at": "2026-11-29T03:35:07Z",
+      "is_curated": true
+    },
+    {
+      "id": "52409ab3a7e2",
+      "title": "Zero Repeat Regressions: 4-Layer Verification Stack",
+      "url": "https://dev.to/gde/zero-repeat-regressions-the-golden-metric-the-future-of-agentic-trust-4857",
+      "source": "Dev.to",
+      "category": "Mẹo & Thủ thuật",
+      "score": 8,
+      "stars_or_votes": 17,
+      "summary_vi": "Đúc kết từ 375 ticket thực tế để đề xuất kiến trúc kiểm thử 4 lớp nhằm ngăn chặn triệt để lỗi hồi quy do AI agent gây ra. Bài viết cung cấp số liệu thực nghiệm chứng minh rằng chi phí sửa lỗi của code sinh bởi AI sẽ tăng vọt nếu không có rào chắn xác thực chặt chẽ.",
+      "use_case_vi": "Thiết kế pipeline xác thực đa tầng trong hệ thống CI nhằm kiểm soát chất lượng code sinh ra từ các công cụ lập trình tự động.",
+      "tags": [
+        "Software Engineering",
+        "AI Agent",
+        "QA"
+      ],
+      "published_at": "2026-11-27T16:31:24Z",
+      "fetched_at": "2026-11-29T03:35:07Z",
+      "is_curated": true
+    },
+    {
+      "id": "034619f24017",
+      "title": "The Wisp Family: Sub-30ms Local Code-Autocomplete",
+      "url": "https://dev.to/philipjohnbasile/building-the-wisp-family-local-sub-30ms-code-autocomplete-models-trained-on-one-mac-4718",
+      "source": "Dev.to",
+      "category": "Repo/Code",
+      "score": 8,
+      "stars_or_votes": 5,
+      "summary_vi": "Bộ mô hình mã nguồn mở gọn nhẹ chuyên biệt cho tính năng tự động hoàn thành code với độ trễ dưới 30ms, được huấn luyện hoàn toàn trên một chiếc Mac. Dự án tách riêng tác vụ autocomplete khỏi mô hình chat cồng kềnh, tối ưu hóa tốc độ gõ phím mượt mà.",
+      "use_case_vi": "Cài đặt làm backend gợi ý code offline cho VS Code hoặc Neovim mà không cần gửi dữ liệu nội bộ lên cloud.",
+      "tags": [
+        "Local AI",
+        "Open Source",
+        "Code Completion"
+      ],
+      "published_at": "2026-11-27T21:15:26Z",
+      "fetched_at": "2026-11-29T03:35:07Z",
+      "is_curated": true
+    },
+    {
+      "id": "e9d4642a1f7c",
+      "title": "Code-driven AI Illustrations over Image Generators",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "RSS",
+      "category": "Mẹo & Thủ thuật",
+      "score": 8,
+      "stars_or_votes": 0,
+      "summary_vi": "Phân tích xu hướng dùng LLM sinh mã vector (SVG/HTML/Canvas) thay vì dùng các mô hình tạo ảnh chuyên dụng như Midjourney. Hình minh họa dạng code nhẹ hơn, có thể chỉnh sửa trực tiếp, dễ nhúng vào web và biểu đạt logic kỹ thuật chính xác hơn ảnh raster.",
+      "use_case_vi": "Yêu cầu LLM tạo trực tiếp sơ đồ kiến trúc hệ thống hoặc icon tùy biến dưới dạng mã SVG để gắn vào tài liệu kỹ thuật.",
+      "tags": [
+        "SVG",
+        "LLM",
+        "Web Design"
+      ],
+      "published_at": "2026-11-28T17:45:40Z",
+      "fetched_at": "2026-11-29T03:35:07Z",
+      "is_curated": true
+    },
+    {
+      "id": "4a02dc9a26fc",
+      "title": "Plant a Bug: Mutation Testing cho AI Agent",
+      "url": "https://dev.to/copyleftdev/before-you-trust-the-canary-plant-a-bug-1k5a",
+      "source": "Dev.to",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 21,
+      "summary_vi": "Bài viết hướng dẫn kỹ thuật kiểm thử canary cho hệ thống AI bằng cách chủ động cấy lỗi (mutation testing) vào codebase. Cách tiếp cận này giúp xác thực xem quy trình review và kiểm thử tự động của agent có thực sự nhạy bén hay chỉ thông qua hình thức.",
+      "use_case_vi": "Tích hợp kịch bản cấy lỗi giả vào test suite để đánh giá độ tin cậy của AI code reviewer trước khi cho phép auto-merge.",
+      "tags": [
+        "Testing",
+        "AI Agent",
+        "Rust"
+      ],
+      "published_at": "2026-11-26T18:02:26Z",
+      "fetched_at": "2026-11-29T03:35:07Z",
+      "is_curated": true
+    },
+    {
+      "id": "1b065a41eeab",
+      "title": "Tối ưu chi phí và phạm vi quét cho AI Agent",
+      "url": "https://dev.to/heinrichneb/five-ai-agents-one-simple-job-400000-tokens-i-had-forgotten-one-line-47of",
+      "source": "Dev.to",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 14,
+      "summary_vi": "Bài viết chia sẻ bài học thực chiến khi một lỗi cấu hình nhỏ khiến 5 AI agent quét toàn bộ repository và ngốn 400.000 token không cần thiết. Tác giả đưa ra giải pháp giới hạn phạm vi quét tệp và phân tầng tác vụ cho đúng mô hình giá rẻ.",
+      "use_case_vi": "Áp dụng bộ lọc đường dẫn và thiết lập hạn mức token khi tích hợp agent tự động vào quy trình rà soát code CI/CD.",
+      "tags": [
+        "AI Agent",
+        "Cost Optimization",
+        "DevOps"
+      ],
+      "published_at": "2026-11-27T15:00:00Z",
+      "fetched_at": "2026-11-29T03:35:07Z",
+      "is_curated": true
+    },
     {
       "id": "aebfbe56731b",
       "title": "AI made self-hosting fun again",
