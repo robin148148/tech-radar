@@ -1,7 +1,64 @@
 {
-  "updated_at": "2026-12-01T00:38:46Z",
-  "count": 47,
+  "updated_at": "2026-12-01T11:40:17Z",
+  "count": 50,
   "items": [
+    {
+      "id": "b321d228efd2",
+      "title": "gstack: Bộ kỹ năng và guardrail an toàn cho Claude Code",
+      "url": "https://github.com/garrytan/gstack",
+      "source": "GitHub",
+      "category": "AI Skills",
+      "score": 8,
+      "stars_or_votes": 143150,
+      "summary_vi": "Bộ công cụ mở rộng dành cho Claude Code và các coding agent, giúp tự động hóa quá trình review, chạy QA và chặn các lệnh hệ thống có tính phá hoại. Dự án giải quyết triệt để rủi ro mất an toàn khi lập trình tự động bằng cách yêu cầu agent đính kèm đầy đủ bằng chứng kiểm thử trước khi tạo PR.",
+      "use_case_vi": "Tích hợp vào terminal làm chốt chặn an toàn khi giao cho AI agent tự động viết code, chạy test và tạo pull request.",
+      "tags": [
+        "Claude Code",
+        "AI Agent",
+        "Code Review"
+      ],
+      "published_at": "2026-12-01T11:36:09Z",
+      "fetched_at": "2026-12-01T11:36:32Z",
+      "is_curated": true
+    },
+    {
+      "id": "8b0f25ed99f8",
+      "title": "Truy vết và khắc phục hiện tượng thắt cổ chai TCP ẩn trong Linux Kernel",
+      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+      "source": "HN",
+      "category": "Mẹo & Thủ thuật",
+      "score": 8,
+      "stars_or_votes": 387,
+      "summary_vi": "Case study chuyên sâu từ đội ngũ CDN77 chia sẻ quá trình debug lỗi tụt băng thông bất thường trên Nginx và phát hiện cơ chế bóp nghẽn TCP tiềm ẩn trong Linux kernel. Bài viết trình bày chi tiết cách vận dụng ftrace và eBPF để chẩn đoán chính xác tầng mạng sâu trong hệ điều hành.",
+      "use_case_vi": "Cẩm nang quý giá cho DevOps và SRE khi tối ưu hiệu năng mạng tải cao và khắc phục tình trạng suy giảm throughput khó hiểu trên máy chủ Linux.",
+      "tags": [
+        "Linux Kernel",
+        "TCP/IP",
+        "Nginx"
+      ],
+      "published_at": "2026-11-30T13:15:32Z",
+      "fetched_at": "2026-12-01T11:36:32Z",
+      "is_curated": true
+    },
+    {
+      "id": "f745f2a26f19",
+      "title": "Pre-Inference Guardrails: Phòng chống rò rỉ PII và Prompt Injection cho LLM",
+      "url": "https://dev.to/gde/pre-inference-guardrails-prompt-dlp-stopping-pii-secrets-prompt-injection-before-your-llm-8g9",
+      "source": "Dev.to",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 6,
+      "summary_vi": "Giải pháp xây dựng tầng bảo vệ DLP tiền suy luận với độ trễ cực thấp nhằm phát hiện và ngăn chặn dữ liệu nhạy cảm trước khi gửi tới LLM. Hệ thống cung cấp các bộ quét tự động giúp chống lộ lọt thông tin định danh cá nhân (PII), API secret và vô hiệu hóa các kỹ thuật prompt injection.",
+      "use_case_vi": "Triển khai làm middleware tại API Gateway để kiểm duyệt prompt người dùng trong các ứng dụng AI doanh nghiệp trước khi gọi mô hình bên ngoài.",
+      "tags": [
+        "LLM Security",
+        "Prompt Injection",
+        "Data Privacy"
+      ],
+      "published_at": "2026-12-01T09:42:23Z",
+      "fetched_at": "2026-12-01T11:36:32Z",
+      "is_curated": true
+    },
     {
       "id": "26de699d3e5c",
       "title": "Archify - Agent Skill tạo sơ đồ kiến trúc tự động",

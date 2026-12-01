@@ -1,279 +1,70 @@
 {
-  "updated_at": "2026-12-01T00:38:46Z",
-  "count": 14,
+  "updated_at": "2026-12-01T11:40:17Z",
+  "count": 3,
   "is_curated": true,
   "source_stats": {
     "GitHub": 51,
     "Reddit": 0,
     "HN": 25,
-    "Dev.to": 20,
+    "Dev.to": 21,
     "RSS": 12
   },
   "items": [
     {
-      "id": "26de699d3e5c",
-      "title": "Archify - Agent Skill tạo sơ đồ kiến trúc tự động",
-      "url": "https://github.com/tt-a1i/archify",
+      "id": "b321d228efd2",
+      "title": "gstack: Bộ kỹ năng và guardrail an toàn cho Claude Code",
+      "url": "https://github.com/garrytan/gstack",
       "source": "GitHub",
       "category": "AI Skills",
-      "score": 9,
-      "stars_or_votes": 101811,
-      "summary_vi": "Bộ kỹ năng dành cho các AI Agent như Claude Code, Cursor và Codex giúp chuyển đổi ý tưởng hoặc mã nguồn thành sơ đồ tương tác. Công cụ hỗ trợ 10 dạng sơ đồ, phân tích chẩn đoán kiến trúc và tự động giải thích các thay đổi trong Pull Request.",
-      "use_case_vi": "Tích hợp vào quy trình làm việc với AI Agent để tự động vẽ sơ đồ hệ thống và làm tài liệu minh họa khi mở PR.",
-      "tags": [
-        "ai-agent",
-        "architecture",
-        "diagram"
-      ],
-      "published_at": "2026-11-30T16:44:32Z",
-      "fetched_at": "2026-12-01T00:36:46Z",
-      "is_curated": true
-    },
-    {
-      "id": "0e6c655e9757",
-      "title": "AI Renamer - CLI đổi tên file tự động bằng LLM cục bộ",
-      "url": "https://github.com/ozgrozer/ai-renamer",
-      "source": "GitHub",
-      "category": "Repo/Code",
       "score": 8,
-      "stars_or_votes": 2135,
-      "summary_vi": "Công cụ dòng lệnh Node.js khai thác sức mạnh của mô hình AI cục bộ chạy qua Ollama hoặc LM Studio để đọc nội dung file và đặt lại tên chuẩn xác. Nó xử lý hiệu quả nhiều định dạng từ hình ảnh, tài liệu văn bản đến mã nguồn.",
-      "use_case_vi": "Tự động hóa việc phân loại và đổi tên hàng loạt file tài liệu, ảnh chụp màn hình trong máy tính cá nhân.",
+      "stars_or_votes": 143150,
+      "summary_vi": "Bộ công cụ mở rộng dành cho Claude Code và các coding agent, giúp tự động hóa quá trình review, chạy QA và chặn các lệnh hệ thống có tính phá hoại. Dự án giải quyết triệt để rủi ro mất an toàn khi lập trình tự động bằng cách yêu cầu agent đính kèm đầy đủ bằng chứng kiểm thử trước khi tạo PR.",
+      "use_case_vi": "Tích hợp vào terminal làm chốt chặn an toàn khi giao cho AI agent tự động viết code, chạy test và tạo pull request.",
       "tags": [
-        "cli",
-        "ollama",
-        "automation"
+        "Claude Code",
+        "AI Agent",
+        "Code Review"
       ],
-      "published_at": "2026-11-29T15:07:10Z",
-      "fetched_at": "2026-12-01T00:36:46Z",
+      "published_at": "2026-12-01T11:36:09Z",
+      "fetched_at": "2026-12-01T11:36:32Z",
       "is_curated": true
     },
     {
-      "id": "d4afb9e7ceab",
-      "title": "Nvdriver - Driver GPU Nvidia mã nguồn mở viết bằng Rust",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "source": "HN",
-      "category": "Repo/Code",
-      "score": 8,
-      "stars_or_votes": 778,
-      "summary_vi": "Dự án driver Linux kernel dành cho GPU Nvidia được phát triển từ đầu hoàn toàn bằng ngôn ngữ Rust. Giải pháp này nhằm nâng cao tính an toàn bộ nhớ và cung cấp sự lựa chọn thay thế mã nguồn mở cho driver chính thức từ hãng.",
-      "use_case_vi": "Nghiên cứu kiến trúc driver hệ thống mã nguồn mở bằng Rust hoặc thử nghiệm trên các máy trạm Linux.",
-      "tags": [
-        "rust",
-        "linux-kernel",
-        "nvidia"
-      ],
-      "published_at": "2026-11-30T12:24:47Z",
-      "fetched_at": "2026-12-01T00:36:46Z",
-      "is_curated": true
-    },
-    {
-      "id": "ad568bb67879",
-      "title": "Roc 0.1.0 - Ngôn ngữ lập trình chức năng chú trọng hiệu năng",
-      "url": "https://rtfeldman.com/roc-0.1.0",
-      "source": "HN",
-      "category": "Repo/Code",
-      "score": 8,
-      "stars_or_votes": 432,
-      "summary_vi": "Phiên bản chính thức đầu tiên của Roc, ngôn ngữ lập trình theo phong cách functional programming hướng tới tốc độ thực thi cao và trải nghiệm developer tối ưu. Roc được thiết kế để dễ học hơn Elm và dễ dàng tích hợp với C hoặc Rust.",
-      "use_case_vi": "Sử dụng để phát triển các công cụ dòng lệnh hoặc ứng dụng WebAssembly cần độ tin cậy tuyệt đối về mặt kiểu dữ liệu.",
-      "tags": [
-        "roc",
-        "functional-programming",
-        "compiler"
-      ],
-      "published_at": "2026-11-30T12:15:41Z",
-      "fetched_at": "2026-12-01T00:36:46Z",
-      "is_curated": true
-    },
-    {
-      "id": "e9ee4dff204a",
-      "title": "Xây dựng hạ tầng phần mềm tự quản lý (Self-hosted Software Factory)",
-      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "id": "8b0f25ed99f8",
+      "title": "Truy vết và khắc phục hiện tượng thắt cổ chai TCP ẩn trong Linux Kernel",
+      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
       "source": "HN",
       "category": "Mẹo & Thủ thuật",
       "score": 8,
-      "stars_or_votes": 318,
-      "summary_vi": "Bài viết hướng dẫn chi tiết cách thiết lập môi trường phát triển phần mềm self-hosted đầy đủ từ quản lý mã nguồn đến CI/CD. Giải pháp giúp các đội ngũ kỹ thuật làm chủ hạ tầng và giảm sự phụ thuộc vào dịch vụ SaaS đắt đỏ.",
-      "use_case_vi": "Tham khảo để tự dựng hệ thống CI/CD và DevSecOps nội bộ nhằm bảo mật dữ liệu nguồn và tối ưu chi phí.",
+      "stars_or_votes": 387,
+      "summary_vi": "Case study chuyên sâu từ đội ngũ CDN77 chia sẻ quá trình debug lỗi tụt băng thông bất thường trên Nginx và phát hiện cơ chế bóp nghẽn TCP tiềm ẩn trong Linux kernel. Bài viết trình bày chi tiết cách vận dụng ftrace và eBPF để chẩn đoán chính xác tầng mạng sâu trong hệ điều hành.",
+      "use_case_vi": "Cẩm nang quý giá cho DevOps và SRE khi tối ưu hiệu năng mạng tải cao và khắc phục tình trạng suy giảm throughput khó hiểu trên máy chủ Linux.",
       "tags": [
-        "self-hosted",
-        "devops",
-        "ci-cd"
+        "Linux Kernel",
+        "TCP/IP",
+        "Nginx"
       ],
-      "published_at": "2026-11-29T23:36:19Z",
-      "fetched_at": "2026-12-01T00:36:46Z",
+      "published_at": "2026-11-30T13:15:32Z",
+      "fetched_at": "2026-12-01T11:36:32Z",
       "is_curated": true
     },
     {
-      "id": "2da20487b672",
-      "title": "WebMCP Demo - Tích hợp giao thức MCP vào trình duyệt Chrome",
-      "url": "https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e",
+      "id": "f745f2a26f19",
+      "title": "Pre-Inference Guardrails: Phòng chống rò rỉ PII và Prompt Injection cho LLM",
+      "url": "https://dev.to/gde/pre-inference-guardrails-prompt-dlp-stopping-pii-secrets-prompt-injection-before-your-llm-8g9",
       "source": "Dev.to",
       "category": "AI Skills",
-      "score": 8,
-      "stars_or_votes": 19,
-      "summary_vi": "Bản triển khai tối giản chuẩn WebMCP trên Chrome, hỗ trợ khai báo các tool có kiểu dữ liệu rõ ràng để AI Agent tương tác. Dự án cho phép chạy kiểm thử headless hiệu quả mà không phụ thuộc vào API key phía backend.",
-      "use_case_vi": "Xây dựng các Chrome Extension thông minh cho phép AI tự động thực hiện thao tác trên giao diện web.",
-      "tags": [
-        "webmcp",
-        "chrome-extension",
-        "ai-agent"
-      ],
-      "published_at": "2026-11-29T23:45:29Z",
-      "fetched_at": "2026-12-01T00:36:46Z",
-      "is_curated": true
-    },
-    {
-      "id": "266867034fbf",
-      "title": "Thiết kế MCP Tool tối ưu cho giao tiếp với LLM",
-      "url": "https://dev.to/shubham399/your-mcp-tool-is-an-api-for-an-unreliable-caller-i54",
-      "source": "Dev.to",
-      "category": "Mẹo & Thủ thuật",
-      "score": 8,
-      "stars_or_votes": 13,
-      "summary_vi": "Tổng hợp các nguyên tắc thiết kế API cho Model Context Protocol (MCP) khi xem LLM là một đối tượng gọi hàm không ổn định. Việc chia nhỏ chức năng và cung cấp mã lỗi rõ ràng giúp tăng tỷ lệ gọi tool chính xác của mô hình.",
-      "use_case_vi": "Áp dụng chuẩn hóa giao diện API khi viết các MCP Server kết nối cơ sở dữ liệu cho AI Agent.",
-      "tags": [
-        "mcp",
-        "ai-tools",
-        "api-design"
-      ],
-      "published_at": "2026-11-28T16:47:07Z",
-      "fetched_at": "2026-12-01T00:36:46Z",
-      "is_curated": true
-    },
-    {
-      "id": "0a71232de406",
-      "title": "Athena v1.4.0 - Thẩm định và rollback an toàn cho mã nguồn AI sinh",
-      "url": "https://dev.to/aaryanrwt/your-git-diff-says-it-is-safe-why-i-built-athena-v140-to-check-the-callers-verify-ai-edits-and-50o0",
-      "source": "Dev.to",
-      "category": "Repo/Code",
-      "score": 8,
-      "stars_or_votes": 9,
-      "summary_vi": "Công cụ dòng lệnh mã nguồn mở giúp phân tích tác động của các đoạn code do AI tạo ra đối với toàn bộ dự án. Athena tự động kiểm tra liên kết hàm và hỗ trợ khôi phục mã nguồn chính xác từng bit khi phát hiện lỗi phát sinh.",
-      "use_case_vi": "Cài đặt vào Git hooks hoặc CI pipeline để đảm bảo an toàn tuyệt đối khi cho phép AI sửa đổi code base.",
-      "tags": [
-        "python",
-        "ai-verification",
-        "git"
-      ],
-      "published_at": "2026-11-30T06:00:50Z",
-      "fetched_at": "2026-12-01T00:36:46Z",
-      "is_curated": true
-    },
-    {
-      "id": "0ba6f78d2408",
-      "title": "Bài học thực chiến khi để AI Agent vận hành môi trường Production",
-      "url": "https://dev.to/rajan_nishad/i-let-ai-agents-run-my-production-site-for-6-months-heres-everything-they-broke-1mdh",
-      "source": "Dev.to",
-      "category": "Mẹo & Thủ thuật",
-      "score": 8,
-      "stars_or_votes": 8,
-      "summary_vi": "Tổng kết trải nghiệm thực tế sau 6 tháng trao quyền quản trị hệ thống production cho AI Agent. Tác giả chỉ ra các điểm yếu nguy hiểm của Agent khi đối mặt với sự cố hạ tầng bất ngờ và các tình huống ngoại lệ.",
-      "use_case_vi": "Rút kinh nghiệm để thiết lập rào cản kiểm soát (guardrails) và hạn chế quyền hạn thích hợp cho AI trong hệ thống.",
-      "tags": [
-        "ai-agents",
-        "production",
-        "post-mortem"
-      ],
-      "published_at": "2026-11-30T05:44:30Z",
-      "fetched_at": "2026-12-01T00:36:46Z",
-      "is_curated": true
-    },
-    {
-      "id": "6f1aaf4eda79",
-      "title": "Kiến trúc tách biệt bộ não (Brain) và thực thi (Hands) cho AI Agent",
-      "url": "https://dev.to/googlecloud/should-you-split-your-agents-brain-from-its-hands-293d",
-      "source": "Dev.to",
-      "category": "Mẹo & Thủ thuật",
-      "score": 8,
-      "stars_or_votes": 8,
-      "summary_vi": "Hướng dẫn từ Google Cloud về việc phân tách mô hình LLM đóng vai trò ra quyết định khỏi môi trường thực thi công cụ nhằm đảm bảo an toàn. Bài viết phân tích các đánh đổi về độ trễ, quản lý trạng thái và chi phí vận hành.",
-      "use_case_vi": "Xây dựng hạ tầng AI Agent bảo mật bằng cách cô lập môi trường thực thi lệnh trong sandbox riêng biệt.",
-      "tags": [
-        "ai-architecture",
-        "agents",
-        "security"
-      ],
-      "published_at": "2026-11-30T13:26:12Z",
-      "fetched_at": "2026-12-01T00:36:46Z",
-      "is_curated": true
-    },
-    {
-      "id": "d62724b66bea",
-      "title": "Mô hình Multi-Agent trong GitHub Copilot Code Review",
-      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
-      "source": "RSS",
-      "category": "Mẹo & Thủ thuật",
-      "score": 8,
-      "stars_or_votes": 0,
-      "summary_vi": "Bài viết kỹ thuật từ GitHub chia sẻ cách kết hợp nhiều AI Agent độc lập để rà soát mã nguồn hiệu quả hơn. Kiến trúc phân vai này giúp phát hiện nhiều lỗi tiềm ẩn hơn đồng thời giảm thiểu tối đa các cảnh báo sai gây nhiễu.",
-      "use_case_vi": "Học hỏi thiết kế hệ thống multi-agent để nâng cấp quy trình kiểm tra mã nguồn tự động trong dự án.",
-      "tags": [
-        "github-copilot",
-        "code-review",
-        "ai-agents"
-      ],
-      "published_at": "2026-11-30T17:30:00Z",
-      "fetched_at": "2026-12-01T00:36:46Z",
-      "is_curated": true
-    },
-    {
-      "id": "ce12b66dab9f",
-      "title": "Ringwright - Công cụ chỉnh sửa mô hình 3D bằng JSON hỗ trợ AI",
-      "url": "https://dev.to/copyleftdev/what-would-you-make-if-adjusting-a-3d-part-were-easier-1hcl",
-      "source": "Dev.to",
-      "category": "Repo/Code",
       "score": 7,
-      "stars_or_votes": 11,
-      "summary_vi": "Dự án mã nguồn mở viết bằng Rust hỗ trợ chỉnh sửa và kiểm tra các chi tiết 3D CAD thông qua cấu trúc dữ liệu JSON. Công cụ cho phép kết nối phần mềm CAD với các trợ lý AI để tự động hóa việc dựng mô hình.",
-      "use_case_vi": "Tích hợp vào các luồng công việc tự động hóa thiết kế 3D hoặc kết hợp AI để sinh file CAD từ văn bản.",
+      "stars_or_votes": 6,
+      "summary_vi": "Giải pháp xây dựng tầng bảo vệ DLP tiền suy luận với độ trễ cực thấp nhằm phát hiện và ngăn chặn dữ liệu nhạy cảm trước khi gửi tới LLM. Hệ thống cung cấp các bộ quét tự động giúp chống lộ lọt thông tin định danh cá nhân (PII), API secret và vô hiệu hóa các kỹ thuật prompt injection.",
+      "use_case_vi": "Triển khai làm middleware tại API Gateway để kiểm duyệt prompt người dùng trong các ứng dụng AI doanh nghiệp trước khi gọi mô hình bên ngoài.",
       "tags": [
-        "rust",
-        "cad",
-        "3d-modeling"
+        "LLM Security",
+        "Prompt Injection",
+        "Data Privacy"
       ],
-      "published_at": "2026-11-29T19:55:57Z",
-      "fetched_at": "2026-12-01T00:36:46Z",
-      "is_curated": true
-    },
-    {
-      "id": "7480ce7c5e93",
-      "title": "Khắc phục lỗi ảo giác bộ nhớ trong AI Agent",
-      "url": "https://dev.to/kidkender/your-agent-remembers-things-that-never-happened-53bg",
-      "source": "Dev.to",
-      "category": "Mẹo & Thủ thuật",
-      "score": 7,
-      "stars_or_votes": 9,
-      "summary_vi": "Bài viết phân tích nguyên nhân khiến AI Agent lưu trữ sai ngữ cảnh khi tương tác với CLI do sự lệch pha giữa output thực tế và bộ phân tích dữ liệu. Tác giả đưa ra giải pháp kỹ thuật nhằm kiểm soát và dọn dẹp ngữ cảnh chuẩn xác.",
-      "use_case_vi": "Áp dụng cơ chế xác thực output khi xây dựng Agent tự động hóa các tác vụ quản trị hệ thống phức tạp.",
-      "tags": [
-        "ai-agent",
-        "llm",
-        "debugging"
-      ],
-      "published_at": "2026-11-30T03:25:28Z",
-      "fetched_at": "2026-12-01T00:36:46Z",
-      "is_curated": true
-    },
-    {
-      "id": "dfe6a727ca34",
-      "title": "Xu hướng báo cáo lỗ hổng bảo mật riêng tư trên GitHub",
-      "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
-      "source": "RSS",
-      "category": "Mẹo & Thủ thuật",
-      "score": 7,
-      "stars_or_votes": 0,
-      "summary_vi": "Phân tích dữ liệu thực tế từ GitHub Security Lab về việc gia tăng áp dụng tính năng Private Vulnerability Reporting trong các dự án mã nguồn mở. Bài viết cung cấp góc nhìn về thời gian phản hồi và quy trình công bố sự cố an toàn.",
-      "use_case_vi": "Thiết lập quy trình tiếp nhận và xử lý sự cố bảo mật an toàn cho các kho chứa mã nguồn của doanh nghiệp.",
-      "tags": [
-        "security",
-        "github",
-        "vulnerability"
-      ],
-      "published_at": "2026-11-30T16:00:00Z",
-      "fetched_at": "2026-12-01T00:36:46Z",
+      "published_at": "2026-12-01T09:42:23Z",
+      "fetched_at": "2026-12-01T11:36:32Z",
       "is_curated": true
     }
   ]
