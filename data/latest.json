@@ -1,442 +1,280 @@
 {
-  "updated_at": "2026-11-30T04:00:54Z",
-  "count": 24,
-  "is_curated": false,
+  "updated_at": "2026-12-01T00:38:46Z",
+  "count": 14,
+  "is_curated": true,
   "source_stats": {
     "GitHub": 51,
     "Reddit": 0,
     "HN": 25,
-    "Dev.to": 12,
+    "Dev.to": 20,
     "RSS": 12
   },
   "items": [
     {
-      "id": "e15c08bd7150",
-      "title": "kaitranntt/ccs",
-      "url": "https://github.com/kaitranntt/ccs",
+      "id": "26de699d3e5c",
+      "title": "Archify - Agent Skill tạo sơ đồ kiến trúc tự động",
+      "url": "https://github.com/tt-a1i/archify",
       "source": "GitHub",
       "category": "AI Skills",
       "score": 9,
-      "stars_or_votes": 2909,
-      "summary_vi": "[Chế độ lọc thô - chưa qua Gemini AI] Switch between Claude accounts, Gemini, Copilot, OpenRouter (300+ models) via CLIProxyAPI OAuth proxy. Visual dashboard, remote proxy support, WebSearch fallback. Zero-config to production-ready.",
-      "use_case_vi": "Kết hợp vào quy trình làm việc với AI Agent hoặc MCP để tự động hóa các tác vụ lặp lại.",
+      "stars_or_votes": 101811,
+      "summary_vi": "Bộ kỹ năng dành cho các AI Agent như Claude Code, Cursor và Codex giúp chuyển đổi ý tưởng hoặc mã nguồn thành sơ đồ tương tác. Công cụ hỗ trợ 10 dạng sơ đồ, phân tích chẩn đoán kiến trúc và tự động giải thích các thay đổi trong Pull Request.",
+      "use_case_vi": "Tích hợp vào quy trình làm việc với AI Agent để tự động vẽ sơ đồ hệ thống và làm tài liệu minh họa khi mở PR.",
       "tags": [
-        "cli-tool",
-        "TypeScript",
-        "ai-gateway"
+        "ai-agent",
+        "architecture",
+        "diagram"
       ],
-      "published_at": "2026-11-27T05:37:20Z",
-      "fetched_at": "2026-11-30T04:00:42Z",
-      "is_curated": false
+      "published_at": "2026-11-30T16:44:32Z",
+      "fetched_at": "2026-12-01T00:36:46Z",
+      "is_curated": true
     },
     {
-      "id": "d15ea2d466c5",
-      "title": "Why I can't sell you a €1 email inbox",
-      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "id": "0e6c655e9757",
+      "title": "AI Renamer - CLI đổi tên file tự động bằng LLM cục bộ",
+      "url": "https://github.com/ozgrozer/ai-renamer",
+      "source": "GitHub",
+      "category": "Repo/Code",
+      "score": 8,
+      "stars_or_votes": 2135,
+      "summary_vi": "Công cụ dòng lệnh Node.js khai thác sức mạnh của mô hình AI cục bộ chạy qua Ollama hoặc LM Studio để đọc nội dung file và đặt lại tên chuẩn xác. Nó xử lý hiệu quả nhiều định dạng từ hình ảnh, tài liệu văn bản đến mã nguồn.",
+      "use_case_vi": "Tự động hóa việc phân loại và đổi tên hàng loạt file tài liệu, ảnh chụp màn hình trong máy tính cá nhân.",
+      "tags": [
+        "cli",
+        "ollama",
+        "automation"
+      ],
+      "published_at": "2026-11-29T15:07:10Z",
+      "fetched_at": "2026-12-01T00:36:46Z",
+      "is_curated": true
+    },
+    {
+      "id": "d4afb9e7ceab",
+      "title": "Nvdriver - Driver GPU Nvidia mã nguồn mở viết bằng Rust",
+      "url": "https://github.com/QuixiAI/nvdriver",
       "source": "HN",
-      "category": "Mẹo & Thủ thuật",
-      "score": 9,
-      "stars_or_votes": 714,
-      "summary_vi": "[Chế độ lọc thô - chưa qua Gemini AI] Hacker News story with 714 points and 328 comments.",
-      "use_case_vi": "Áp dụng ngay các bước hướng dẫn trong bài để tối ưu quy trình làm việc và hiệu suất kỹ thuật.",
+      "category": "Repo/Code",
+      "score": 8,
+      "stars_or_votes": 778,
+      "summary_vi": "Dự án driver Linux kernel dành cho GPU Nvidia được phát triển từ đầu hoàn toàn bằng ngôn ngữ Rust. Giải pháp này nhằm nâng cao tính an toàn bộ nhớ và cung cấp sự lựa chọn thay thế mã nguồn mở cho driver chính thức từ hãng.",
+      "use_case_vi": "Nghiên cứu kiến trúc driver hệ thống mã nguồn mở bằng Rust hoặc thử nghiệm trên các máy trạm Linux.",
       "tags": [
-        "hackernews"
+        "rust",
+        "linux-kernel",
+        "nvidia"
       ],
-      "published_at": "2026-11-29T18:35:02Z",
-      "fetched_at": "2026-11-30T04:00:42Z",
-      "is_curated": false
+      "published_at": "2026-11-30T12:24:47Z",
+      "fetched_at": "2026-12-01T00:36:46Z",
+      "is_curated": true
     },
     {
-      "id": "5e3b6c9f20fc",
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "id": "ad568bb67879",
+      "title": "Roc 0.1.0 - Ngôn ngữ lập trình chức năng chú trọng hiệu năng",
+      "url": "https://rtfeldman.com/roc-0.1.0",
       "source": "HN",
-      "category": "AI Skills",
-      "score": 9,
-      "stars_or_votes": 618,
-      "summary_vi": "[Chế độ lọc thô - chưa qua Gemini AI] Hacker News story with 618 points and 299 comments.",
-      "use_case_vi": "Kết hợp vào quy trình làm việc với AI Agent hoặc MCP để tự động hóa các tác vụ lặp lại.",
+      "category": "Repo/Code",
+      "score": 8,
+      "stars_or_votes": 432,
+      "summary_vi": "Phiên bản chính thức đầu tiên của Roc, ngôn ngữ lập trình theo phong cách functional programming hướng tới tốc độ thực thi cao và trải nghiệm developer tối ưu. Roc được thiết kế để dễ học hơn Elm và dễ dàng tích hợp với C hoặc Rust.",
+      "use_case_vi": "Sử dụng để phát triển các công cụ dòng lệnh hoặc ứng dụng WebAssembly cần độ tin cậy tuyệt đối về mặt kiểu dữ liệu.",
       "tags": [
-        "hackernews"
+        "roc",
+        "functional-programming",
+        "compiler"
       ],
-      "published_at": "2026-11-29T10:46:31Z",
-      "fetched_at": "2026-11-30T04:00:42Z",
-      "is_curated": false
+      "published_at": "2026-11-30T12:15:41Z",
+      "fetched_at": "2026-12-01T00:36:46Z",
+      "is_curated": true
     },
     {
-      "id": "4950e643e6de",
-      "title": "Google account banned due to Gemini usage?",
-      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
-      "source": "HN",
-      "category": "AI Skills",
-      "score": 9,
-      "stars_or_votes": 562,
-      "summary_vi": "[Chế độ lọc thô - chưa qua Gemini AI] Hacker News story with 562 points and 365 comments.",
-      "use_case_vi": "Kết hợp vào quy trình làm việc với AI Agent hoặc MCP để tự động hóa các tác vụ lặp lại.",
-      "tags": [
-        "hackernews"
-      ],
-      "published_at": "2026-11-29T14:01:07Z",
-      "fetched_at": "2026-11-30T04:00:42Z",
-      "is_curated": false
-    },
-    {
-      "id": "495c1e50cf81",
-      "title": "The importance of understanding what is going on",
-      "url": "https://blog.jsbarretto.com/post/understanding",
-      "source": "HN",
-      "category": "Mẹo & Thủ thuật",
-      "score": 9,
-      "stars_or_votes": 534,
-      "summary_vi": "[Chế độ lọc thô - chưa qua Gemini AI] Hacker News story with 534 points and 403 comments.",
-      "use_case_vi": "Áp dụng ngay các bước hướng dẫn trong bài để tối ưu quy trình làm việc và hiệu suất kỹ thuật.",
-      "tags": [
-        "hackernews"
-      ],
-      "published_at": "2026-11-28T21:41:36Z",
-      "fetched_at": "2026-11-30T04:00:42Z",
-      "is_curated": false
-    },
-    {
-      "id": "71b0aa64fcdb",
-      "title": "Attention Kmart shoppers – music played over the store PA",
-      "url": "https://www.attentionshoppers.net/",
-      "source": "HN",
-      "category": "Mẹo & Thủ thuật",
-      "score": 9,
-      "stars_or_votes": 509,
-      "summary_vi": "[Chế độ lọc thô - chưa qua Gemini AI] Hacker News story with 509 points and 153 comments.",
-      "use_case_vi": "Áp dụng ngay các bước hướng dẫn trong bài để tối ưu quy trình làm việc và hiệu suất kỹ thuật.",
-      "tags": [
-        "hackernews"
-      ],
-      "published_at": "2026-11-29T02:24:23Z",
-      "fetched_at": "2026-11-30T04:00:42Z",
-      "is_curated": false
-    },
-    {
-      "id": "b230248e743d",
-      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+      "id": "e9ee4dff204a",
+      "title": "Xây dựng hạ tầng phần mềm tự quản lý (Self-hosted Software Factory)",
+      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
       "source": "HN",
       "category": "Mẹo & Thủ thuật",
       "score": 8,
-      "stars_or_votes": 440,
-      "summary_vi": "[Chế độ lọc thô - chưa qua Gemini AI] Hacker News story with 440 points and 426 comments.",
-      "use_case_vi": "Áp dụng ngay các bước hướng dẫn trong bài để tối ưu quy trình làm việc và hiệu suất kỹ thuật.",
+      "stars_or_votes": 318,
+      "summary_vi": "Bài viết hướng dẫn chi tiết cách thiết lập môi trường phát triển phần mềm self-hosted đầy đủ từ quản lý mã nguồn đến CI/CD. Giải pháp giúp các đội ngũ kỹ thuật làm chủ hạ tầng và giảm sự phụ thuộc vào dịch vụ SaaS đắt đỏ.",
+      "use_case_vi": "Tham khảo để tự dựng hệ thống CI/CD và DevSecOps nội bộ nhằm bảo mật dữ liệu nguồn và tối ưu chi phí.",
       "tags": [
-        "hackernews"
+        "self-hosted",
+        "devops",
+        "ci-cd"
       ],
-      "published_at": "2026-11-29T08:41:43Z",
-      "fetched_at": "2026-11-30T04:00:42Z",
-      "is_curated": false
+      "published_at": "2026-11-29T23:36:19Z",
+      "fetched_at": "2026-12-01T00:36:46Z",
+      "is_curated": true
     },
     {
-      "id": "d05b9d32e592",
-      "title": "Your family should have a shared two-factor authentication code",
-      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
-      "source": "HN",
-      "category": "Mẹo & Thủ thuật",
-      "score": 8,
-      "stars_or_votes": 360,
-      "summary_vi": "[Chế độ lọc thô - chưa qua Gemini AI] Hacker News story with 360 points and 124 comments.",
-      "use_case_vi": "Áp dụng ngay các bước hướng dẫn trong bài để tối ưu quy trình làm việc và hiệu suất kỹ thuật.",
-      "tags": [
-        "hackernews"
-      ],
-      "published_at": "2026-11-29T13:02:00Z",
-      "fetched_at": "2026-11-30T04:00:42Z",
-      "is_curated": false
-    },
-    {
-      "id": "6cba07629a46",
-      "title": "Banned from Google?",
-      "url": "https://bannedfromgoogle.com/",
-      "source": "HN",
-      "category": "Mẹo & Thủ thuật",
-      "score": 8,
-      "stars_or_votes": 355,
-      "summary_vi": "[Chế độ lọc thô - chưa qua Gemini AI] Hacker News story with 355 points and 160 comments.",
-      "use_case_vi": "Áp dụng ngay các bước hướng dẫn trong bài để tối ưu quy trình làm việc và hiệu suất kỹ thuật.",
-      "tags": [
-        "hackernews"
-      ],
-      "published_at": "2026-11-29T23:02:27Z",
-      "fetched_at": "2026-11-30T04:00:42Z",
-      "is_curated": false
-    },
-    {
-      "id": "5c96c2cd7ab8",
-      "title": "If you want failover to work well, use it often",
-      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-      "source": "HN",
-      "category": "Mẹo & Thủ thuật",
-      "score": 8,
-      "stars_or_votes": 327,
-      "summary_vi": "[Chế độ lọc thô - chưa qua Gemini AI] Hacker News story with 327 points and 85 comments.",
-      "use_case_vi": "Áp dụng ngay các bước hướng dẫn trong bài để tối ưu quy trình làm việc và hiệu suất kỹ thuật.",
-      "tags": [
-        "hackernews"
-      ],
-      "published_at": "2026-11-29T17:02:54Z",
-      "fetched_at": "2026-11-30T04:00:42Z",
-      "is_curated": false
-    },
-    {
-      "id": "b58470888b50",
-      "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-      "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-      "source": "HN",
-      "category": "Mẹo & Thủ thuật",
-      "score": 8,
-      "stars_or_votes": 317,
-      "summary_vi": "[Chế độ lọc thô - chưa qua Gemini AI] Hacker News story with 317 points and 85 comments.",
-      "use_case_vi": "Áp dụng ngay các bước hướng dẫn trong bài để tối ưu quy trình làm việc và hiệu suất kỹ thuật.",
-      "tags": [
-        "hackernews"
-      ],
-      "published_at": "2026-11-29T16:24:27Z",
-      "fetched_at": "2026-11-30T04:00:42Z",
-      "is_curated": false
-    },
-    {
-      "id": "090d8ba26feb",
-      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-      "source": "HN",
-      "category": "Mẹo & Thủ thuật",
-      "score": 8,
-      "stars_or_votes": 300,
-      "summary_vi": "[Chế độ lọc thô - chưa qua Gemini AI] Hacker News story with 300 points and 247 comments.",
-      "use_case_vi": "Áp dụng ngay các bước hướng dẫn trong bài để tối ưu quy trình làm việc và hiệu suất kỹ thuật.",
-      "tags": [
-        "hackernews"
-      ],
-      "published_at": "2026-11-29T19:54:02Z",
-      "fetched_at": "2026-11-30T04:00:42Z",
-      "is_curated": false
-    },
-    {
-      "id": "228896019251",
-      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-      "url": "https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3",
-      "source": "HN",
-      "category": "Mẹo & Thủ thuật",
-      "score": 8,
-      "stars_or_votes": 285,
-      "summary_vi": "[Chế độ lọc thô - chưa qua Gemini AI] Hacker News story with 285 points and 179 comments.",
-      "use_case_vi": "Áp dụng ngay các bước hướng dẫn trong bài để tối ưu quy trình làm việc và hiệu suất kỹ thuật.",
-      "tags": [
-        "hackernews"
-      ],
-      "published_at": "2026-11-29T21:46:02Z",
-      "fetched_at": "2026-11-30T04:00:42Z",
-      "is_curated": false
-    },
-    {
-      "id": "e39e47d51b64",
-      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
-      "source": "HN",
-      "category": "Mẹo & Thủ thuật",
-      "score": 8,
-      "stars_or_votes": 269,
-      "summary_vi": "[Chế độ lọc thô - chưa qua Gemini AI] Hacker News story with 269 points and 124 comments.",
-      "use_case_vi": "Áp dụng ngay các bước hướng dẫn trong bài để tối ưu quy trình làm việc và hiệu suất kỹ thuật.",
-      "tags": [
-        "hackernews"
-      ],
-      "published_at": "2026-11-29T01:14:32Z",
-      "fetched_at": "2026-11-30T04:00:42Z",
-      "is_curated": false
-    },
-    {
-      "id": "c91abd1b36ac",
-      "title": "Computer Disease (2020)",
-      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-      "source": "HN",
-      "category": "Mẹo & Thủ thuật",
-      "score": 8,
-      "stars_or_votes": 261,
-      "summary_vi": "[Chế độ lọc thô - chưa qua Gemini AI] Hacker News story with 261 points and 113 comments.",
-      "use_case_vi": "Áp dụng ngay các bước hướng dẫn trong bài để tối ưu quy trình làm việc và hiệu suất kỹ thuật.",
-      "tags": [
-        "hackernews"
-      ],
-      "published_at": "2026-11-28T17:12:25Z",
-      "fetched_at": "2026-11-30T04:00:42Z",
-      "is_curated": false
-    },
-    {
-      "id": "64baf8cf999d",
-      "title": "🍲 Welcome to the OSS Potluck Party! 🎉",
-      "url": "https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl",
-      "source": "Dev.to",
-      "category": "Mẹo & Thủ thuật",
-      "score": 8,
-      "stars_or_votes": 71,
-      "summary_vi": "[Chế độ lọc thô - chưa qua Gemini AI] Hoi hoi! 👋 It's event week at Necoz, so we're taking a little break from our usual weekly news....",
-      "use_case_vi": "Áp dụng ngay các bước hướng dẫn trong bài để tối ưu quy trình làm việc và hiệu suất kỹ thuật.",
-      "tags": [
-        "opensource",
-        "discuss",
-        "watercooler"
-      ],
-      "published_at": "2026-11-29T13:42:07Z",
-      "fetched_at": "2026-11-30T04:00:42Z",
-      "is_curated": false
-    },
-    {
-      "id": "39bf0f9a7144",
-      "title": "Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them)",
-      "url": "https://dev.to/debashish_ghosal/rules-my-agent-actually-follows-and-how-a-violation-log-taught-me-to-write-them-21p7",
+      "id": "2da20487b672",
+      "title": "WebMCP Demo - Tích hợp giao thức MCP vào trình duyệt Chrome",
+      "url": "https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e",
       "source": "Dev.to",
       "category": "AI Skills",
       "score": 8,
-      "stars_or_votes": 24,
-      "summary_vi": "[Chế độ lọc thô - chưa qua Gemini AI] Rules My Agent Actually Follows (and How a Violation Log Taught Me to Write Them) I keep a...",
-      "use_case_vi": "Kết hợp vào quy trình làm việc với AI Agent hoặc MCP để tự động hóa các tác vụ lặp lại.",
+      "stars_or_votes": 19,
+      "summary_vi": "Bản triển khai tối giản chuẩn WebMCP trên Chrome, hỗ trợ khai báo các tool có kiểu dữ liệu rõ ràng để AI Agent tương tác. Dự án cho phép chạy kiểm thử headless hiệu quả mà không phụ thuộc vào API key phía backend.",
+      "use_case_vi": "Xây dựng các Chrome Extension thông minh cho phép AI tự động thực hiện thao tác trên giao diện web.",
       "tags": [
-        "productivity",
-        "discuss",
-        "ai"
+        "webmcp",
+        "chrome-extension",
+        "ai-agent"
       ],
-      "published_at": "2026-11-29T08:10:37Z",
-      "fetched_at": "2026-11-30T04:00:42Z",
-      "is_curated": false
+      "published_at": "2026-11-29T23:45:29Z",
+      "fetched_at": "2026-12-01T00:36:46Z",
+      "is_curated": true
     },
     {
-      "id": "5ef8820d1905",
-      "title": "BeeLadybug: born from a daydream",
-      "url": "https://dev.to/necoz/beeladybug-born-from-a-daydream-59j7",
+      "id": "266867034fbf",
+      "title": "Thiết kế MCP Tool tối ưu cho giao tiếp với LLM",
+      "url": "https://dev.to/shubham399/your-mcp-tool-is-an-api-for-an-unreliable-caller-i54",
       "source": "Dev.to",
       "category": "Mẹo & Thủ thuật",
-      "score": 8,
-      "stars_or_votes": 21,
-      "summary_vi": "[Chế độ lọc thô - chưa qua Gemini AI] It was a normal evening. My eyes were open, but for a second I saw a ladybug that wasn't really...",
-      "use_case_vi": "Áp dụng ngay các bước hướng dẫn trong bài để tối ưu quy trình làm việc và hiệu suất kỹ thuật.",
-      "tags": [
-        "opensource",
-        "javascript",
-        "css"
-      ],
-      "published_at": "2026-11-29T16:33:02Z",
-      "fetched_at": "2026-11-30T04:00:42Z",
-      "is_curated": false
-    },
-    {
-      "id": "9da7e2d5af5f",
-      "title": "Can AI agents maintain our software architecture documentation?",
-      "url": "https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli",
-      "source": "Dev.to",
-      "category": "AI Skills",
       "score": 8,
       "stars_or_votes": 13,
-      "summary_vi": "[Chế độ lọc thô - chưa qua Gemini AI] Introduction With the advent of AI, documentation has taken a more important place than...",
-      "use_case_vi": "Kết hợp vào quy trình làm việc với AI Agent hoặc MCP để tự động hóa các tác vụ lặp lại.",
+      "summary_vi": "Tổng hợp các nguyên tắc thiết kế API cho Model Context Protocol (MCP) khi xem LLM là một đối tượng gọi hàm không ổn định. Việc chia nhỏ chức năng và cung cấp mã lỗi rõ ràng giúp tăng tỷ lệ gọi tool chính xác của mô hình.",
+      "use_case_vi": "Áp dụng chuẩn hóa giao diện API khi viết các MCP Server kết nối cơ sở dữ liệu cho AI Agent.",
       "tags": [
-        "productivity",
-        "ai",
-        "tooling"
+        "mcp",
+        "ai-tools",
+        "api-design"
       ],
-      "published_at": "2026-11-28T19:36:20Z",
-      "fetched_at": "2026-11-30T04:00:42Z",
-      "is_curated": false
+      "published_at": "2026-11-28T16:47:07Z",
+      "fetched_at": "2026-12-01T00:36:46Z",
+      "is_curated": true
     },
     {
-      "id": "6ce79a007ed1",
-      "title": "I Thought AI Was Saving Me Time. My Git Log Says Otherwise",
-      "url": "https://dev.to/debashish_ghosal/i-thought-ai-was-saving-me-time-my-git-log-says-otherwise-1moc",
+      "id": "0a71232de406",
+      "title": "Athena v1.4.0 - Thẩm định và rollback an toàn cho mã nguồn AI sinh",
+      "url": "https://dev.to/aaryanrwt/your-git-diff-says-it-is-safe-why-i-built-athena-v140-to-check-the-callers-verify-ai-edits-and-50o0",
+      "source": "Dev.to",
+      "category": "Repo/Code",
+      "score": 8,
+      "stars_or_votes": 9,
+      "summary_vi": "Công cụ dòng lệnh mã nguồn mở giúp phân tích tác động của các đoạn code do AI tạo ra đối với toàn bộ dự án. Athena tự động kiểm tra liên kết hàm và hỗ trợ khôi phục mã nguồn chính xác từng bit khi phát hiện lỗi phát sinh.",
+      "use_case_vi": "Cài đặt vào Git hooks hoặc CI pipeline để đảm bảo an toàn tuyệt đối khi cho phép AI sửa đổi code base.",
+      "tags": [
+        "python",
+        "ai-verification",
+        "git"
+      ],
+      "published_at": "2026-11-30T06:00:50Z",
+      "fetched_at": "2026-12-01T00:36:46Z",
+      "is_curated": true
+    },
+    {
+      "id": "0ba6f78d2408",
+      "title": "Bài học thực chiến khi để AI Agent vận hành môi trường Production",
+      "url": "https://dev.to/rajan_nishad/i-let-ai-agents-run-my-production-site-for-6-months-heres-everything-they-broke-1mdh",
       "source": "Dev.to",
       "category": "Mẹo & Thủ thuật",
       "score": 8,
-      "stars_or_votes": 11,
-      "summary_vi": "[Chế độ lọc thô - chưa qua Gemini AI] TL;DR: I was sure AI made me faster, and on each task it did. Then I checked when I actually work and...",
-      "use_case_vi": "Áp dụng ngay các bước hướng dẫn trong bài để tối ưu quy trình làm việc và hiệu suất kỹ thuật.",
+      "stars_or_votes": 8,
+      "summary_vi": "Tổng kết trải nghiệm thực tế sau 6 tháng trao quyền quản trị hệ thống production cho AI Agent. Tác giả chỉ ra các điểm yếu nguy hiểm của Agent khi đối mặt với sự cố hạ tầng bất ngờ và các tình huống ngoại lệ.",
+      "use_case_vi": "Rút kinh nghiệm để thiết lập rào cản kiểm soát (guardrails) và hạn chế quyền hạn thích hợp cho AI trong hệ thống.",
       "tags": [
-        "productivity",
-        "ai",
-        "discuss"
+        "ai-agents",
+        "production",
+        "post-mortem"
       ],
-      "published_at": "2026-11-28T00:11:21Z",
-      "fetched_at": "2026-11-30T04:00:42Z",
-      "is_curated": false
+      "published_at": "2026-11-30T05:44:30Z",
+      "fetched_at": "2026-12-01T00:36:46Z",
+      "is_curated": true
     },
     {
-      "id": "0e8b93ec4dab",
-      "title": "📐 Diagram-as-Code: Graphviz HTML Labels to Match Existing Visuals",
-      "url": "https://dev.to/zenika/diagram-as-code-graphviz-html-labels-to-match-existing-visuals-48b4",
+      "id": "6f1aaf4eda79",
+      "title": "Kiến trúc tách biệt bộ não (Brain) và thực thi (Hands) cho AI Agent",
+      "url": "https://dev.to/googlecloud/should-you-split-your-agents-brain-from-its-hands-293d",
+      "source": "Dev.to",
+      "category": "Mẹo & Thủ thuật",
+      "score": 8,
+      "stars_or_votes": 8,
+      "summary_vi": "Hướng dẫn từ Google Cloud về việc phân tách mô hình LLM đóng vai trò ra quyết định khỏi môi trường thực thi công cụ nhằm đảm bảo an toàn. Bài viết phân tích các đánh đổi về độ trễ, quản lý trạng thái và chi phí vận hành.",
+      "use_case_vi": "Xây dựng hạ tầng AI Agent bảo mật bằng cách cô lập môi trường thực thi lệnh trong sandbox riêng biệt.",
+      "tags": [
+        "ai-architecture",
+        "agents",
+        "security"
+      ],
+      "published_at": "2026-11-30T13:26:12Z",
+      "fetched_at": "2026-12-01T00:36:46Z",
+      "is_curated": true
+    },
+    {
+      "id": "d62724b66bea",
+      "title": "Mô hình Multi-Agent trong GitHub Copilot Code Review",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "source": "RSS",
+      "category": "Mẹo & Thủ thuật",
+      "score": 8,
+      "stars_or_votes": 0,
+      "summary_vi": "Bài viết kỹ thuật từ GitHub chia sẻ cách kết hợp nhiều AI Agent độc lập để rà soát mã nguồn hiệu quả hơn. Kiến trúc phân vai này giúp phát hiện nhiều lỗi tiềm ẩn hơn đồng thời giảm thiểu tối đa các cảnh báo sai gây nhiễu.",
+      "use_case_vi": "Học hỏi thiết kế hệ thống multi-agent để nâng cấp quy trình kiểm tra mã nguồn tự động trong dự án.",
+      "tags": [
+        "github-copilot",
+        "code-review",
+        "ai-agents"
+      ],
+      "published_at": "2026-11-30T17:30:00Z",
+      "fetched_at": "2026-12-01T00:36:46Z",
+      "is_curated": true
+    },
+    {
+      "id": "ce12b66dab9f",
+      "title": "Ringwright - Công cụ chỉnh sửa mô hình 3D bằng JSON hỗ trợ AI",
+      "url": "https://dev.to/copyleftdev/what-would-you-make-if-adjusting-a-3d-part-were-easier-1hcl",
+      "source": "Dev.to",
+      "category": "Repo/Code",
+      "score": 7,
+      "stars_or_votes": 11,
+      "summary_vi": "Dự án mã nguồn mở viết bằng Rust hỗ trợ chỉnh sửa và kiểm tra các chi tiết 3D CAD thông qua cấu trúc dữ liệu JSON. Công cụ cho phép kết nối phần mềm CAD với các trợ lý AI để tự động hóa việc dựng mô hình.",
+      "use_case_vi": "Tích hợp vào các luồng công việc tự động hóa thiết kế 3D hoặc kết hợp AI để sinh file CAD từ văn bản.",
+      "tags": [
+        "rust",
+        "cad",
+        "3d-modeling"
+      ],
+      "published_at": "2026-11-29T19:55:57Z",
+      "fetched_at": "2026-12-01T00:36:46Z",
+      "is_curated": true
+    },
+    {
+      "id": "7480ce7c5e93",
+      "title": "Khắc phục lỗi ảo giác bộ nhớ trong AI Agent",
+      "url": "https://dev.to/kidkender/your-agent-remembers-things-that-never-happened-53bg",
       "source": "Dev.to",
       "category": "Mẹo & Thủ thuật",
       "score": 7,
-      "stars_or_votes": 5,
-      "summary_vi": "[Chế độ lọc thô - chưa qua Gemini AI] Need a diagram that looks like the real thing? Graphviz HTML labels get you there.",
-      "use_case_vi": "Áp dụng ngay các bước hướng dẫn trong bài để tối ưu quy trình làm việc và hiệu suất kỹ thuật.",
+      "stars_or_votes": 9,
+      "summary_vi": "Bài viết phân tích nguyên nhân khiến AI Agent lưu trữ sai ngữ cảnh khi tương tác với CLI do sự lệch pha giữa output thực tế và bộ phân tích dữ liệu. Tác giả đưa ra giải pháp kỹ thuật nhằm kiểm soát và dọn dẹp ngữ cảnh chuẩn xác.",
+      "use_case_vi": "Áp dụng cơ chế xác thực output khi xây dựng Agent tự động hóa các tác vụ quản trị hệ thống phức tạp.",
       "tags": [
-        "productivity",
-        "tutorial",
-        "programming"
+        "ai-agent",
+        "llm",
+        "debugging"
       ],
-      "published_at": "2026-11-29T21:10:23Z",
-      "fetched_at": "2026-11-30T04:00:42Z",
-      "is_curated": false
+      "published_at": "2026-11-30T03:25:28Z",
+      "fetched_at": "2026-12-01T00:36:46Z",
+      "is_curated": true
     },
     {
-      "id": "e079ec726cf1",
-      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-      "source": "RSS",
-      "category": "AI Skills",
-      "score": 7,
-      "stars_or_votes": 0,
-      "summary_vi": "[Chế độ lọc thô - chưa qua Gemini AI] Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to nee…",
-      "use_case_vi": "Kết hợp vào quy trình làm việc với AI Agent hoặc MCP để tự động hóa các tác vụ lặp lại.",
-      "tags": [
-        "simon-willison-s-web",
-        "ai",
-        "prompt-injection"
-      ],
-      "published_at": "2026-11-29T23:58:09Z",
-      "fetched_at": "2026-11-30T04:00:42Z",
-      "is_curated": false
-    },
-    {
-      "id": "e4cec6c9ac72",
-      "title": "sqlite-utils 4.2.2",
-      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "id": "dfe6a727ca34",
+      "title": "Xu hướng báo cáo lỗ hổng bảo mật riêng tư trên GitHub",
+      "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
       "source": "RSS",
       "category": "Mẹo & Thủ thuật",
       "score": 7,
       "stars_or_votes": 0,
-      "summary_vi": "[Chế độ lọc thô - chưa qua Gemini AI] Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
-      "use_case_vi": "Áp dụng ngay các bước hướng dẫn trong bài để tối ưu quy trình làm việc và hiệu suất kỹ thuật.",
+      "summary_vi": "Phân tích dữ liệu thực tế từ GitHub Security Lab về việc gia tăng áp dụng tính năng Private Vulnerability Reporting trong các dự án mã nguồn mở. Bài viết cung cấp góc nhìn về thời gian phản hồi và quy trình công bố sự cố an toàn.",
+      "use_case_vi": "Thiết lập quy trình tiếp nhận và xử lý sự cố bảo mật an toàn cho các kho chứa mã nguồn của doanh nghiệp.",
       "tags": [
-        "simon-willison-s-web",
-        "sqlite-utils",
-        "sqlite"
+        "security",
+        "github",
+        "vulnerability"
       ],
-      "published_at": "2026-11-29T22:28:22Z",
-      "fetched_at": "2026-11-30T04:00:42Z",
-      "is_curated": false
-    },
-    {
-      "id": "2d2735a204ce",
-      "title": "datasette-charts 0.5a0",
-      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
-      "source": "RSS",
-      "category": "Mẹo & Thủ thuật",
-      "score": 7,
-      "stars_or_votes": 0,
-      "summary_vi": "[Chế độ lọc thô - chưa qua Gemini AI] Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric value by representing the quartiles, median, minimum and maximum values. Active over time , which detects start / end date pairs and uses them to determine how m…",
-      "use_case_vi": "Áp dụng ngay các bước hướng dẫn trong bài để tối ưu quy trình làm việc và hiệu suất kỹ thuật.",
-      "tags": [
-        "simon-willison-s-web",
-        "datasette-charts",
-        "datasette"
-      ],
-      "published_at": "2026-11-28T02:50:55Z",
-      "fetched_at": "2026-11-30T04:00:42Z",
-      "is_curated": false
+      "published_at": "2026-11-30T16:00:00Z",
+      "fetched_at": "2026-12-01T00:36:46Z",
+      "is_curated": true
     }
   ]
 }
