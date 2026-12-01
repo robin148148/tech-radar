@@ -138,12 +138,32 @@ def run_pipeline(
     logger.info("New unseen candidates after deduplication: %d", len(new_candidates))
 
     curated_items, is_ai_curated = curate_items(new_candidates, config, force_fallback=no_ai)
+    if curated_items is None:
+        logger.error("AI curation failed across all models. Keeping existing data/ untouched so raw items do not overwrite curated feed.")
+        return {
+            "fetched": len(raw_items),
+            "new_candidates": len(new_candidates),
+            "curated": 0,
+            "archive_total": len(existing_archive),
+            "seen_total": len(seen_map),
+            "is_curated": False,
+            "ai_failed": True,
+            "source_stats": source_stats,
+        }
+
     updated_at = utc_now_iso()
+
+    # Khi chạy AI thành công, tự động dọn bỏ các mục chưa qua AI (is_curated: false) cũ khỏi archive
+    cleaned_existing_archive = (
+        [item for item in existing_archive if item.get("is_curated") is not False]
+        if is_ai_curated
+        else existing_archive
+    )
 
     # Nối tin mới lên đầu archive và chống trùng theo id/url, giới hạn 500 mục
     merged_archive: list[dict[str, Any]] = []
     archive_seen_ids: set[str] = set()
-    for item in curated_items + existing_archive:
+    for item in curated_items + cleaned_existing_archive:
         item_id = item.get("id")
         if not item_id or item_id in archive_seen_ids:
             continue
@@ -219,13 +239,13 @@ def main() -> int:
     parser.add_argument("--max-candidates", type=int, default=None, help="Ghi đè số lượng ứng viên tối đa gửi AI")
     args = parser.parse_args()
 
-    run_pipeline(
+    result = run_pipeline(
         dry_run=args.dry_run,
         no_ai=args.no_ai,
         skip_seen=args.skip_seen,
         max_candidates_override=args.max_candidates,
     )
-    return 0
+    return 1 if result.get("ai_failed") else 0
 
 
 if __name__ == "__main__":

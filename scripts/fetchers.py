@@ -422,7 +422,9 @@ def fetch_devto(cfg: dict[str, Any], fetched_at: str) -> list[dict[str, Any]]:
     results: list[dict[str, Any]] = []
     seen_local: set[str] = set()
 
-    for tag in tags_cfg:
+    for idx, tag in enumerate(tags_cfg):
+        if idx > 0:
+            time.sleep(0.6)
         try:
             params = {
                 "tag": tag,

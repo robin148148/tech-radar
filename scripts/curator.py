@@ -13,6 +13,7 @@ import logging
 import math
 import os
 import re
+import time
 from collections import defaultdict
 from typing import Any
 
@@ -331,22 +332,47 @@ def fallback_curate(
     return curated
 
 
+def _is_transient_error(exc: Exception) -> bool:
+    """Nhận diện lỗi tạm thời (503 quá tải, 429 rate-limit, timeout mạng) nên retry."""
+    msg = str(exc).lower()
+    transient_markers = (
+        "503",
+        "429",
+        "500",
+        "502",
+        "504",
+        "unavailable",
+        "resource_exhausted",
+        "deadline_exceeded",
+        "overloaded",
+        "high demand",
+        "timeout",
+        "timed out",
+        "connection",
+    )
+    return any(marker in msg for marker in transient_markers)
+
+
 def curate_items(
     candidates: list[dict[str, Any]],
     config: dict[str, Any],
     force_fallback: bool = False,
-) -> tuple[list[dict[str, Any]], bool]:
+) -> tuple[list[dict[str, Any]] | None, bool]:
     """
-    Điều phối lọc thô -> gọi Gemini AI (hoặc fallback an toàn).
-    Trả về (danh_sach_da_loc, is_ai_curated).
+    Điều phối lọc thô -> gọi Gemini AI (retry + fallback model) hoặc fallback cục bộ.
+    Trả về:
+      - (items, True): Gemini AI biên tập thành công.
+      - (items, False): Chế độ fallback cục bộ (không có GEMINI_API_KEY hoặc --no-ai).
+      - (None, False): Có GEMINI_API_KEY nhưng tất cả model Gemini đều lỗi (giữ nguyên data/ cũ, không ghi đè rác).
     """
     if not candidates:
         return [], True
 
     cur_cfg = config.get("curation", {})
     model_name = cur_cfg.get("model", "gemini-3.8-flash")
-    fallback_models = cur_cfg.get("fallback_models", ["gemini-2.5-flash"])
+    fallback_models = cur_cfg.get("fallback_models", ["gemini-3.6-flash", "gemini-3.5-flash-lite"])
     models_to_try = list(dict.fromkeys([model_name] + list(fallback_models)))
+    max_retries = max(1, int(cur_cfg.get("max_retries_per_model", 3)))
     max_candidates = int(cur_cfg.get("max_candidates", 45))
     min_score = int(cur_cfg.get("min_score", 7))
 
@@ -367,25 +393,55 @@ def curate_items(
         prompt = _build_gemini_prompt(shortlist, min_score=min_score)
 
         response = None
+        used_model = model_name
         last_exc: Exception | None = None
+        retry_delays = (5, 15, 30)
+
         for m_name in models_to_try:
-            try:
-                logger.info("Calling Gemini API (%s) with %d candidates...", m_name, len(shortlist))
-                response = client.models.generate_content(
-                    model=m_name,
-                    contents=prompt,
-                    config=types.GenerateContentConfig(
-                        response_mime_type="application/json",
-                        temperature=0.2,
-                    ),
-                )
+            for attempt in range(1, max_retries + 1):
+                try:
+                    logger.info(
+                        "Calling Gemini API (%s, attempt %d/%d) with %d candidates...",
+                        m_name,
+                        attempt,
+                        max_retries,
+                        len(shortlist),
+                    )
+                    response = client.models.generate_content(
+                        model=m_name,
+                        contents=prompt,
+                        config=types.GenerateContentConfig(
+                            response_mime_type="application/json",
+                            temperature=0.2,
+                        ),
+                    )
+                    used_model = m_name
+                    break
+                except Exception as model_exc:
+                    last_exc = model_exc
+                    if _is_transient_error(model_exc) and attempt < max_retries:
+                        wait_s = retry_delays[min(attempt - 1, len(retry_delays) - 1)]
+                        logger.warning(
+                            "Model '%s' hit transient error (%s). Retrying in %ds...",
+                            m_name,
+                            model_exc,
+                            wait_s,
+                        )
+                        time.sleep(wait_s)
+                        continue
+                    logger.warning(
+                        "Model '%s' failed (%s). Trying next fallback model if available...",
+                        m_name,
+                        model_exc,
+                    )
+                    break
+            if response is not None:
                 break
-            except Exception as model_exc:
-                last_exc = model_exc
-                logger.warning("Model '%s' failed (%s). Trying next model if available...", m_name, model_exc)
 
         if response is None:
             raise last_exc or RuntimeError("All configured Gemini models failed.")
+
+        logger.info("Gemini API succeeded using model '%s'.", used_model)
 
         raw_ai_items = _parse_json_response(response.text or "")
         by_id = {c["id"]: c for c in shortlist}
@@ -445,5 +501,8 @@ def curate_items(
         return curated, True
 
     except Exception as exc:
-        logger.error("Gemini API curation failed (%s). Falling back safely.", exc)
-        return fallback_curate(shortlist, min_score=min_score), False
+        logger.error(
+            "All Gemini models failed (%s). Preserving existing curated data without overwriting with raw fallback.",
+            exc,
+        )
+        return None, False
