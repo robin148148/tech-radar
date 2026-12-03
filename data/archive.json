@@ -1,7 +1,292 @@
 {
-  "updated_at": "2026-12-03T07:47:10Z",
-  "count": 80,
+  "updated_at": "2026-12-03T22:02:35Z",
+  "count": 95,
   "items": [
+    {
+      "id": "25de4624a261",
+      "title": "puran-water/autocad-mcp",
+      "url": "https://github.com/puran-water/autocad-mcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 10,
+      "stars_or_votes": 724,
+      "summary_vi": "MCP Server chuyên dụng cho AutoCAD LT hỗ trợ thực thi trực tiếp script AutoLISP, thao tác với bản vẽ qua ezDXF và bộ công cụ IPC tối ưu. Công cụ cho phép AI Agent điều khiển AutoCAD, quản lý lệnh undo/redo và tự động chèn ký hiệu thiết kế.",
+      "use_case_vi": "Tự động hóa sinh bản vẽ, chỉnh sửa đối tượng và chạy tập lệnh AutoLISP trong AutoCAD LT thông qua kết nối MCP với Claude AI.",
+      "tags": [
+        "AutoCAD",
+        "MCP Server",
+        "AutoLISP"
+      ],
+      "published_at": "2026-12-03T18:55:34Z",
+      "fetched_at": "2026-12-03T22:00:50Z",
+      "is_curated": true
+    },
+    {
+      "id": "65235902204a",
+      "title": "XiaoGuai23/cad-operations-skill",
+      "url": "https://github.com/XiaoGuai23/cad-operations-skill",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 10,
+      "stars_or_votes": 14,
+      "summary_vi": "Bộ AI Agent Skill và MCP Server gồm 28 công cụ phục vụ thiết kế CAD đa ngành như cầu đường giao thông, cấp thoát nước và hạ tầng kỹ thuật. Hệ thống hỗ trợ AI bóc tách, chỉnh sửa bản vẽ DWG/DXF chuẩn xác và tự động kiểm tra nghiệm thu bản vẽ.",
+      "use_case_vi": "Tự động hóa bóc tách khối lượng, sửa đổi và biên tập bản vẽ hạ tầng kỹ thuật, cầu đường trực tiếp từ câu lệnh AI.",
+      "tags": [
+        "CAD Cầu Đường",
+        "DWG DXF",
+        "MCP Server"
+      ],
+      "published_at": "2026-12-03T12:25:55Z",
+      "fetched_at": "2026-12-03T22:00:50Z",
+      "is_curated": true
+    },
+    {
+      "id": "de8e7d96a2d9",
+      "title": "General-Soju/BimOnMcp",
+      "url": "https://github.com/General-Soju/BimOnMcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 10,
+      "stars_or_votes": 14,
+      "summary_vi": "Giải pháp kết nối Claude AI với các phần mềm BIM/CAD gồm Autodesk Revit, Navisworks, AutoCAD và Dynamo thông qua giao thức MCP Server. Cho phép kỹ sư truy xuất dữ liệu mô hình và điều khiển phần mềm thiết kế bằng ngôn ngữ tự nhiên.",
+      "use_case_vi": "Trích xuất thông tin đối tượng Revit và tự động hóa thao tác kiểm tra xung đột trên Navisworks thông qua trò chuyện với Claude AI.",
+      "tags": [
+        "Revit BIM",
+        "Navisworks",
+        "MCP Server"
+      ],
+      "published_at": "2026-12-03T11:38:56Z",
+      "fetched_at": "2026-12-03T22:00:50Z",
+      "is_curated": true
+    },
+    {
+      "id": "1269aafcd137",
+      "title": "FreeCAD 26.3 is out!",
+      "url": "https://blog.freecad.org/2026/12/03/freecad-26-3-is-out/",
+      "source": "RSS",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 0,
+      "summary_vi": "Bản phát hành chính thức FreeCAD 26.3 mang lại nhiều cải tiến lớn về hiệu năng, giao diện sử dụng và tính năng mô hình hóa 3D/BIM. Đây là bản mở màn cho chu kỳ phát hành 3 lần/năm theo định dạng năm mới của dự án mã nguồn mở này.",
+      "use_case_vi": "Nâng cấp phần mềm CAD/BIM mã nguồn mở miễn phí để mô hình hóa kết cấu công trình và xuất file IFC tiêu chuẩn.",
+      "tags": [
+        "FreeCAD",
+        "BIM IFC",
+        "Phần mềm CAD"
+      ],
+      "published_at": "2026-12-03T20:31:56Z",
+      "fetched_at": "2026-12-03T22:00:50Z",
+      "is_curated": true
+    },
+    {
+      "id": "121bbb77186f",
+      "title": "kaizensx/form-studio",
+      "url": "https://github.com/kaizensx/form-studio",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 12,
+      "summary_vi": "Studio CAD nguồn mở tích hợp AI Agent cho phép tạo mô hình 3D tham số chính xác từ câu lệnh ngôn ngữ tự nhiên. Hệ thống chạy trên nhân OpenCascade và build123d, xuất file STEP chuẩn CAD/CNC và file lưới cho in 3D.",
+      "use_case_vi": "Dựng nhanh mô hình 3D tham số từ mô tả văn bản và xuất file STEP tiêu chuẩn để đưa vào các phần mềm CAD công trình.",
+      "tags": [
+        "3D CAD",
+        "OpenCascade",
+        "AI CAD Agent"
+      ],
+      "published_at": "2026-12-03T21:49:36Z",
+      "fetched_at": "2026-12-03T22:00:50Z",
+      "is_curated": true
+    },
+    {
+      "id": "8147544da3d2",
+      "title": "linjiejim/turnery",
+      "url": "https://github.com/linjiejim/turnery",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 2,
+      "summary_vi": "Công cụ CAD tham số mã nguồn mở tương tác qua giao thức MCP Server, giúp AI coding agent xây dựng và hiệu chỉnh cây tính năng (feature tree) hình học. Dự án sử dụng nhân OpenCascade để đảm bảo tính chính xác tuyệt đối về kích thước.",
+      "use_case_vi": "Tích hợp AI Agent để lập trình dựng hình 3D tham số tự động và kiểm tra hình học chi tiết kỹ thuật.",
+      "tags": [
+        "CAD Tham Số",
+        "MCP Server",
+        "OpenCascade"
+      ],
+      "published_at": "2026-12-03T17:51:54Z",
+      "fetched_at": "2026-12-03T22:00:50Z",
+      "is_curated": true
+    },
+    {
+      "id": "7fc08de27bce",
+      "title": "Significant-Gravitas/AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "source": "GitHub",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 188270,
+      "summary_vi": "Nền tảng phát triển AI Agent nguồn mở hàng đầu giúp xây dựng các nhóm chuyên gia AI tự động hóa công việc. Hỗ trợ cả phiên bản quản lý cloud lẫn self-host trên hạ tầng riêng với các mô hình LLM tùy chọn.",
+      "use_case_vi": "Tự động hóa quy trình thu thập thông tin, tổng hợp tài liệu kỹ thuật và nghiên cứu giải pháp cho dự án công trình.",
+      "tags": [
+        "AI Agent",
+        "AutoGPT",
+        "Self Hosted"
+      ],
+      "published_at": "2026-12-03T22:00:24Z",
+      "fetched_at": "2026-12-03T22:00:50Z",
+      "is_curated": true
+    },
+    {
+      "id": "30db554b6557",
+      "title": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "source": "HN",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 598,
+      "summary_vi": "Mô hình ngôn ngữ lớn mã nguồn mở 9B đến từ Châu Âu với khả năng suy luận mạnh mẽ và tối ưu cho đa ngôn ngữ. Mô hình phù hợp để triển khai cục bộ trên các máy trạm có cấu hình vừa phải.",
+      "use_case_vi": "Chạy LLM cục bộ trên máy trạm kỹ thuật để viết kịch bản tự động và xử lý tài liệu nội bộ an toàn bảo mật.",
+      "tags": [
+        "Open Source LLM",
+        "Local AI",
+        "AI Model"
+      ],
+      "published_at": "2026-12-03T17:32:51Z",
+      "fetched_at": "2026-12-03T22:00:50Z",
+      "is_curated": true
+    },
+    {
+      "id": "6c54eaa1795d",
+      "title": "How Far Behind Are Open-Weight Models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "source": "HN",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 396,
+      "summary_vi": "Bài viết phân tích chuyên sâu của Sebastian Raschka so sánh khoảng cách thực tế giữa các mô hình AI mã nguồn mở và đóng. Tác giả cung cấp góc nhìn dữ liệu thực tế về năng lực lập trình và suy luận của các dòng LLM hiện nay.",
+      "use_case_vi": "Tham khảo đánh giá kỹ thuật để lựa chọn đúng mô hình AI open-weight thay thế cho API trả phí trong doanh nghiệp.",
+      "tags": [
+        "Open Weight LLM",
+        "AI Benchmark",
+        "Đánh Giá AI"
+      ],
+      "published_at": "2026-12-03T16:22:57Z",
+      "fetched_at": "2026-12-03T22:00:50Z",
+      "is_curated": true
+    },
+    {
+      "id": "104fb39dca06",
+      "title": "OpenMono: The open-source mono font",
+      "url": "https://openmono.com/",
+      "source": "HN",
+      "category": "Phần mềm miễn phí",
+      "score": 7,
+      "stars_or_votes": 365,
+      "summary_vi": "Bộ phông chữ đơn cách (monospace) mã nguồn mở được tối ưu hóa cho môi trường lập trình và trình duyệt dòng lệnh. Phông chữ thiết kế sắc nét giúp giảm mỏi mắt và tăng độ chính xác khi đọc mã nguồn.",
+      "use_case_vi": "Cài đặt làm phông chữ mặc định trong trình soạn thảo mã nguồn LISP, Python hoặc IDE lập trình công cụ CAD.",
+      "tags": [
+        "Monospace Font",
+        "Open Source",
+        "Developer Tools"
+      ],
+      "published_at": "2026-12-02T02:50:06Z",
+      "fetched_at": "2026-12-03T22:00:50Z",
+      "is_curated": true
+    },
+    {
+      "id": "5e91394e5e18",
+      "title": "MiniMax-M4, open-weight multimodal MoE model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "source": "HN",
+      "category": "Repo/Code",
+      "score": 7,
+      "stars_or_votes": 349,
+      "summary_vi": "Mô hình mã nguồn mở kiến trúc Mixture-of-Experts (MoE) hỗ trợ đa modal tự nhiên từ MiniMax. Mô hình xử lý tốt đồng thời cả văn bản, hình ảnh và cấu trúc dữ liệu kỹ thuật phức tạp.",
+      "use_case_vi": "Sử dụng làm nền tảng phát triển các công cụ AI phân tích hình ảnh bản vẽ và sơ đồ kỹ thuật.",
+      "tags": [
+        "MiniMax",
+        "MoE Model",
+        "Multimodal AI"
+      ],
+      "published_at": "2026-12-03T15:52:34Z",
+      "fetched_at": "2026-12-03T22:00:50Z",
+      "is_curated": true
+    },
+    {
+      "id": "ae21d6a5cf1e",
+      "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
+      "url": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85",
+      "source": "Dev.to",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 23,
+      "summary_vi": "Hướng dẫn thực chiến cách xây dựng quy trình sản xuất video tự động hóa hoàn toàn sử dụng Gemini AI và AI Agent. Bài viết chia sẻ chi tiết cách tự động chuyển kịch bản kỹ thuật thành video hướng dẫn hoàn chỉnh.",
+      "use_case_vi": "Ứng dụng quy trình tự động hóa để sản xuất nhanh video hướng dẫn thao tác phần mềm CAD/BIM cho nhân sự mới.",
+      "tags": [
+        "Gemini AI",
+        "Video Pipeline",
+        "AI Workflow"
+      ],
+      "published_at": "2026-12-03T15:40:37Z",
+      "fetched_at": "2026-12-03T22:00:50Z",
+      "is_curated": true
+    },
+    {
+      "id": "a10cf18627c0",
+      "title": "Your 400 Bookmarked Articles Are Not a Knowledge Base",
+      "url": "https://dev.to/necoz/your-400-bookmarked-articles-are-not-a-knowledge-base-3fna",
+      "source": "Dev.to",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 22,
+      "summary_vi": "Bài viết đưa ra bộ lọc 4 bước giúp biến hàng trăm liên kết lưu trữ thành hệ thống tri thức thực tế có thể sử dụng. Phương pháp tập trung loại bỏ thói quen tích trữ tài liệu thụ động và chuyển sang ghi chép chủ động.",
+      "use_case_vi": "Áp dụng bộ lọc để quản lý và số hóa tài liệu tiêu chuẩn, quy chuẩn xây dựng thành cơ sở dữ liệu tra cứu nhanh.",
+      "tags": [
+        "Quản Lý Tri Thức",
+        "Productivity",
+        "Phương Pháp Làm Việc"
+      ],
+      "published_at": "2026-12-03T16:30:00Z",
+      "fetched_at": "2026-12-03T22:00:50Z",
+      "is_curated": true
+    },
+    {
+      "id": "03714c3bc755",
+      "title": "Where the AI development cost really goes: a log from spec-driven workflow",
+      "url": "https://dev.to/aws-builders/where-the-ai-development-cost-really-goes-a-step-by-step-log-from-kiros-spec-driven-workflow-49ic",
+      "source": "Dev.to",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 14,
+      "summary_vi": "Nhật ký phân tích chi tiết chi phí và phân bổ thời gian thực tế khi lập trình cùng AI theo quy trình định hướng đặc tả. Bài viết chỉ ra các điểm tiêu tốn Token và cách tối ưu hóa chi phí phát triển phần mềm.",
+      "use_case_vi": "Tối ưu hóa quy trình prompt và kiểm soát chi phí khi thuê AI Agent viết plugin hoặc add-in CAD/BIM.",
+      "tags": [
+        "AI Cost",
+        "Spec Driven Workflow",
+        "AI Coding"
+      ],
+      "published_at": "2026-12-02T15:01:00Z",
+      "fetched_at": "2026-12-03T22:00:50Z",
+      "is_curated": true
+    },
+    {
+      "id": "aec40fc7fe2e",
+      "title": "cxrobx/vault-mcp",
+      "url": "https://github.com/cxrobx/vault-mcp",
+      "source": "GitHub",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 1,
+      "summary_vi": "MCP Server hỗ trợ tìm kiếm ngữ nghĩa kết hợp BM25 cho các kho ghi chú Markdown hoặc Obsidian cục bộ. Sử dụng nhúng Ollama và SQLite FTS5 giúp truy vấn dữ liệu nhanh chóng mà không tốn chi phí API.",
+      "use_case_vi": "Kết nối Claude Desktop với kho tài liệu quy chuẩn kỹ thuật cá nhân để tra cứu tiêu chuẩn xây dựng tức thì.",
+      "tags": [
+        "Obsidian",
+        "MCP Server",
+        "Ollama"
+      ],
+      "published_at": "2026-12-03T22:00:42Z",
+      "fetched_at": "2026-12-03T22:00:50Z",
+      "is_curated": true
+    },
     {
       "id": "e778887c509a",
       "title": "tangency-labs/solidcraft",
