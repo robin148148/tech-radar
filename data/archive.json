@@ -1,7 +1,311 @@
 {
-  "updated_at": "2026-12-02T18:05:19Z",
-  "count": 64,
+  "updated_at": "2026-12-03T07:47:10Z",
+  "count": 80,
   "items": [
+    {
+      "id": "e778887c509a",
+      "title": "tangency-labs/solidcraft",
+      "url": "https://github.com/tangency-labs/solidcraft",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 10,
+      "stars_or_votes": 19663,
+      "summary_vi": "Ứng dụng CAD 3D tham số mã nguồn mở viết bằng Rust thuần, hỗ trợ cả nền tảng desktop, web và tự động hóa quy trình qua MCP. Giải pháp lý tưởng cho kỹ sư muốn xây dựng mô hình hình học chính xác cao.",
+      "use_case_vi": "Dùng để dựng mô hình cấu kiện 3D tham số phức tạp và kết nối với AI agent để tự động hóa tạo hình.",
+      "tags": [
+        "solidcraft",
+        "rust",
+        "cad"
+      ],
+      "published_at": "2026-12-03T07:45:17Z",
+      "fetched_at": "2026-12-03T07:45:46Z",
+      "is_curated": true
+    },
+    {
+      "id": "b56e81736f4f",
+      "title": "bimwright/rvt-mcp",
+      "url": "https://github.com/bimwright/rvt-mcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 10,
+      "stars_or_votes": 180,
+      "summary_vi": "Cổng giao tiếp .NET MCP chạy cục bộ hỗ trợ Autodesk Revit từ phiên bản 2022 đến 2027, cho phép truy vấn, chỉnh sửa phần tử BIM, views, schedules và chạy script C#. Tăng tốc độ xử lý và trích xuất dữ liệu mô hình thông minh.",
+      "use_case_vi": "Truy vấn và cập nhật thông số vật liệu, khối lượng cấu kiện trong mô hình Revit trực tiếp qua Claude hoặc Cursor.",
+      "tags": [
+        "revit",
+        "dotnet",
+        "mcp"
+      ],
+      "published_at": "2026-12-02T19:09:30Z",
+      "fetched_at": "2026-12-03T07:45:46Z",
+      "is_curated": true
+    },
+    {
+      "id": "bf86acad05ef",
+      "title": "Sam-AEC/aec-model-bridge",
+      "url": "https://github.com/Sam-AEC/aec-model-bridge",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 10,
+      "stars_or_votes": 132,
+      "summary_vi": "MCP server mã nguồn mở kết hợp add-in native cho Revit chuyên dùng kiểm tra mô hình, kiểm tra chất lượng (QA) và thực hiện các thay đổi được kiểm soát bằng AI. Giải pháp kết nối trực tiếp mô hình BIM với các trợ lý AI thông minh.",
+      "use_case_vi": "Kiểm tra lỗi xung đột và kiểm soát chất lượng mô hình Revit tự động trước khi xuất hồ sơ thi công.",
+      "tags": [
+        "revit",
+        "aec",
+        "mcp"
+      ],
+      "published_at": "2026-12-02T20:48:19Z",
+      "fetched_at": "2026-12-03T07:45:46Z",
+      "is_curated": true
+    },
+    {
+      "id": "71ce50f70784",
+      "title": "datadrivenconstruction/OpenConstructionDesign",
+      "url": "https://github.com/datadrivenconstruction/OpenConstructionDesign",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 10,
+      "stars_or_votes": 110,
+      "summary_vi": "Trình chỉnh sửa CAD-BIM mã nguồn mở viết bằng Rust cho phép AI điều khiển trực tiếp qua giao thức MCP, hỗ trợ nhập xuất IFC và liên kết hệ thống ERP. Cung cấp môi trường thiết kế công trình khép kín và hiện đại.",
+      "use_case_vi": "Tích hợp AI để tự động soạn thảo và quản lý dữ liệu BIM theo chuẩn IFC trong các dự án xây dựng quy mô lớn.",
+      "tags": [
+        "bim",
+        "ifc",
+        "rust"
+      ],
+      "published_at": "2026-12-03T07:39:42Z",
+      "fetched_at": "2026-12-03T07:45:46Z",
+      "is_curated": true
+    },
+    {
+      "id": "7af85841213d",
+      "title": "sharafutdinovdi/revit-model-mcp",
+      "url": "https://github.com/sharafutdinovdi/revit-model-mcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 10,
+      "stars_or_votes": 31,
+      "summary_vi": "MCP server chuyên dụng cho Autodesk Revit 2022-2027 giúp giao tiếp với mô hình trực tiếp từ Claude hoặc Cursor với cơ chế hoàn tác (undo) an toàn và công tắc chỉ đọc. Hỗ trợ triển khai nhanh chóng qua gói cài đặt doanh nghiệp.",
+      "use_case_vi": "Tra cứu thông tin kỹ thuật và yêu cầu AI tinh chỉnh các thông số trong mô hình Revit một cách an toàn.",
+      "tags": [
+        "revit",
+        "mcp",
+        "ai-agent"
+      ],
+      "published_at": "2026-12-03T06:54:36Z",
+      "fetched_at": "2026-12-03T07:45:46Z",
+      "is_curated": true
+    },
+    {
+      "id": "138fd9c83c76",
+      "title": "Delures/revit-mcp",
+      "url": "https://github.com/Delures/revit-mcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 10,
+      "stars_or_votes": 10,
+      "summary_vi": "MCP server cho Autodesk Revit tích hợp sẵn 22 công cụ mạnh mẽ, bộ biên dịch C# nhúng và hỗ trợ toàn diện các phiên bản từ 2019 đến 2027. Tối ưu hóa việc tự động hóa các tác vụ phức tạp trong môi trường BIM.",
+      "use_case_vi": "Tự động hóa việc tạo bản vẽ chi tiết và quản lý family trong Revit thông qua các câu lệnh tự nhiên.",
+      "tags": [
+        "revit",
+        "csharp",
+        "autodesk"
+      ],
+      "published_at": "2026-12-02T21:49:49Z",
+      "fetched_at": "2026-12-03T07:45:46Z",
+      "is_curated": true
+    },
+    {
+      "id": "cf69728befd0",
+      "title": "steve-trantn/Steve-AI-Connect",
+      "url": "https://github.com/steve-trantn/Steve-AI-Connect",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 10,
+      "stars_or_votes": 4,
+      "summary_vi": "Công cụ cầu nối đột phá kết nối ZWCAD, AutoCAD, ADSCivil với các mô hình LLM hàng đầu như Claude, ChatGPT, Gemini qua giao thức MCP. Giúp kỹ sư tương tác và điều khiển bản vẽ kỹ thuật trực tiếp bằng ngôn ngữ tự nhiên.",
+      "use_case_vi": "Ra lệnh cho AI vẽ tuyến, xuất khối lượng hoặc kiểm tra tọa độ trắc dọc trực tiếp trên giao diện AutoCAD/ADSCivil.",
+      "tags": [
+        "autocad",
+        "adscivil",
+        "mcp"
+      ],
+      "published_at": "2026-12-03T03:47:26Z",
+      "fetched_at": "2026-12-03T07:45:46Z",
+      "is_curated": true
+    },
+    {
+      "id": "d12a3d6e3a75",
+      "title": "mpomav/sutra-revit-mcp",
+      "url": "https://github.com/mpomav/sutra-revit-mcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 10,
+      "stars_or_votes": 4,
+      "summary_vi": "Cầu nối Sutra MCP chạy cục bộ cho Autodesk Revit 2023-2027, tối ưu hóa mã nguồn với Code Mode giảm đến 98.1% token và tích hợp 148 công cụ BIM đã được kiểm thực. Giải pháp đỉnh cao cho kỹ sư BIM chuyên nghiệp.",
+      "use_case_vi": "Truy vấn và thao tác trên cơ sở dữ liệu BIM khổng lồ của dự án Revit với tốc độ cao và tiết kiệm chi phí token LLM.",
+      "tags": [
+        "revit",
+        "bim",
+        "mcp"
+      ],
+      "published_at": "2026-12-02T20:02:04Z",
+      "fetched_at": "2026-12-03T07:45:46Z",
+      "is_curated": true
+    },
+    {
+      "id": "054245335eb0",
+      "title": "gowtham-sivarajan/civkit",
+      "url": "https://github.com/gowtham-sivarajan/civkit",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 10,
+      "stars_or_votes": 1,
+      "summary_vi": "Bộ công cụ kỹ thuật hạ tầng giao thông và xây dựng dân dụng mã nguồn mở, chạy ngoại tuyến với lõi tính toán bằng Rust. Tích hợp linh hoạt với Python, Jupyter, trợ lý AI qua MCP và AutoCAD/Civil 3D.",
+      "use_case_vi": "Thực hiện các phép tính toán tuyến, trắc dọc/trắc ngang hạ tầng giao thông và đồng bộ trực tiếp vào Civil 3D.",
+      "tags": [
+        "civil-engineering",
+        "rust",
+        "mcp"
+      ],
+      "published_at": "2026-12-03T05:58:47Z",
+      "fetched_at": "2026-12-03T07:45:46Z",
+      "is_curated": true
+    },
+    {
+      "id": "456f24d4d779",
+      "title": "wzyn20051216/solidworks-automation-skill",
+      "url": "https://github.com/wzyn20051216/solidworks-automation-skill",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 2950,
+      "summary_vi": "Bộ công cụ tích hợp AI Skill và MCP toolkit chuyên dụng giúp điều khiển tự động các phần mềm CAD desktop một cách tin cậy. Giúp giảm thiểu thao tác thủ công lặp đi lặp lại trong quá trình thiết kế chi tiết cơ khí và kết cấu.",
+      "use_case_vi": "Tự động hóa các tác vụ lặp đi lặp lại khi xuất bản vẽ hoặc chỉnh sửa chi tiết CAD qua lệnh thoại AI.",
+      "tags": [
+        "solidworks",
+        "automation",
+        "mcp"
+      ],
+      "published_at": "2026-12-03T01:06:53Z",
+      "fetched_at": "2026-12-03T07:45:46Z",
+      "is_curated": true
+    },
+    {
+      "id": "227e6021a25c",
+      "title": "ierehon1905/parcad",
+      "url": "https://github.com/ierehon1905/parcad",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 10,
+      "summary_vi": "Phần mềm CAD mã nguồn mở cho phép kiểm tra thiết kế bằng AI dựa trên ngôn ngữ JavaScript trên kernel B-rep chính xác. Giúp kiểm tra kích thước và thông số kỹ thuật chi tiết trước khi tiến hành in ấn hoặc gia công.",
+      "use_case_vi": "Viết code JavaScript để dựng hình cấu kiện và để AI kiểm tra độ chính xác hình học trước khi sản xuất.",
+      "tags": [
+        "parcad",
+        "javascript",
+        "brep"
+      ],
+      "published_at": "2026-12-03T00:22:50Z",
+      "fetched_at": "2026-12-03T07:45:46Z",
+      "is_curated": true
+    },
+    {
+      "id": "5456db5ccc7a",
+      "title": "superWorldSavior/mcp-build123d",
+      "url": "https://github.com/superWorldSavior/mcp-build123d",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 9,
+      "summary_vi": "MCP server cho thư viện build123d (Python/OCCT) hỗ trợ thiết kế CAD tham số bằng mã nguồn được điều khiển bởi AI. Cho phép tính toán chính xác các thuộc tính khối lượng và xuất file STEP, STL, GLTF nhanh chóng.",
+      "use_case_vi": "Thiết kế các chi tiết cấu kiện phi tiêu chuẩn bằng code Python với sự trợ giúp của AI và xuất file chế tạo.",
+      "tags": [
+        "python",
+        "build123d",
+        "mcp"
+      ],
+      "published_at": "2026-12-03T06:43:30Z",
+      "fetched_at": "2026-12-03T07:45:46Z",
+      "is_curated": true
+    },
+    {
+      "id": "f4c4bdf9feb8",
+      "title": "Yzm889/TianZheng-ai-plugin",
+      "url": "https://github.com/Yzm889/TianZheng-ai-plugin",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 3,
+      "summary_vi": "Plugin AI cho 天正建筑 (TianZheng Architecture) kết hợp MCP connector dành cho DeepSeek, cho phép AI sinh trực tiếp các đối tượng kiến trúc chuẩn như tường, cửa, hệ trục, cột, cầu thang và văn bản kỹ thuật.",
+      "use_case_vi": "Tự động dựng hình mặt bằng kiến trúc và hệ thống trục kỹ thuật bằng AI trên nền tảng CAD chuyên dụng.",
+      "tags": [
+        "architecture",
+        "autocad",
+        "ai-plugin"
+      ],
+      "published_at": "2026-12-03T06:59:51Z",
+      "fetched_at": "2026-12-03T07:45:46Z",
+      "is_curated": true
+    },
+    {
+      "id": "c66f5d191f61",
+      "title": "s81/Autodesk--mcp",
+      "url": "https://github.com/s81/Autodesk--mcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 3,
+      "summary_vi": "Bộ công cụ Autodesk MCP hỗ trợ tích hợp trực tiếp cho cả hai phần mềm chủ lực AutoCAD và Revit. Mở rộng khả năng tự động hóa và kết nối hệ sinh thái thiết kế với các nền tảng AI hiện đại.",
+      "use_case_vi": "Tích hợp trợ lý AI để thực hiện các thao tác truy vấn dữ liệu đồng thời trên cả AutoCAD và Revit.",
+      "tags": [
+        "autocad",
+        "revit",
+        "mcp"
+      ],
+      "published_at": "2026-12-03T06:50:38Z",
+      "fetched_at": "2026-12-03T07:45:46Z",
+      "is_curated": true
+    },
+    {
+      "id": "1b0db237d13a",
+      "title": "bucho0110/BC-autocad",
+      "url": "https://github.com/bucho0110/BC-autocad",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 2,
+      "summary_vi": "AutoCAD MCP server cung cấp hệ thống đồ sộ gồm 71 công cụ MCP và 94 lệnh BC chuyên biệt. Giúp tự động hóa các quy trình xử lý bản vẽ DWG phức tạp thông qua trợ lý ảo.",
+      "use_case_vi": "Sử dụng các lệnh mở rộng và MCP để tự động hóa việc biên tập, chuẩn hóa lớp nét vẽ trong bản vẽ AutoCAD.",
+      "tags": [
+        "autocad",
+        "mcp",
+        "automation"
+      ],
+      "published_at": "2026-12-03T05:57:25Z",
+      "fetched_at": "2026-12-03T07:45:46Z",
+      "is_curated": true
+    },
+    {
+      "id": "7771c19aa208",
+      "title": "Gemma 4 as an Agent on an 8 GB GPU: E2B, E4B or 12B?",
+      "url": "https://dev.to/gde/gemma-4-as-an-agent-on-an-8-gb-gpu-e2b-e4b-or-12b-4l8",
+      "source": "Dev.to",
+      "category": "AI Skills",
+      "score": 8,
+      "stars_or_votes": 17,
+      "summary_vi": "Bài viết phân tích và đánh giá thực tế khả năng chạy mô hình Gemma 4 phiên bản 12B làm AI agent trên GPU phổ thông 8GB VRAM (như RTX 3050). Cung cấp cấu hình tối ưu cho các kỹ sư muốn triển khai AI chạy cục bộ tại văn phòng.",
+      "use_case_vi": "Thiết lập môi trường chạy AI agent cục bộ phục vụ phân tích dữ liệu kỹ thuật mà không cần kết nối đám mây.",
+      "tags": [
+        "gemma",
+        "llm",
+        "ai-agent"
+      ],
+      "published_at": "2026-12-02T15:36:37Z",
+      "fetched_at": "2026-12-03T07:45:46Z",
+      "is_curated": true
+    },
     {
       "id": "be91896f26e1",
       "title": "Ty 1.0: Fast Python type checker từ Astral",
