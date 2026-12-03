@@ -20,6 +20,7 @@ from typing import Any
 logger = logging.getLogger("tech_radar.curator")
 
 VALID_CATEGORIES = (
+    "Thiết kế Xây dựng & CAD",
     "Repo/Code",
     "Phần mềm miễn phí",
     "AI Skills",
@@ -29,6 +30,13 @@ VALID_CATEGORIES = (
 VALID_SOURCES = ("GitHub", "Reddit", "HN", "Dev.to", "RSS")
 
 CATEGORY_ALIASES = {
+    "thiết kế xây dựng & cad": "Thiết kế Xây dựng & CAD",
+    "thiet ke xay dung & cad": "Thiết kế Xây dựng & CAD",
+    "xây dựng": "Thiết kế Xây dựng & CAD",
+    "cad": "Thiết kế Xây dựng & CAD",
+    "bim": "Thiết kế Xây dựng & CAD",
+    "cad/bim": "Thiết kế Xây dựng & CAD",
+    "aec": "Thiết kế Xây dựng & CAD",
     "repo/code": "Repo/Code",
     "repo": "Repo/Code",
     "code": "Repo/Code",
@@ -44,6 +52,37 @@ CATEGORY_ALIASES = {
     "tips": "Mẹo & Thủ thuật",
     "thủ thuật": "Mẹo & Thủ thuật",
 }
+
+CAD_AEC_KEYWORDS = (
+    "zwcad",
+    "autocad",
+    "adscivil",
+    "civil 3d",
+    "civil3d",
+    "autolisp",
+    "visual lisp",
+    "ezdxf",
+    "dxf",
+    "dwg",
+    "revit",
+    "bricscad",
+    "freecad",
+    "openbim",
+    "ifcopenshell",
+    "qgis",
+    "cad-xay-dung",
+    "civil engineering",
+    "civilengineering",
+    "bim ",
+    " bim",
+    "cad ",
+    " cad",
+    "autodesk",
+    "keanw",
+    "road design",
+    "highway",
+    "structural engineering",
+)
 
 AI_KEYWORDS = (
     "mcp",
@@ -89,8 +128,16 @@ TIPS_KEYWORDS = (
 )
 
 
+def _is_cad_aec_item(item: dict[str, Any]) -> bool:
+    """Nhận diện ứng viên thuộc chủ đề ưu tiên Thiết kế Xây dựng, CAD/BIM, MCP kết nối CAD."""
+    if item.get("priority_topic"):
+        return True
+    text = f" {item.get('title', '')} {item.get('description', '')} {' '.join(item.get('tags', []))} ".lower()
+    return any(k in text for k in CAD_AEC_KEYWORDS)
+
+
 def _priority_score(item: dict[str, Any]) -> float:
-    """Tính điểm ưu tiên thô để chọn tối đa 45 ứng viên tốt nhất trước khi gọi AI."""
+    """Tính điểm ưu tiên thô để chọn tối đa ứng viên tốt nhất trước khi gọi AI."""
     votes = max(0, int(item.get("stars_or_votes") or 0))
     source = item.get("source", "RSS")
 
@@ -106,8 +153,13 @@ def _priority_score(item: dict[str, Any]) -> float:
     else:
         base = 3.5 + math.log10(votes + 10) * 0.8
 
-    text = f"{item.get('title', '')} {item.get('description', '')} {' '.join(item.get('tags', []))}".lower()
+    text = f" {item.get('title', '')} {item.get('description', '')} {' '.join(item.get('tags', []))} ".lower()
     bonus = 0.0
+    is_cad = _is_cad_aec_item(item)
+    if is_cad:
+        bonus += 4.0
+        if any(k in text for k in ("mcp", "agent", "llm", "ai", "claude", "gemini")):
+            bonus += 2.0
     if any(k in text for k in AI_KEYWORDS):
         bonus += 1.2
     if any(k in text for k in FOSS_KEYWORDS):
@@ -120,23 +172,34 @@ def _priority_score(item: dict[str, Any]) -> float:
 
 
 def select_top_candidates(candidates: list[dict[str, Any]], max_candidates: int = 45) -> list[dict[str, Any]]:
-    """Lọc thô tối đa max_candidates ứng viên tiềm năng nhất, cân bằng giữa các nguồn."""
+    """Lọc thô tối đa max_candidates ứng viên tiềm năng nhất, luôn ưu tiên nhóm Thiết kế Xây dựng & CAD."""
     if len(candidates) <= max_candidates:
         return sorted(candidates, key=_priority_score, reverse=True)
-
-    by_source: dict[str, list[dict[str, Any]]] = defaultdict(list)
-    for item in candidates:
-        by_source[item.get("source", "RSS")].append(item)
-
-    for src in by_source:
-        by_source[src].sort(key=_priority_score, reverse=True)
 
     selected: list[dict[str, Any]] = []
     selected_ids: set[str] = set()
 
+    # Dành tối đa 18 suất ưu tiên hàng đầu cho chủ đề Thiết kế Xây dựng / CAD / BIM / MCP kết nối CAD
+    cad_items = [c for c in candidates if _is_cad_aec_item(c)]
+    cad_items.sort(key=_priority_score, reverse=True)
+    cad_quota = min(18, max_candidates // 2)
+    for item in cad_items[:cad_quota]:
+        if item["id"] not in selected_ids and len(selected) < max_candidates:
+            selected.append(item)
+            selected_ids.add(item["id"])
+
+    by_source: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for item in candidates:
+        if item["id"] not in selected_ids:
+            by_source[item.get("source", "RSS")].append(item)
+
+    for src in by_source:
+        by_source[src].sort(key=_priority_score, reverse=True)
+
     # Round-robin giai đoạn đầu để đảm bảo đa dạng nguồn
     active_sources = list(by_source.keys())
-    per_source_quota = max(4, max_candidates // max(1, len(active_sources)))
+    remaining_slots = max(0, max_candidates - len(selected))
+    per_source_quota = max(3, remaining_slots // max(1, len(active_sources)))
     for src in active_sources:
         for item in by_source[src][:per_source_quota]:
             if item["id"] not in selected_ids and len(selected) < max_candidates:
@@ -170,6 +233,8 @@ def _normalize_category(raw_cat: str | None, fallback_item: dict[str, Any]) -> s
 
 def _infer_category_heuristic(item: dict[str, Any]) -> str:
     """Phân loại dự phòng dựa trên từ khóa và nguồn."""
+    if _is_cad_aec_item(item):
+        return "Thiết kế Xây dựng & CAD"
     text = f"{item.get('title', '')} {item.get('description', '')} {' '.join(item.get('tags', []))}".lower()
     source = item.get("source", "")
 
@@ -222,20 +287,22 @@ def _build_gemini_prompt(candidates: list[dict[str, Any]], min_score: int) -> st
         for c in candidates
     ]
 
-    return f"""Bạn là Biên tập viên Công nghệ cấp cao cho hệ thống "Tech Radar" dành cho kỹ sư phần mềm, DevOps và người yêu công nghệ tại Việt Nam.
+    return f"""Bạn là Biên tập viên Công nghệ cấp cao cho hệ thống "Tech Radar" dành cho kỹ sư thiết kế xây dựng công trình, hạ tầng giao thông, lập trình viên và người ứng dụng AI tại Việt Nam.
 
 Nhiệm vụ của bạn là thẩm định danh sách ứng viên JSON bên dưới:
 1. LOẠI BỎ toàn bộ tin rác, quảng cáo trá hình, tin drama/chính trị, bài than phiền thiếu giải pháp, hoặc nội dung quá sơ sài không có giá trị thực hành.
 2. CHẤM ĐIỂM `score` (số nguyên từ 1 đến 10) dựa trên: tính hữu ích thực tế, độ mới/độc đáo, chất lượng kỹ thuật, và khả năng áp dụng ngay.
+   - ĐẶC BIỆT ƯU TIÊN (+1 đến +2 điểm thực tiễn, miễn là có giá trị kỹ thuật thật) cho các dự án/công cụ về **Thiết kế xây dựng công trình, cầu đường, BIM, GIS và MCP Server / AI tự động hóa kết nối ZWCAD, AutoCAD, ADSCivil, Civil 3D, Revit, FreeCAD, BricsCAD, QGIS, AutoLISP, DXF/DWG**.
 3. CHỈ GIỮ LẠI các mục đạt `score >= {min_score}`.
-4. PHÂN LOẠI CHÍNH XÁC mỗi mục được giữ lại vào ĐÚNG 1 trong 4 nhóm sau:
+4. PHÂN LOẠI CHÍNH XÁC mỗi mục được giữ lại vào ĐÚNG 1 trong 5 nhóm sau:
+   - "Thiết kế Xây dựng & CAD" (MCP kết nối AutoCAD/ZWCAD/Revit/FreeCAD/QGIS, tự động hóa bản vẽ DWG/DXF/AutoLISP, phần mềm/công cụ thiết kế công trình, cầu đường, ADSCivil, Civil 3D, BIM/IFC)
    - "Repo/Code" (thư viện, framework, mã nguồn, CLI tool, boilerplate cho lập trình viên)
    - "Phần mềm miễn phí" (ứng dụng FOSS, công cụ self-hosted, phần mềm desktop/web miễn phí dùng ngay)
-   - "AI Skills" (AI agent skills, MCP server, prompt/workflow AI, công cụ LLM/local AI)
+   - "AI Skills" (AI agent skills, MCP server tổng quát, prompt/workflow AI, công cụ LLM/local AI)
    - "Mẹo & Thủ thuật" (bài hướng dẫn thực chiến, mẹo tăng năng suất, kinh nghiệm tối ưu hệ thống)
 5. VIẾT TIẾNG VIỆT tự nhiên, sắc bén, chuyên nghiệp:
    - `summary_vi`: 2-3 câu súc tích giải thích công cụ/bài viết làm gì và giải quyết bài toán cụ thể nào.
-   - `use_case_vi`: 1 câu gợi ý tình huống ứng dụng thực tế ngay trong công việc hoặc dự án cá nhân.
+   - `use_case_vi`: 1 câu gợi ý tình huống ứng dụng thực tế ngay trong công việc thiết kế công trình / CAD / dự án kỹ thuật.
    - `tags`: mảng tối đa 3 từ khóa ngắn gọn, không dấu `#`.
 
 ĐỊNH DẠNG ĐẦU RA BẮT BUỘC (chỉ trả về JSON hợp lệ theo cấu trúc này):
@@ -244,7 +311,7 @@ Nhiệm vụ của bạn là thẩm định danh sách ứng viên JSON bên dư
     {{
       "id": "giữ nguyên id từ ứng viên đầu vào",
       "title": "tên gọn gàng, rõ ràng",
-      "category": "Repo/Code | Phần mềm miễn phí | AI Skills | Mẹo & Thủ thuật",
+      "category": "Thiết kế Xây dựng & CAD | Repo/Code | Phần mềm miễn phí | AI Skills | Mẹo & Thủ thuật",
       "score": 8,
       "summary_vi": "2-3 câu tiếng Việt súc tích...",
       "use_case_vi": "1 câu gợi ý ứng dụng thực tế...",
@@ -284,6 +351,7 @@ def fallback_curate(
     curated: list[dict[str, Any]] = []
 
     use_case_templates = {
+        "Thiết kế Xây dựng & CAD": "Kết nối AI/MCP hoặc tự động hóa thao tác bản vẽ trên ZWCAD, AutoCAD, ADSCivil, Civil 3D và quy trình thiết kế công trình.",
         "Repo/Code": "Tham khảo mã nguồn hoặc tích hợp trực tiếp vào dự án cá nhân để rút ngắn thời gian phát triển.",
         "Phần mềm miễn phí": "Cài đặt thử nghiệm hoặc tự triển khai (self-host) để thay thế các phần mềm trả phí hằng ngày.",
         "AI Skills": "Kết hợp vào quy trình làm việc với AI Agent hoặc MCP để tự động hóa các tác vụ lặp lại.",

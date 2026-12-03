@@ -12,19 +12,59 @@
     ],
     "days_back": 14,
     "min_stars": 20,
-    "per_topic_limit": 8
+    "per_topic_limit": 8,
+    "priority_queries": [
+      {
+        "name": "AutoCAD MCP",
+        "q": "autocad mcp",
+        "min_stars": 1,
+        "days_back": 365,
+        "limit": 6
+      },
+      {
+        "name": "ZWCAD & AutoLISP Automation",
+        "q": "zwcad OR (autolisp automation)",
+        "min_stars": 1,
+        "days_back": 365,
+        "limit": 6
+      },
+      {
+        "name": "Civil 3D & ADSCivil",
+        "q": "civil3d OR adscivil OR \"civil engineering\" mcp",
+        "min_stars": 1,
+        "days_back": 365,
+        "limit": 6
+      },
+      {
+        "name": "BIM / Revit / FreeCAD MCP",
+        "q": "(revit mcp) OR (freecad mcp) OR (bim mcp)",
+        "min_stars": 2,
+        "days_back": 365,
+        "limit": 6
+      },
+      {
+        "name": "CAD / DXF / QGIS MCP",
+        "q": "(cad mcp) OR (qgis mcp) OR (ezdxf mcp)",
+        "min_stars": 2,
+        "days_back": 365,
+        "limit": 6
+      }
+    ]
   },
   "reddit": {
     "enabled": true,
     "subreddits": [
+      "AutoCAD",
+      "civilengineering",
+      "BIM",
       "selfhosted",
       "opensource",
       "LocalLLaMA",
       "SideProject"
     ],
     "sort": "hot",
-    "limit_per_subreddit": 10,
-    "min_upvotes": 15
+    "limit_per_subreddit": 8,
+    "min_upvotes": 10
   },
   "hacker_news": {
     "enabled": true,
@@ -45,6 +85,18 @@
     "min_reactions": 5
   },
   "custom_rss": [
+    {
+      "name": "Through the Interface (AutoCAD/CAD API)",
+      "url": "https://www.keanw.com/atom.xml",
+      "enabled": true,
+      "limit": 6
+    },
+    {
+      "name": "FreeCAD Blog",
+      "url": "https://blog.freecad.org/feed/",
+      "enabled": true,
+      "limit": 5
+    },
     {
       "name": "Simon Willison's Weblog",
       "url": "https://simonwillison.net/atom/everything/",
@@ -71,7 +123,7 @@
       "gemini-3.5-flash-lite"
     ],
     "max_retries_per_model": 3,
-    "max_candidates": 45,
+    "max_candidates": 55,
     "min_score": 7,
     "archive_limit": 500,
     "seen_urls_limit": 5000

@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Tech Radar - Hệ thống săn Repo GitHub, Phần mềm miễn phí (FOSS), AI Skills và Mẹo/Thủ thuật thực chiến tự động mỗi ngày." />
-  <title>Tech Radar — Săn Repo, FOSS, AI Skills &amp; Thủ thuật</title>
+  <meta name="description" content="Tech Radar - Hệ thống săn công cụ Thiết kế Xây dựng & CAD (MCP ZWCAD, AutoCAD, ADSCivil), Repo GitHub, FOSS, AI Skills và Thủ thuật tự động mỗi ngày." />
+  <title>Tech Radar — Thiết kế Xây dựng/CAD (MCP), Repo, FOSS &amp; AI Skills</title>
 
   <!-- Prevent dark-mode flash before Tailwind loads -->
   <script>
@@ -180,7 +180,7 @@
           <input
             id="searchInput"
             type="search"
-            placeholder="Tìm theo tên, tóm tắt, tag... (nhấn /)"
+            placeholder="Tìm theo tên, tóm tắt, tag... (VD: AutoCAD, ZWCAD, MCP, Civil...)"
             autocomplete="off"
             class="w-full pl-10 pr-9 py-2.5 rounded-xl text-sm bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 focus:border-indigo-500 transition-shadow"
           />
@@ -297,6 +297,7 @@
 
       const CATEGORIES = [
         'Tất cả',
+        'Thiết kế Xây dựng & CAD',
         'Repo/Code',
         'Phần mềm miễn phí',
         'AI Skills',
@@ -450,6 +451,8 @@
 
       function getCategoryStyle(category) {
         switch (category) {
+          case 'Thiết kế Xây dựng & CAD':
+            return 'bg-cyan-50 text-cyan-800 border-cyan-300/80 dark:bg-cyan-950/70 dark:text-cyan-200 dark:border-cyan-700/70';
           case 'Repo/Code':
             return 'bg-indigo-50 text-indigo-700 border-indigo-200/80 dark:bg-indigo-950/60 dark:text-indigo-300 dark:border-indigo-800/70';
           case 'Phần mềm miễn phí':

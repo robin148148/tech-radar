@@ -198,6 +198,74 @@ def fetch_github(cfg: dict[str, Any], fetched_at: str) -> list[dict[str, Any]]:
             logger.warning("GitHub fetch failed for topic '%s': %s", topic, exc)
 
     logger.info("GitHub fetched %d items across %d topics.", len(results), len(topics))
+
+    priority_queries: list[dict[str, Any]] = cfg.get("priority_queries", [])
+    priority_count = 0
+    for pq in priority_queries:
+        q_raw = (pq.get("q") or "").strip()
+        if not q_raw:
+            continue
+        pq_name = pq.get("name") or q_raw
+        pq_days = int(pq.get("days_back", 365))
+        pq_min_stars = int(pq.get("min_stars", 1))
+        pq_limit = int(pq.get("limit", 6))
+        pq_since = (datetime.now(timezone.utc) - timedelta(days=pq_days)).strftime("%Y-%m-%d")
+        try:
+            query = f"{q_raw} stars:>={pq_min_stars} pushed:>={pq_since} archived:false"
+            params = {
+                "q": query,
+                "sort": "updated",
+                "order": "desc",
+                "per_page": pq_limit,
+            }
+            resp = requests.get(
+                "https://api.github.com/search/repositories",
+                headers=headers,
+                params=params,
+                timeout=REQUEST_TIMEOUT,
+            )
+            if resp.status_code == 403:
+                logger.warning("GitHub API rate limit hit on priority query '%s'. Stopping.", pq_name)
+                break
+            resp.raise_for_status()
+            payload = resp.json()
+
+            for repo in payload.get("items", []):
+                url = repo.get("html_url", "")
+                canon = canonicalize_url(url)
+                if not canon or canon in seen_local:
+                    continue
+                seen_local.add(canon)
+
+                repo_topics = repo.get("topics") or []
+                lang = repo.get("language")
+                tags = list(dict.fromkeys([t for t in (["cad-xay-dung", lang] + repo_topics[:3]) if t]))[:5]
+                desc = strip_html(repo.get("description") or "", 400)
+                stars = int(repo.get("stargazers_count") or 0)
+                published = parse_to_iso_utc(repo.get("pushed_at") or repo.get("created_at"), fetched_at)
+
+                results.append(
+                    {
+                        "id": generate_item_id(canon),
+                        "title": repo.get("full_name") or repo.get("name") or "Untitled Repo",
+                        "url": url,
+                        "canonical_url": canon,
+                        "source": "GitHub",
+                        "stars_or_votes": stars,
+                        "description": desc or f"GitHub repository matching priority CAD/AEC query: {pq_name}.",
+                        "tags": tags,
+                        "priority_topic": True,
+                        "published_at": published,
+                        "fetched_at": fetched_at,
+                    }
+                )
+                priority_count += 1
+            time.sleep(0.5)
+        except Exception as exc:
+            logger.warning("GitHub priority query failed for '%s': %s", pq_name, exc)
+
+    if priority_queries:
+        logger.info("GitHub priority CAD/AEC queries fetched %d additional items.", priority_count)
     return results
 
 
