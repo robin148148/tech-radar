@@ -1,7 +1,159 @@
 {
-  "updated_at": "2026-12-03T22:02:35Z",
-  "count": 95,
+  "updated_at": "2026-12-04T11:28:51Z",
+  "count": 103,
   "items": [
+    {
+      "id": "bc372924af02",
+      "title": "HP-MCP-Autocad: Điều khiển AutoCAD bằng Claude AI",
+      "url": "https://github.com/HuuPhucGL/HP-MCP-Autocad",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 5,
+      "summary_vi": "MCP Server mã nguồn mở cho phép Claude kết nối trực tiếp với phần mềm AutoCAD để đọc và thực thi lệnh vẽ tự động. Dự án tích hợp sẵn cơ chế chốt an toàn giúp bảo vệ dữ liệu, chống ghi đè hoặc vô tình xóa các bản vẽ DWG hiện hữu.",
+      "use_case_vi": "Tự động hóa bóc tách đối tượng hình học, kiểm tra lỗi bản vẽ thiết kế hạ tầng và xuất layer tự động mà không sợ hỏng file gốc.",
+      "tags": [
+        "AutoCAD",
+        "MCP Server",
+        "AutoLISP"
+      ],
+      "published_at": "2026-12-04T08:16:20Z",
+      "fetched_at": "2026-12-04T11:28:06Z",
+      "is_curated": true
+    },
+    {
+      "id": "7766f60b6276",
+      "title": "HP-skill-revit-VN: Bộ kỹ năng Revit bằng tiếng Việt cho Claude",
+      "url": "https://github.com/HuuPhucGL/HP-skill-revit-VN",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 2,
+      "summary_vi": "Bộ Agent Skill chuyên biệt dành cho Revit 2024 viết bằng C# và giao thức MCP, hỗ trợ ra lệnh bằng tiếng Việt. Công cụ giúp AI dựng mô hình phần tử công trình, hỗ trợ triển khai bản vẽ kỹ thuật và tự động trích xuất bảng thống kê khối lượng.",
+      "use_case_vi": "Bốc tách khối lượng bê tông, cốt thép tự động và rà soát va chạm cấu kiện trong mô hình BIM Revit thông qua câu lệnh tự nhiên.",
+      "tags": [
+        "Revit",
+        "BIM",
+        "MCP Server"
+      ],
+      "published_at": "2026-12-04T02:47:51Z",
+      "fetched_at": "2026-12-04T11:28:06Z",
+      "is_curated": true
+    },
+    {
+      "id": "69d93a5abb0c",
+      "title": "AutoCAD MCP: Tự động hóa bản vẽ AutoCAD và DXF qua AI",
+      "url": "https://github.com/SHMH-MCPs/autocad-mcp-releases",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 1,
+      "summary_vi": "Máy chủ MCP miễn phí tương thích với các phiên bản AutoCAD từ 2020 đến 2027 và hỗ trợ xử lý trực tiếp tệp DXF. Cho phép các trợ lý AI như Claude, ChatGPT hoặc Cursor trực tiếp đọc hiểu, chỉnh sửa và vẽ mới các đối tượng CAD.",
+      "use_case_vi": "Kiểm tra tuân thủ quy chuẩn bản vẽ kết cấu/giao thông và tự động sinh bản vẽ mặt bằng từ dữ liệu tọa độ DXF.",
+      "tags": [
+        "AutoCAD",
+        "DXF",
+        "AEC"
+      ],
+      "published_at": "2026-12-04T11:24:40Z",
+      "fetched_at": "2026-12-04T11:28:06Z",
+      "is_curated": true
+    },
+    {
+      "id": "7e2258c27f96",
+      "title": "Kinh nghiệm kết hợp AI Agent và Bộ giải Vật lý Kỹ thuật",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "source": "HN",
+      "category": "Mẹo & Thủ thuật",
+      "score": 8,
+      "stars_or_votes": 625,
+      "summary_vi": "Bài chia sẻ sâu sắc từ kỹ sư thiết kế phần cứng 23 năm kinh nghiệm về phương pháp xây dựng phần mềm mô phỏng vật lý kỹ thuật solo. Tác giả kết hợp LLM để lập các phương trình số học tượng trưng và bàn giao việc tính toán cho bộ giải tất định độc lập.",
+      "use_case_vi": "Áp dụng mô hình kết hợp LLM với solver chuyên biệt để tự động hóa tính toán kết cấu và tối ưu hóa thông số dầm cầu đường.",
+      "tags": [
+        "Kỹ thuật Công trình",
+        "AI Workflow",
+        "Mô phỏng"
+      ],
+      "published_at": "2026-12-04T00:55:48Z",
+      "fetched_at": "2026-12-04T11:28:06Z",
+      "is_curated": true
+    },
+    {
+      "id": "a15dc77884f5",
+      "title": "AgentCAD: Bộ công cụ CLI và MCP CAD cho AI Agent",
+      "url": "https://github.com/jdilla1277/agentcad",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 233,
+      "summary_vi": "Giao diện dòng lệnh và MCP Server được tối ưu hóa cho AI Agent dựa trên thư viện mô hình hóa tham số build123d. Dự án cung cấp môi trường lập trình hình học vững chắc, giúp LLM xuất ra các tệp CAD tiêu chuẩn thông qua mã nguồn Python ngắn gọn.",
+      "use_case_vi": "Tích hợp vào agent tự động thiết kế cấu kiện kết cấu thép chuẩn hóa hoặc phụ kiện lắp ghép cơ điện (MEP).",
+      "tags": [
+        "Python",
+        "Parametric CAD",
+        "build123d"
+      ],
+      "published_at": "2026-12-04T10:43:57Z",
+      "fetched_at": "2026-12-04T11:28:06Z",
+      "is_curated": true
+    },
+    {
+      "id": "0f1c0e662c44",
+      "title": "mesh2cad: Chuyển đổi lưới 3D thành mô hình CAD tham số",
+      "url": "https://github.com/emirmrkaljevic/mesh2cad",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 180,
+      "summary_vi": "Công cụ CLI và máy chủ MCP giúp chuyển đổi dữ liệu lưới 3D (STL, OBJ, PLY) thành định dạng CAD tham số (STEP, CadQuery, OpenSCAD, FreeCAD). Hệ thống sử dụng thuật toán khớp khối cơ bản để tái tạo vật thể cơ khí chính xác thay vì bề mặt đa giác thô.",
+      "use_case_vi": "Chuyển dữ liệu quét 3D địa hình, hầm công trình hoặc chi tiết đúc sẵn thành mô hình vật thể CAD để hiệu chỉnh trong FreeCAD.",
+      "tags": [
+        "FreeCAD",
+        "Reverse Engineering",
+        "MCP Server"
+      ],
+      "published_at": "2026-12-04T09:17:28Z",
+      "fetched_at": "2026-12-04T11:28:06Z",
+      "is_curated": true
+    },
+    {
+      "id": "b757d6239a3d",
+      "title": "Tối ưu chi phí và tốc độ làm việc với Claude Code",
+      "url": "https://dev.to/necoz/make-claude-code-lean-spend-less-move-faster-get-more-done-e1h",
+      "source": "Dev.to",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 32,
+      "summary_vi": "Tổng hợp 4 thói quen cốt lõi giúp dọn dẹp ngữ cảnh và hạn chế tiêu hao token vô ích khi lập trình với công cụ dòng lệnh Claude Code. Kèm theo ví dụ thực tế giúp kỹ sư tăng tốc độ phản hồi và nâng cao độ chính xác khi tạo mã nguồn.",
+      "use_case_vi": "Giảm chi phí gọi API và tăng tính ổn định khi dùng AI viết script AutoLISP hoặc add-in C# tự động hóa CAD.",
+      "tags": [
+        "Claude Code",
+        "Tối ưu Prompt",
+        "Productivity"
+      ],
+      "published_at": "2026-12-04T07:35:33Z",
+      "fetched_at": "2026-12-04T11:28:06Z",
+      "is_curated": true
+    },
+    {
+      "id": "f8d312d8f1d8",
+      "title": "PaaS siêu nhẹ thay thế Coolify viết bằng Go",
+      "url": "https://dev.to/thegdsks/i-built-a-lightweight-coolify-style-paas-one-go-binary-200-mb-idle-no-postgres-to-babysit-5168",
+      "source": "Dev.to",
+      "category": "Phần mềm miễn phí",
+      "score": 7,
+      "stars_or_votes": 9,
+      "summary_vi": "Nền tảng triển khai ứng dụng tự lưu trữ (self-hosted PaaS) gói gọn trong một file thực thi Go duy nhất, chỉ tiêu tốn khoảng 200MB RAM khi chạy nền. Không yêu cầu cài đặt cụm cơ sở dữ liệu nặng nề, phù hợp để triển khai nhanh các công cụ nội bộ.",
+      "use_case_vi": "Dựng máy chủ nội bộ gọn nhẹ trên VPS văn phòng để chạy các webhook xử lý dữ liệu GIS hoặc API tự động hóa hồ sơ thiết kế.",
+      "tags": [
+        "DevOps",
+        "Self-Hosted",
+        "Golang"
+      ],
+      "published_at": "2026-12-03T20:09:21Z",
+      "fetched_at": "2026-12-04T11:28:06Z",
+      "is_curated": true
+    },
     {
       "id": "25de4624a261",
       "title": "puran-water/autocad-mcp",
