@@ -1,7 +1,159 @@
 {
-  "updated_at": "2026-12-04T11:28:51Z",
-  "count": 103,
+  "updated_at": "2026-12-05T04:10:03Z",
+  "count": 111,
   "items": [
+    {
+      "id": "a66144096ab3",
+      "title": "Horizun Revit MCP - Tự động hóa Revit bằng AI",
+      "url": "https://github.com/HorizunGroup/horizun-revit-mcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 107,
+      "summary_vi": "Máy chủ MCP mã nguồn mở kết nối các mô hình AI trực tiếp với Autodesk Revit (phiên bản 2023–2027). Dự án đi kèm bộ cài đặt Windows độc lập, hỗ trợ tự động hóa kiểm tra mô hình BIM, quản lý thư viện Family và kiểm định dữ liệu công trình theo kiểu dữ liệu định sẵn mà không cần cài đặt .NET SDK hay Git.",
+      "use_case_vi": "Tự động hóa kiểm tra xung đột và rà soát thông số thuộc tính của các Family trong dự án BIM Revit trước khi phát hành bản vẽ.",
+      "tags": [
+        "Revit",
+        "BIM",
+        "MCP Server"
+      ],
+      "published_at": "2026-12-05T02:47:58Z",
+      "fetched_at": "2026-12-05T04:09:10Z",
+      "is_curated": true
+    },
+    {
+      "id": "e1b7766dba20",
+      "title": "AutoGAD - Điều khiển AutoCAD qua AI Agent và MCP",
+      "url": "https://github.com/dvdobrovolskiy/AutoGAD",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 7,
+      "summary_vi": "Giải pháp AI Agent mã nguồn mở AGPL-3.0 hỗ trợ thiết kế trực tiếp trong AutoCAD 2025/2026 thông qua giao thức MCP cục bộ. Hệ thống cho phép AI đọc hiểu cấu trúc bản vẽ DWG đang mở, tự động dựng hình từ phác thảo hoặc câu lệnh tự nhiên, đồng thời tích hợp khung chat trực tiếp với Claude và các mô hình chuẩn OpenAI.",
+      "use_case_vi": "Ra lệnh bằng ngôn ngữ tự nhiên để AI tự động vẽ tim tuyến, bố trí sơ bộ mặt bằng hoặc xuất tự động các chi tiết từ file DWG sẵn có.",
+      "tags": [
+        "AutoCAD",
+        "DWG",
+        "AI Agent"
+      ],
+      "published_at": "2026-12-04T18:34:32Z",
+      "fetched_at": "2026-12-05T04:09:10Z",
+      "is_curated": true
+    },
+    {
+      "id": "401c6af5b51d",
+      "title": "Vercel Agent Browser - CLI tự động hóa trình duyệt cho AI Agent",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "source": "GitHub",
+      "category": "Repo/Code",
+      "score": 8,
+      "stars_or_votes": 55543,
+      "summary_vi": "Công cụ dòng lệnh hiệu năng cao viết bằng Rust của Vercel Labs, thiết kế riêng để AI agent tự động hóa các tác vụ trên trình duyệt web. Thư viện cung cấp khả năng điều hướng, trích xuất DOM và tương tác với trang web một cách chuẩn hóa, an toàn và tối ưu tài nguyên.",
+      "use_case_vi": "Xây dựng AI bot tự động thu thập báo cáo địa chất, dữ liệu giá vật liệu xây dựng hoặc chỉ tiêu quy hoạch từ các cổng thông tin trực tuyến.",
+      "tags": [
+        "Browser Automation",
+        "Rust",
+        "AI Agent"
+      ],
+      "published_at": "2026-12-05T04:01:41Z",
+      "fetched_at": "2026-12-05T04:09:10Z",
+      "is_curated": true
+    },
+    {
+      "id": "826533abe5ad",
+      "title": "Caddis - MCP Server cho Rhino, Revit và AutoCAD",
+      "url": "https://github.com/goswinr/Caddis",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 2,
+      "summary_vi": "Máy chủ giao thức MCP cho phép chạy môi trường F# Interactive bên trong các phần mềm thiết kế phổ biến như Rhino, Revit và AutoCAD. Công cụ này mở ra khả năng để các LLM hoặc lập trình viên tương tác, thao tác với hình học phức tạp và gọi trực tiếp API hình học của CAD/BIM trong thời gian thực.",
+      "use_case_vi": "Tạo kịch bản tính toán hình học phức tạp hoặc truy vấn phần tử mô hình Revit/AutoCAD thông qua giao tiếp tương tác với AI agent.",
+      "tags": [
+        "Rhino",
+        "Revit",
+        "AutoCAD"
+      ],
+      "published_at": "2026-12-04T12:52:34Z",
+      "fetched_at": "2026-12-05T04:09:10Z",
+      "is_curated": true
+    },
+    {
+      "id": "0995a862b895",
+      "title": "FreeCAD 26.3 - Bản phát hành phần mềm CAD mã nguồn mở",
+      "url": "https://www.freecad.org/news/freecad-26-3-is-out/",
+      "source": "RSS",
+      "category": "Phần mềm miễn phí",
+      "score": 8,
+      "stars_or_votes": 0,
+      "summary_vi": "Bản cập nhật lớn của phần mềm thiết kế mô hình 3D tham số mã nguồn mở FreeCAD. Bản phát hành mang đến nhiều tối ưu hóa về hiệu năng dựng hình, sửa lỗi tương thích dữ liệu và cải tiến các workbench phục vụ mô hình hóa cơ khí, kiến trúc và xây dựng (BIM/Arch).",
+      "use_case_vi": "Triển khai phần mềm thiết kế 3D/BIM miễn phí không bản quyền cho doanh nghiệp tư vấn kỹ thuật và xưởng cơ khí.",
+      "tags": [
+        "FreeCAD",
+        "OpenSource",
+        "CAD 3D"
+      ],
+      "published_at": "2026-12-03T00:00:00Z",
+      "fetched_at": "2026-12-05T04:09:10Z",
+      "is_curated": true
+    },
+    {
+      "id": "1feecca3c278",
+      "title": "Zero-Knowledge MCP Bridge - Cầu nối an toàn cho Claude.ai sửa code",
+      "url": "https://dev.to/necoz/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-580b",
+      "source": "Dev.to",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 45,
+      "summary_vi": "Giải pháp cầu nối mã nguồn mở áp dụng kiến trúc zero-knowledge giúp người dùng Claude.ai trên nền tảng web có thể đọc và sửa đổi mã nguồn trong máy tính cá nhân an toàn qua MCP. Công cụ loại bỏ thao tác sao chép thủ công mà vẫn đảm bảo tính bảo mật và quyền kiểm soát thư mục cục bộ.",
+      "use_case_vi": "Cho phép Claude xử lý và tối ưu hóa các đoạn mã AutoLISP, C# plugin Revit hoặc script Python nội bộ ngay trên máy trạm mà không lo rò rỉ dữ liệu.",
+      "tags": [
+        "Claude",
+        "MCP Bridge",
+        "BaoMat"
+      ],
+      "published_at": "2026-12-04T15:01:10Z",
+      "fetched_at": "2026-12-05T04:09:10Z",
+      "is_curated": true
+    },
+    {
+      "id": "bceb79d62932",
+      "title": "Hướng dẫn tạo mảng đối tượng uốn cong trong FreeCAD",
+      "url": "https://www.freecad.org/news/tutorial-curved-arrays/",
+      "source": "RSS",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 0,
+      "summary_vi": "Bài hướng dẫn chi tiết cách thiết lập và tạo các mảng chi tiết uốn lượn (Curved Arrays) trong FreeCAD. Kỹ thuật này giúp kỹ sư phân bổ chính xác các kết cấu hoặc phụ kiện chạy dọc theo đường cong tham số phức tạp mà không làm sai lệch hướng đối tượng.",
+      "use_case_vi": "Bố trí tự động lan can cầu, cột đèn chiếu sáng hoặc thanh giằng uốn lượn dọc theo đường cong tim tuyến trong mô hình 3D.",
+      "tags": [
+        "FreeCAD",
+        "ThuThuatCAD",
+        "Modeling"
+      ],
+      "published_at": "2026-11-30T00:00:00Z",
+      "fetched_at": "2026-12-05T04:09:10Z",
+      "is_curated": true
+    },
+    {
+      "id": "36e2399f9cd8",
+      "title": "Datasette Lite - Phân tích dữ liệu SQLite trên trình duyệt với WebAssembly",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "source": "RSS",
+      "category": "Phần mềm miễn phí",
+      "score": 7,
+      "stars_or_votes": 0,
+      "summary_vi": "Phiên bản Datasette chạy hoàn toàn phía client trong trình duyệt web nhờ công nghệ WebAssembly và Pyodide. Người dùng có thể mở, truy vấn SQL và trực quan hóa bảng tính hoặc tệp cơ sở dữ liệu SQLite tức thì mà không cần cài đặt Python hay máy chủ phụ trợ.",
+      "use_case_vi": "Kiểm tra nhanh khối lượng bóc tách công trình và cơ sở dữ liệu GIS/thuộc tính tuyến đường từ file SQLite mà không cần cài phần mềm nặng.",
+      "tags": [
+        "Datasette",
+        "WebAssembly",
+        "SQLite"
+      ],
+      "published_at": "2026-12-04T23:34:10Z",
+      "fetched_at": "2026-12-05T04:09:10Z",
+      "is_curated": true
+    },
     {
       "id": "bc372924af02",
       "title": "HP-MCP-Autocad: Điều khiển AutoCAD bằng Claude AI",
