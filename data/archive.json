@@ -1,7 +1,197 @@
 {
-  "updated_at": "2026-12-05T04:10:03Z",
-  "count": 111,
+  "updated_at": "2026-12-06T03:45:37Z",
+  "count": 121,
   "items": [
+    {
+      "id": "9aac17e9b65b",
+      "title": "dwg-mcp: Điều khiển và biên tập AutoCAD qua MCP",
+      "url": "https://github.com/bimwright/dwg-mcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 10,
+      "stars_or_votes": 42,
+      "summary_vi": "Cổng kết nối Model Context Protocol cho Autodesk AutoCAD các phiên bản 2022-2027. Cung cấp API để AI truy vấn thực thể trong bản vẽ DWG, vẽ hình học, chèn block, tạo kích thước (dimension), xuất DXF và thực thi script C# trực tiếp.",
+      "use_case_vi": "Kết nối trợ lý AI để tự động bóc tách số lượng block, đo kích thước và kiểm tra quy chuẩn bản vẽ kết cấu DWG.",
+      "tags": [
+        "AutoCAD",
+        "DWG",
+        "MCP Server"
+      ],
+      "published_at": "2026-12-06T03:43:02Z",
+      "fetched_at": "2026-12-06T03:44:41Z",
+      "is_curated": true
+    },
+    {
+      "id": "ed7d69da5d2a",
+      "title": "civil3d-mcp: Cầu nối AI Agent với Autodesk Civil 3D",
+      "url": "https://github.com/medmonie/civil3d-mcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 10,
+      "stars_or_votes": 3,
+      "summary_vi": "MCP Server cục bộ giúp kết nối trực tiếp các trợ lý AI (Claude, ChatGPT, Codex) với Autodesk Civil 3D từ bản 2024 đến 2027. Cho phép AI đọc, dựng và chỉnh sửa tim tuyến (alignments), trắc dọc (profiles), mạng lưới đường ống thoát nước, đồng thời hỗ trợ nhập liệu SewerGEMS/WaterGEMS và xuất bản vẽ tự động theo template.",
+      "use_case_vi": "Tự động hóa sinh bình đồ, trắc dọc tuyến giao thông hoặc xuất hồ sơ mạng lưới cấp thoát nước trên Civil 3D thông qua câu lệnh tự nhiên.",
+      "tags": [
+        "Civil 3D",
+        "MCP Server",
+        "Hạ tầng kỹ thuật"
+      ],
+      "published_at": "2026-12-05T20:29:46Z",
+      "fetched_at": "2026-12-06T03:44:41Z",
+      "is_curated": true
+    },
+    {
+      "id": "a9e22dad801d",
+      "title": "CenturyMesh/Ark: CAD tham số mã nguồn mở tương thích AI Agent",
+      "url": "https://github.com/CenturyMesh/Ark",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 2,
+      "summary_vi": "Nền tảng CAD tham số mã nguồn mở xây dựng trên lõi Open CASCADE dành cho cả người dùng và AI agent. Hỗ trợ giao diện thiết kế trực quan trên Windows và chế độ dòng lệnh không đầu (headless CLI/MCP) trên Linux.",
+      "use_case_vi": "Xây dựng pipeline dựng mô hình hình học 3D tham số tự động trong môi trường CI/CD hoặc qua AI agent.",
+      "tags": [
+        "CAD 3D",
+        "Open CASCADE",
+        "Tham số"
+      ],
+      "published_at": "2026-12-06T00:42:12Z",
+      "fetched_at": "2026-12-06T03:44:41Z",
+      "is_curated": true
+    },
+    {
+      "id": "ba03d56bcb4a",
+      "title": "cadflow-mcp: Tự động hóa thiết kế AutoCAD & Headless DXF",
+      "url": "https://github.com/lucasmdg/cadflow-mcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 1,
+      "summary_vi": "Máy chủ MCP viết bằng Python hỗ trợ tương tác với AutoCAD qua COM/ActiveX và xử lý file DXF không cần mở giao diện (headless). Tích hợp các module tính toán kỹ thuật, thiết kế tham số (parametric) và thị giác máy tính hỗ trợ kiểm tra bản vẽ.",
+      "use_case_vi": "Chạy ngầm script xử lý hàng loạt file DXF/DWG từ xa và tự động tính toán kiểm tra kết cấu cơ bản.",
+      "tags": [
+        "AutoCAD",
+        "DXF",
+        "Tự động hóa CAD"
+      ],
+      "published_at": "2026-12-05T16:04:28Z",
+      "fetched_at": "2026-12-06T03:44:41Z",
+      "is_curated": true
+    },
+    {
+      "id": "668711a6e107",
+      "title": "headroom: Nén context và dữ liệu JSON cho AI Agent",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "source": "GitHub",
+      "category": "AI Skills",
+      "score": 8,
+      "stars_or_votes": 81573,
+      "summary_vi": "Thư viện proxy và MCP server giúp nén dữ liệu đầu ra của tool, file logs và các chunk RAG trước khi gửi tới LLM. Giúp cắt giảm 20% token khi sinh mã và giảm tới 60-95% kích thước JSON mà vẫn giữ nguyên chất lượng phản hồi.",
+      "use_case_vi": "Tối ưu chi phí và tăng tốc độ xử lý khi truyền danh sách thuộc tính đối tượng CAD/GIS cồng kềnh cho AI phân tích.",
+      "tags": [
+        "Tối ưu LLM",
+        "MCP Server",
+        "Token Compression"
+      ],
+      "published_at": "2026-12-06T03:44:33Z",
+      "fetched_at": "2026-12-06T03:44:41Z",
+      "is_curated": true
+    },
+    {
+      "id": "577d91c08063",
+      "title": "Weavon: Trình biên dịch tài liệu siêu tốc thay thế Pandoc bằng Rust",
+      "url": "https://github.com/weavon/weavon",
+      "source": "HN",
+      "category": "Phần mềm miễn phí",
+      "score": 8,
+      "stars_or_votes": 343,
+      "summary_vi": "Công cụ thay thế Pandoc 3.13 viết bằng Rust với kích thước chỉ 9.3 MB, đạt tốc độ chuyển đổi nhanh hơn 15-50 lần. Điểm nổi bật là khả năng xuất trực tiếp file PDF chuyên nghiệp mà không cần cài đặt gói TeX Live dung lượng hàng gigabyte.",
+      "use_case_vi": "Tự động hóa xuất báo cáo thuyết minh kỹ thuật, quy chuẩn và hồ sơ dự án ra PDF từ định dạng Markdown mà không cần cài đặt môi trường nặng nề.",
+      "tags": [
+        "Tài liệu",
+        "PDF",
+        "Rust"
+      ],
+      "published_at": "2026-12-04T16:03:19Z",
+      "fetched_at": "2026-12-06T03:44:41Z",
+      "is_curated": true
+    },
+    {
+      "id": "13f1228b9065",
+      "title": "geometryview: Trình xem mô hình STEP/STL tích hợp MCP",
+      "url": "https://github.com/atharvaaalok/geometryview",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 2,
+      "summary_vi": "Công cụ xem mô hình 3D định dạng STEP và STL đa nền tảng, cho phép soi chiếu chi tiết bên trong vật thể và duyệt toàn bộ thư mục mô hình. Hỗ trợ giao thức MCP giúp các ứng dụng AI dễ dàng tiếp cận và phân tích cấu trúc hình học.",
+      "use_case_vi": "Xem nhanh và phân tích các chi tiết cơ khí hoặc cấu kiện kết cấu 3D trước khi đưa vào mô hình tổng thể.",
+      "tags": [
+        "STEP",
+        "STL",
+        "3D Viewer"
+      ],
+      "published_at": "2026-12-06T01:02:59Z",
+      "fetched_at": "2026-12-06T03:44:41Z",
+      "is_curated": true
+    },
+    {
+      "id": "430c650960e8",
+      "title": "Hướng dẫn kiểm tra và nâng cấp khóa SSH/PGP sang chuẩn an toàn",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "source": "HN",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 347,
+      "summary_vi": "Bài viết kỹ thuật hướng dẫn chi tiết cách rà soát các khóa mã hóa sử dụng đường cong P-256, Ed25519 và Curve25519 trong hệ thống. Đưa ra lộ trình nâng cấp lên các thuật toán mạnh mẽ hơn để đảm bảo tính an toàn dài hạn trước các lỗ hổng mật mã.",
+      "use_case_vi": "Rà soát lại hạ tầng máy chủ nội bộ và tài khoản Git của văn phòng thiết kế để nâng cao bảo mật dữ liệu dự án.",
+      "tags": [
+        "Bảo mật",
+        "SSH Key",
+        "DevOps"
+      ],
+      "published_at": "2026-12-04T22:28:51Z",
+      "fetched_at": "2026-12-06T03:44:41Z",
+      "is_curated": true
+    },
+    {
+      "id": "415333925118",
+      "title": "Mistral Vibe: Coding Agent chuyên dụng cho repo quy mô lớn",
+      "url": "https://mistral.ai/products/vibe/",
+      "source": "HN",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 345,
+      "summary_vi": "Trợ lý lập trình dòng lệnh (CLI agent) do Mistral phát triển, tối ưu riêng cho việc điều hướng và xử lý các codebase lớn. Giúp lập trình viên tra cứu kiến trúc mã, refactor và triển khai tính năng mới một cách chuẩn xác.",
+      "use_case_vi": "Hỗ trợ refactor và bảo trì các hệ thống phần mềm kỹ thuật hoặc kho plugin CAD/BIM đồ sộ.",
+      "tags": [
+        "Coding Agent",
+        "Mistral AI",
+        "Lập trình"
+      ],
+      "published_at": "2026-12-05T15:38:36Z",
+      "fetched_at": "2026-12-06T03:44:41Z",
+      "is_curated": true
+    },
+    {
+      "id": "bca1cbf98923",
+      "title": "Datasette Agent: Trợ lý AI truy vấn và trực quan hóa dữ liệu SQLite",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "source": "RSS",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 0,
+      "summary_vi": "Trợ lý AI tích hợp trong hệ sinh thái Datasette, hỗ trợ khám phá, phân tích dữ liệu và tự động tạo biểu đồ chú thích trong SQLite. Cho phép người dùng ra lệnh bằng ngôn ngữ tự nhiên để truy xuất bảng biểu và thống kê.",
+      "use_case_vi": "Truy vấn nhanh cơ sở dữ liệu vật tư, khối lượng nghiệm thu công trình hoặc dữ liệu khảo sát hạ tầng lưu trong SQLite.",
+      "tags": [
+        "SQLite",
+        "Phân tích dữ liệu",
+        "AI Agent"
+      ],
+      "published_at": "2026-12-05T23:57:34Z",
+      "fetched_at": "2026-12-06T03:44:41Z",
+      "is_curated": true
+    },
     {
       "id": "a66144096ab3",
       "title": "Horizun Revit MCP - Tự động hóa Revit bằng AI",
