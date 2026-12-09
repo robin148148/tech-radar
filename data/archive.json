@@ -1,7 +1,159 @@
 {
-  "updated_at": "2026-12-08T08:05:27Z",
-  "count": 140,
+  "updated_at": "2026-12-09T07:34:43Z",
+  "count": 148,
   "items": [
+    {
+      "id": "cf29b9433d79",
+      "title": "cad-agent-foundation: Nền Tảng MCP & CLI Cho AutoCAD Agent",
+      "url": "https://github.com/capskov/cad-agent-foundation",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 3,
+      "summary_vi": "Bộ công cụ CLI và MCP server thiết kế chuẩn mực cho AI agent thao tác trực tiếp với lõi AutoCAD. Cung cấp các hàm CAD gốc, xử lý đối tượng proxy, giới hạn khung nhìn tính toán, sửa đường dẫn tham chiếu raster và phản hồi trạng thái ghi/lưu bản vẽ tức thì.",
+      "use_case_vi": "Tích hợp vào Claude Code hoặc tác nhân AI để tự động chuẩn hóa bản vẽ DWG, kiểm tra liên kết file Xref và dọn rác đối tượng lỗi trong hồ sơ thiết kế kỹ thuật.",
+      "tags": [
+        "AutoCAD",
+        "MCP",
+        "Automation"
+      ],
+      "published_at": "2026-12-09T04:29:48Z",
+      "fetched_at": "2026-12-09T07:32:54Z",
+      "is_curated": true
+    },
+    {
+      "id": "ccfd729fc011",
+      "title": "autocad-mcp: MCP Server Tự Động Hóa Dự Án AutoCAD & Plant 3D",
+      "url": "https://github.com/OrygnsCode/autocad-mcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 2,
+      "summary_vi": "MCP server chuyên dụng cho phép các AI agent can thiệp trực tiếp vào dự án AutoCAD và bộ công cụ AutoCAD Plant 3D. Hỗ trợ truy xuất và chỉnh sửa dữ liệu thực tế gồm sơ đồ P&ID, hệ thống đường ống 3D, thiết bị công nghệ, kết cấu thép và bản vẽ đẳng thước (isometric).",
+      "use_case_vi": "Tự động hóa bóc tách khối lượng đường ống, kiểm tra xung đột sơ đồ P&ID và chỉnh sửa nhanh mô hình 3D nhà máy công nghiệp qua câu lệnh ngôn ngữ tự nhiên.",
+      "tags": [
+        "AutoCAD",
+        "MCP Server",
+        "Plant 3D"
+      ],
+      "published_at": "2026-12-09T02:27:01Z",
+      "fetched_at": "2026-12-09T07:32:54Z",
+      "is_curated": true
+    },
+    {
+      "id": "a4f454708d05",
+      "title": "OmniCAD: Phần Mềm CAD 3D Tham Số Hóa Mã Nguồn Mở Tích Hợp MCP",
+      "url": "https://github.com/JerryblackVe/OmniCAD",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 9,
+      "summary_vi": "Phần mềm dựng hình CAD 3D tham số hóa miễn phí viết bằng Python dựa trên nhân OpenCascade và giao diện PySide6. Điểm đột phá là tích hợp sẵn MCP server và giao diện dòng lệnh (CLI), giúp AI agent có thể trực tiếp sinh và tinh chỉnh hình học 3D phức tạp.",
+      "use_case_vi": "Ứng dụng làm nền tảng CAD mở giá rẻ để tự động sinh cấu kiện kết cấu thép hoặc mô hình in 3D tham số hóa từ prompt của kỹ sư.",
+      "tags": [
+        "Parametric CAD",
+        "OpenCascade",
+        "MCP Server"
+      ],
+      "published_at": "2026-12-09T05:38:54Z",
+      "fetched_at": "2026-12-09T07:32:54Z",
+      "is_curated": true
+    },
+    {
+      "id": "cec7ffda1c34",
+      "title": "InterCraft: Quan Sát LLM Dựng Hình CAD Tham Số Thời Gian Thực",
+      "url": "https://github.com/alaskai/InterCraft",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 2,
+      "summary_vi": "Hệ thống hiển thị trực quan quy trình mô hình hóa CAD từng bước của mô hình ngôn ngữ lớn theo thời gian thực. Dự án kết hợp bộ render hiệu năng cao bằng Rust (egui + wgpu), nhân xử lý hình học build123d và giao thức MCP server.",
+      "use_case_vi": "Giám sát trực quan và kiểm soát độ chính xác khi giao AI tự động thiết kế các chi tiết hình học tham số phức tạp trong dự án cơ điện và kết cấu.",
+      "tags": [
+        "CAD",
+        "Rust",
+        "Parametric Modeling"
+      ],
+      "published_at": "2026-12-09T07:04:29Z",
+      "fetched_at": "2026-12-09T07:32:54Z",
+      "is_curated": true
+    },
+    {
+      "id": "6ea46def6d84",
+      "title": "Mô Hình Hybrid AI: Kết Hợp LLM Cục Bộ Và Claude Giảm Chi Phí Thực Chiến",
+      "url": "https://dev.to/jeethendra_kumar_d59245b5/let-local-models-do-the-heavy-lifting-keep-claude-for-the-thinking-70-measured-sessions-578h",
+      "source": "Dev.to",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 11,
+      "summary_vi": "Bài viết chia sẻ bài học thực nghiệm qua 70 phiên làm việc thực tế với giải pháp Hybrid Assist: giao tác vụ nặng như đọc tài liệu lớn và sinh bản thảo thô cho LLM cục bộ (Ollama), đồng thời chỉ sử dụng Claude cho khâu phân tích tư duy phản biện. Tác giả chỉ rõ các lỗi thường gặp và giải pháp khắc phục cụ thể.",
+      "use_case_vi": "Thiết lập quy trình bóc tách thuyết minh kỹ thuật và tiêu chuẩn xây dựng dày hàng trăm trang mà không làm phát sinh chi phí API token lớn.",
+      "tags": [
+        "Ollama",
+        "Claude",
+        "AI Workflow"
+      ],
+      "published_at": "2026-12-08T03:53:27Z",
+      "fetched_at": "2026-12-09T07:32:54Z",
+      "is_curated": true
+    },
+    {
+      "id": "49d039f96735",
+      "title": "Scriber: CAD 2D Hiệu Năng Cao Bằng Rust Hỗ Trợ Điều Khiển Bằng AI",
+      "url": "https://github.com/ExeQue/scriber",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 7,
+      "stars_or_votes": 2,
+      "summary_vi": "Công cụ CAD 2D viết bằng Rust dành riêng cho các tác vụ cắt laser và gia công chính xác, tương thích với hệ thống phím lệnh quen thuộc kiểu AutoCAD. Phần mềm trang bị sẵn MCP server cho phép kỹ sư dùng AI agent để tạo và xuất bản vẽ vector chuẩn xác.",
+      "use_case_vi": "Tạo nhanh các chi tiết bản mã, cấu kiện kim loại tấm 2D thông qua trợ lý AI và xuất thẳng sang định dạng máy cắt gia công xTool.",
+      "tags": [
+        "2D CAD",
+        "Rust",
+        "Laser Cutting"
+      ],
+      "published_at": "2026-12-09T05:05:18Z",
+      "fetched_at": "2026-12-09T07:32:54Z",
+      "is_curated": true
+    },
+    {
+      "id": "68e237af4f7a",
+      "title": "Earshot: Nhận Dạng Giọng Nói Chạy Cục Bộ Hoàn Toàn Trong Trình Duyệt",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "source": "RSS",
+      "category": "Phần mềm miễn phí",
+      "score": 7,
+      "stars_or_votes": 0,
+      "summary_vi": "Ứng dụng chuyển đổi giọng nói thành văn bản (Speech-to-Text) chạy trực tiếp trên trình duyệt thông qua công nghệ WebAssembly và mô hình ONNX lượng tử hóa. Dữ liệu âm thanh được xử lý hoàn toàn ngoại tuyến trên máy người dùng, đảm bảo quyền riêng tư tuyệt đối.",
+      "use_case_vi": "Ghi chú nhanh biên bản hiện trường công trình hoặc ghi âm kiểm tra kỹ thuật mà không lo rò rỉ dữ liệu nhạy cảm ra máy chủ bên ngoài.",
+      "tags": [
+        "Speech to Text",
+        "WebAssembly",
+        "Privacy"
+      ],
+      "published_at": "2026-12-08T22:38:00Z",
+      "fetched_at": "2026-12-09T07:32:54Z",
+      "is_curated": true
+    },
+    {
+      "id": "dffb78c814c9",
+      "title": "gh-secure: Tiện Ích Chuẩn Hóa Bảo Mật Kho Mã Nguồn GitHub Trong 2 Phút",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "source": "RSS",
+      "category": "Repo/Code",
+      "score": 7,
+      "stars_or_votes": 0,
+      "summary_vi": "Phần mở rộng chính thức từ GitHub Security Lab dành cho GitHub CLI, cho phép kích hoạt toàn bộ các thiết lập bảo mật trọng yếu của kho lưu trữ chỉ với một lệnh duy nhất. Công cụ tự động cấu hình secret scanning, dependabot và phân quyền commit.",
+      "use_case_vi": "Bảo vệ kho chứa mã nguồn AutoLISP, tool Python nội bộ hoặc script tự động hóa CAD của công ty khỏi nguy cơ lộ API key và mã độc.",
+      "tags": [
+        "GitHub CLI",
+        "DevSecOps",
+        "Security"
+      ],
+      "published_at": "2026-12-08T20:06:26Z",
+      "fetched_at": "2026-12-09T07:32:54Z",
+      "is_curated": true
+    },
     {
       "id": "a7fd65754252",
       "title": "2ez4gcx/autocad-mcp",
