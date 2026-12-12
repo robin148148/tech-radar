@@ -1,222 +1,203 @@
 {
-  "updated_at": "2026-12-11T11:59:33Z",
-  "count": 11,
+  "updated_at": "2026-12-12T12:15:02Z",
+  "count": 10,
   "is_curated": true,
   "source_stats": {
     "GitHub": 76,
     "Reddit": 0,
     "HN": 25,
-    "Dev.to": 22,
+    "Dev.to": 19,
     "RSS": 17
   },
   "items": [
     {
-      "id": "84674cb5dff7",
-      "title": "ZWCAD-MCP - Điều khiển ZWCAD bằng ngôn ngữ tự nhiên",
-      "url": "https://github.com/yanyoo2000/ZWCAD-MCP",
-      "source": "GitHub",
-      "category": "Thiết kế Xây dựng & CAD",
-      "score": 10,
-      "stars_or_votes": 8,
-      "summary_vi": "Dự án máy chủ MCP dành riêng cho ZWCAD 2D và ZWCAD Mechanical. Cho phép AI Agent tự động vẽ kỹ thuật, ghi kích thước, quản lý layer, chèn khung tên và lập bảng thống kê khối lượng BOM qua câu lệnh tự nhiên.",
-      "use_case_vi": "Tự động hóa hoàn toàn khâu tạo lớp bản vẽ, vẽ hình học và trích xuất bảng khối lượng vật tư trong ZWCAD.",
-      "tags": [
-        "ZWCAD",
-        "MCP Server",
-        "CAD Automation"
-      ],
-      "published_at": "2026-12-11T10:05:47Z",
-      "fetched_at": "2026-12-11T11:58:19Z",
-      "is_curated": true
-    },
-    {
-      "id": "a76170fdae53",
-      "title": "AEC Pilot MCP - Máy chủ MCP kết nối toàn bộ hệ sinh thái Autodesk",
-      "url": "https://github.com/hmertkaramann/aec-pilot-mcp",
-      "source": "GitHub",
-      "category": "Thiết kế Xây dựng & CAD",
-      "score": 10,
-      "stars_or_votes": 3,
-      "summary_vi": "Máy chủ MCP cục bộ chạy trực tiếp trong Revit, AutoCAD, Civil 3D, Navisworks và Advance Steel với hơn 550 hành động có sẵn. Cho phép các trợ lý AI như Claude Code, ChatGPT hay Cursor tương tác và điều khiển mô hình BIM/CAD tự động.",
-      "use_case_vi": "Dùng Claude hoặc Cursor để tự động kiểm tra xung đột mô hình Revit, dựng tuyến đường trong Civil 3D và xuất dữ liệu bản vẽ.",
-      "tags": [
-        "Revit",
-        "Civil 3D",
-        "Autodesk MCP"
-      ],
-      "published_at": "2026-12-10T17:40:30Z",
-      "fetched_at": "2026-12-11T11:58:19Z",
-      "is_curated": true
-    },
-    {
-      "id": "78368439eccc",
-      "title": "NSA Toolchain - Tự động hóa AutoCAD và cơ khí với AI Agent",
-      "url": "https://github.com/Winterwind2017/NSA-toolchain",
+      "id": "94253870fe5a",
+      "title": "google/three-live: Sandboxed Three.js & Bộ công cụ CAD Parametric cho AI",
+      "url": "https://github.com/google/three-live",
       "source": "GitHub",
       "category": "Thiết kế Xây dựng & CAD",
       "score": 9,
-      "stars_or_votes": 18,
-      "summary_vi": "Bộ công cụ tích hợp 6 nhân CAD/tự động hóa (gồm AutoCAD, SolidWorks, NX) qua một MCP hub trung tâm. Giúp kỹ sư kết nối AI agent để điều khiển việc phát sinh và chỉnh sửa bản vẽ kỹ thuật một cách tin cậy.",
-      "use_case_vi": "Ứng dụng AI agent điều khiển AutoCAD tự động tạo bản vẽ thi công và kiểm tra thông số kỹ thuật.",
+      "stars_or_votes": 591,
+      "summary_vi": "Dự án mã nguồn mở của Google cung cấp môi trường Three.js biệt lập tích hợp sẵn công cụ MCP và bộ kit tham số hóa cho CAD. Hệ thống hỗ trợ biên dịch trực tiếp sang các định dạng 3D chuẩn như GLB, USDZ, RealityKit và Filament phục vụ đa nền tảng.",
+      "use_case_vi": "Tích hợp vào agent AI để tự động tạo và hiển thị mô hình 3D tham số trực tiếp trên web mà không gặp rủi ro bảo mật môi trường thực thi.",
       "tags": [
-        "AutoCAD",
-        "MCP Hub",
-        "Automation"
+        "ThreeJS",
+        "Parametric CAD",
+        "MCP"
       ],
-      "published_at": "2026-12-11T05:27:58Z",
-      "fetched_at": "2026-12-11T11:58:19Z",
+      "published_at": "2026-12-12T08:44:58Z",
+      "fetched_at": "2026-12-12T12:13:50Z",
       "is_curated": true
     },
     {
-      "id": "6e8d0bce1a8a",
-      "title": "FreeCAD MCP Adapter - Tự động hóa mô hình hóa tham số 3D",
-      "url": "https://github.com/dcc-mcp/dcc-mcp-freecad",
+      "id": "414c07c706aa",
+      "title": "Civil Engineering MCP Platform: Cầu nối AI với AutoCAD, SAP2000 và P6",
+      "url": "https://github.com/berkaycari/civil-engineering-mcp-platform",
       "source": "GitHub",
       "category": "Thiết kế Xây dựng & CAD",
       "score": 9,
       "stars_or_votes": 2,
-      "summary_vi": "Adapter MCP tích hợp vào FreeCAD hỗ trợ dựng mô hình tham số hóa, quản lý phác thảo 2D, PartDesign và phân tích phần tử hữu hạn FEM. Có cơ chế phản hồi xác minh tính hợp lệ của mô hình sau khi sinh mã.",
-      "use_case_vi": "Tạo mô hình 3D kết cấu hoặc chi tiết cơ khí dạng tham số hoàn toàn tự động bằng phần mềm mã nguồn mở.",
+      "summary_vi": "Nền tảng MCP Server viết bằng Rust kèm ứng dụng desktop dành riêng cho kỹ sư xây dựng, hỗ trợ kết nối AI agent với AutoCAD, SAP2000, RFEM 6, Excel và Primavera P6. Giải pháp cho phép điều khiển phần mềm kết cấu và quản lý tiến độ dự án bằng ngôn ngữ tự nhiên thông qua giao thức MCP.",
+      "use_case_vi": "Tự động hóa việc trích xuất mô hình kết cấu SAP2000, đối soát tiến độ Primavera P6 và cập nhật đối tượng bản vẽ AutoCAD qua prompt.",
       "tags": [
-        "FreeCAD",
-        "BIM 3D",
-        "MCP Server"
+        "AutoCAD MCP",
+        "SAP2000",
+        "Civil Engineering"
       ],
-      "published_at": "2026-12-11T08:47:52Z",
-      "fetched_at": "2026-12-11T11:58:19Z",
+      "published_at": "2026-12-11T21:03:11Z",
+      "fetched_at": "2026-12-12T12:13:50Z",
       "is_curated": true
     },
     {
-      "id": "890932d26969",
-      "title": "Kiến trúc bảo mật thông tin đăng nhập cho AI Browser Agent",
-      "url": "https://dev.to/copyleftdev/your-browser-agent-needs-the-password-your-llm-doesnt-1be3",
+      "id": "67aaadd9763e",
+      "title": "StruXllence/StaadPro.Interop: Thư viện C# API tự động hóa Bentley STAAD.Pro",
+      "url": "https://github.com/StruXllence/StaadPro.Interop",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 1,
+      "summary_vi": "Thư viện C# bọc giao tiếp OpenSTAAD COM API giúp lập trình tự động hóa các tác vụ phân tích và thiết kế kết cấu trên Bentley STAAD.Pro. Cung cấp hệ thống kiểu dữ liệu tĩnh an toàn cho nút, phần tử thanh, tải trọng, điều kiện biên và kết quả nội lực.",
+      "use_case_vi": "Xây dựng công cụ hoặc plugin C# tự động gán tổ hợp tải trọng và xuất bảng kiểm toán kết cấu từ STAAD.Pro sang Excel.",
+      "tags": [
+        "STAAD Pro",
+        "OpenSTAAD",
+        "KetCau"
+      ],
+      "published_at": "2026-12-12T12:11:05Z",
+      "fetched_at": "2026-12-12T12:13:50Z",
+      "is_curated": true
+    },
+    {
+      "id": "3e3f6795876e",
+      "title": "Kinh nghiệm thiết kế Tool hiệu quả cho MCP Server",
+      "url": "https://dev.to/infoxicator/just-give-them-the-tools-designing-mcp-servers-in-2026-part-2-1i03",
       "source": "Dev.to",
       "category": "Mẹo & Thủ thuật",
       "score": 8,
-      "stars_or_votes": 16,
-      "summary_vi": "Bài viết hướng dẫn thiết kế tiến trình worker bằng Rust để tự động điền mật khẩu từ Vault vào trình duyệt mà không chuyển thông tin nhạy cảm vào context của LLM. Giải pháp giúp ngăn chặn nguy cơ rò rỉ credential qua prompt injection.",
-      "use_case_vi": "Xây dựng các agent tự động truy cập vào hệ thống quản lý dự án công trình mà không lo lộ mật khẩu cho LLM.",
-      "tags": [
-        "Security",
-        "AI Agent",
-        "Rust Architecture"
-      ],
-      "published_at": "2026-12-10T21:55:48Z",
-      "fetched_at": "2026-12-11T11:58:19Z",
-      "is_curated": true
-    },
-    {
-      "id": "662f458f4b05",
-      "title": "Cảnh báo lỗ hổng nghiêm trọng chưa vá trên thư viện orjson Python",
-      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-      "source": "RSS",
-      "category": "Mẹo & Thủ thuật",
-      "score": 8,
-      "stars_or_votes": 0,
-      "summary_vi": "Phát hiện các lỗ hổng bảo mật nghiêm trọng trong thư viện orjson xử lý JSON tốc độ cao cho Python mà chưa có bản vá chính thức. Các nhà phát triển được khuyến cáo gỡ bỏ hoặc chuyển sang thư viện JSON chuẩn nếu xử lý dữ liệu không tin cậy.",
-      "use_case_vi": "Rà soát lại hệ thống backend xử lý dữ liệu JSON trong các ứng dụng web GIS hoặc tool script Python CAD để tránh nguy cơ tấn công.",
-      "tags": [
-        "Security Alert",
-        "Python",
-        "JSON Security"
-      ],
-      "published_at": "2026-12-11T08:30:19Z",
-      "fetched_at": "2026-12-11T11:58:19Z",
-      "is_curated": true
-    },
-    {
-      "id": "e435c0fed747",
-      "title": "sqlite-utils Migrations - Tự động quản lý Schema CSDL SQLite",
-      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
-      "source": "RSS",
-      "category": "Repo/Code",
-      "score": 8,
-      "stars_or_votes": 0,
-      "summary_vi": "Công cụ dòng lệnh và thư viện Python giúp quản lý phiên bản cũng như thực thi các thay đổi cấu trúc bảng SQLite một cách an toàn. Hỗ trợ tạo file migration tự động và theo dõi lịch sử cập nhật CSDL.",
-      "use_case_vi": "Quản lý dữ liệu thuộc tính dự án xây dựng, danh mục vật tư hoặc tọa độ GIS lưu trữ cục bộ trong cơ sở dữ liệu SQLite.",
-      "tags": [
-        "SQLite",
-        "Database Migration",
-        "CLI Tool"
-      ],
-      "published_at": "2026-12-10T23:29:13Z",
-      "fetched_at": "2026-12-11T11:58:19Z",
-      "is_curated": true
-    },
-    {
-      "id": "5085980f99dd",
-      "title": "Qwen-SVG - Mô hình AI phát sinh và chỉnh sửa đồ họa Vector",
-      "url": "https://github.com/QwenLM/Qwen-SVG",
-      "source": "HN",
-      "category": "AI Skills",
-      "score": 7,
-      "stars_or_votes": 732,
-      "summary_vi": "Mô hình AI chuyên biệt tạo và thao tác trên mã đồ họa vector SVG từ mô tả tự nhiên hoặc hình ảnh. Cho phép sinh các sơ đồ, biểu đồ kỹ thuật và biểu tượng dạng vector sạch với độ chính xác cao.",
-      "use_case_vi": "Tự động tạo các bản vẽ sơ đồ nguyên lý hoặc biểu đồ kỹ thuật định dạng SVG để chèn vào báo cáo thẩm tra công trình.",
-      "tags": [
-        "SVG",
-        "AI Model",
-        "Vector Graphics"
-      ],
-      "published_at": "2026-12-10T12:50:21Z",
-      "fetched_at": "2026-12-11T11:58:19Z",
-      "is_curated": true
-    },
-    {
-      "id": "7f4fc4b64ea1",
-      "title": "Chiến lược kiểm thử Unit Test hiệu quả trong thời đại AI",
-      "url": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
-      "source": "Dev.to",
-      "category": "Mẹo & Thủ thuật",
-      "score": 7,
-      "stars_or_votes": 82,
-      "summary_vi": "Phân tích thực trạng số lượng unit test tăng vọt do AI sinh ra nhưng chất lượng kiểm thử hệ thống lại giảm. Bài viết đưa ra góc nhìn thực tế giúp kỹ sư tập trung viết các bài test đúng bản chất thay vì chạy theo số lượng.",
-      "use_case_vi": "Thiết lập bộ test suite chuẩn xác cho các tiện ích tự động hóa thiết kế công trình do AI lập trình.",
-      "tags": [
-        "Unit Testing",
-        "AI Coding",
-        "Quality Control"
-      ],
-      "published_at": "2026-12-10T08:02:14Z",
-      "fetched_at": "2026-12-11T11:58:19Z",
-      "is_curated": true
-    },
-    {
-      "id": "fd38d1ed140a",
-      "title": "Tích hợp kênh phản hồi người dùng vào Claude Code và Cursor qua MCP",
-      "url": "https://dev.to/shayy/i-connected-our-customer-feedback-board-to-claude-code-and-cursor-here-is-what-changed-c0k",
-      "source": "Dev.to",
-      "category": "Mẹo & Thủ thuật",
-      "score": 7,
       "stars_or_votes": 11,
-      "summary_vi": "Chia sẻ kinh nghiệm thực chiến kết nối trực tiếp bảng phản hồi người dùng với công cụ lập trình AI thông qua MCP. Giúp lập trình viên xử lý bug và nâng cấp tính năng phần mềm dựa trên dữ liệu thực tế nhanh hơn.",
-      "use_case_vi": "Kết nối danh mục lỗi bản vẽ từ công trường vào Cursor để AI tự động cập nhật script AutoLISP/Python xử lý.",
+      "summary_vi": "Bài viết đúc kết thực chiến về tư duy thiết kế công cụ (tool design) cho các máy chủ Model Context Protocol (MCP). Nội dung hướng dẫn chi tiết cách chuẩn hóa schema, xử lý lỗi và phân tách quyền hạn để LLM gọi đúng công cụ với độ trễ tối thiểu.",
+      "use_case_vi": "Áp dụng chuẩn hóa danh sách hàm API khi tự viết MCP Server kết nối phần mềm CAD/BIM nội bộ cho phòng thiết kế.",
       "tags": [
-        "Claude Code",
-        "Cursor",
-        "MCP Workflow"
+        "MCP Server",
+        "AI Agents",
+        "Tool Design"
       ],
-      "published_at": "2026-12-10T20:48:18Z",
-      "fetched_at": "2026-12-11T11:58:19Z",
+      "published_at": "2026-12-10T22:25:58Z",
+      "fetched_at": "2026-12-12T12:13:50Z",
       "is_curated": true
     },
     {
-      "id": "6c1b306f6c1c",
-      "title": "Leantime - Nền tảng quản lý dự án mã nguồn mở Self-Hosted",
-      "url": "https://dev.to/vultr/deploying-leantime-open-source-project-management-platform-2207",
-      "source": "Dev.to",
+      "id": "e60bdc900668",
+      "title": "mcp-cad-studio: Studio CAD tham số tích hợp giao thức MCP",
+      "url": "https://github.com/flujo-app/mcp-cad-studio",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 4,
+      "summary_vi": "Máy chủ MCP độc lập cung cấp studio CAD tham số hóa, tích hợp giao diện tương tác và lõi hình học WebAssembly. Nền tảng hỗ trợ giao thức truyền tải stdio và HTTPS, giúp AI agent trực tiếp thao tác và tạo dựng các khối hình học 3D phức tạp.",
+      "use_case_vi": "Dựng trợ lý AI tạo nhanh các cấu kiện hình học tham số và xuất sang định dạng CAD tiêu chuẩn cho thiết kế cơ điện hoặc kết cấu.",
+      "tags": [
+        "MCP CAD",
+        "Parametric",
+        "WebAssembly"
+      ],
+      "published_at": "2026-12-12T08:33:28Z",
+      "fetched_at": "2026-12-12T12:13:50Z",
+      "is_curated": true
+    },
+    {
+      "id": "bcdc7d0a0d0f",
+      "title": "OpenFace: Kho lưu trữ vĩnh viễn cho mô hình AI mã nguồn mở",
+      "url": "https://openface.co/",
+      "source": "HN",
       "category": "Phần mềm miễn phí",
       "score": 7,
-      "stars_or_votes": 6,
-      "summary_vi": "Hệ thống quản lý dự án mã nguồn mở thiết kế riêng cho các đội nhóm kỹ thuật nhỏ, dễ dàng tự triển khai qua Docker. Tích hợp công cụ quản lý công việc, lộ trình và ý tưởng mà không đòi hỏi PM chuyên trách.",
-      "use_case_vi": "Dùng Leantime để quản lý tiến độ thiết kế công trình và luồng hồ sơ kỹ thuật cho phòng thiết kế nội bộ.",
+      "stars_or_votes": 959,
+      "summary_vi": "Nền tảng lưu trữ và bảo tồn vĩnh viễn các trọng số mô hình AI mã nguồn mở nhằm hạn chế rủi ro mất mát dữ liệu từ các kho công cộng. Hệ thống cung cấp cơ chế tải về tốc độ cao cùng mã kiểm tra tính toàn vẹn minh bạch.",
+      "use_case_vi": "Tải và lưu trữ dự phòng các mô hình LLM nội bộ dùng cho văn phòng thiết kế để vận hành an toàn và độc lập với Internet.",
       "tags": [
-        "Self-Hosted",
-        "Project Management",
-        "Docker"
+        "OpenSource",
+        "Model Hub",
+        "AI Archive"
       ],
-      "published_at": "2026-12-10T23:26:04Z",
-      "fetched_at": "2026-12-11T11:58:19Z",
+      "published_at": "2026-12-11T08:57:01Z",
+      "fetched_at": "2026-12-12T12:13:50Z",
+      "is_curated": true
+    },
+    {
+      "id": "2ae4826d0059",
+      "title": "Portable Markdown: Giải pháp tài liệu gọn nhẹ thay thế PDF",
+      "url": "https://portablemarkdown.com",
+      "source": "HN",
+      "category": "Phần mềm miễn phí",
+      "score": 7,
+      "stars_or_votes": 436,
+      "summary_vi": "Định dạng tài liệu số độc lập phát triển dựa trên Markdown với khả năng di động cao, thân thiện với cả người đọc và các mô hình AI. Công cụ giải quyết nhược điểm cồng kềnh và khó trích xuất nội dung bảng tính, code hay công thức kỹ thuật của tệp PDF.",
+      "use_case_vi": "Lưu trữ thuyết minh tính toán và hồ sơ kỹ thuật dạng số để các công cụ AI và hệ thống quản lý dữ liệu dự án dễ dàng đọc trích xuất.",
+      "tags": [
+        "Markdown",
+        "TaiLieu",
+        "OpenSource"
+      ],
+      "published_at": "2026-12-11T21:32:56Z",
+      "fetched_at": "2026-12-12T12:13:50Z",
+      "is_curated": true
+    },
+    {
+      "id": "2a2f29022fce",
+      "title": "100% Test Pass nhưng vẫn lỗi: Bài học kiểm thử phần mềm thực chiến",
+      "url": "https://dev.to/necoz/my-tests-were-100-green-then-a-stranger-ran-my-cli-on-a-real-repo-4nfb",
+      "source": "Dev.to",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 51,
+      "summary_vi": "Bài viết chia sẻ bài học thực tế khi một công cụ CLI đạt tuyệt đối 100% test xanh trên môi trường giả lập nhưng lại phát sinh lỗi khi chạy trên dữ liệu thực tế. Tác giả phân tích các điểm mù điển hình của unit test và đề xuất phương pháp bổ sung integration test hiệu quả.",
+      "use_case_vi": "Hoàn thiện quy trình kiểm thử cho các script AutoLISP, macro CAD và plugin Revit tự phát triển trước khi triển khai rộng rãi.",
+      "tags": [
+        "Testing",
+        "KinhNghiem",
+        "BestPractices"
+      ],
+      "published_at": "2026-12-11T13:07:12Z",
+      "fetched_at": "2026-12-12T12:13:50Z",
+      "is_curated": true
+    },
+    {
+      "id": "09580f4555f9",
+      "title": "DeltaRAG: Engine tri thức kỹ thuật quản lý tài liệu thay đổi liên tục",
+      "url": "https://github.com/DeltaRAG-Studio/DeltaRAG",
+      "source": "GitHub",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 4,
+      "summary_vi": "Hệ thống RAG mã nguồn mở tập trung vào việc quản lý hồ sơ và tài liệu kỹ thuật có sự thay đổi theo thời gian mà không làm sai lệch trích dẫn. Nền tảng phân tách rạch ròi giữa nội dung văn bản, nguồn dẫn chứng và mốc thời gian hiệu lực, tương thích giao thức MCP.",
+      "use_case_vi": "Xây dựng hệ thống tra cứu quy chuẩn, tiêu chuẩn xây dựng (TCVN) và hồ sơ thiết kế kỹ thuật luôn đảm bảo đúng phiên bản cập nhật.",
+      "tags": [
+        "RAG",
+        "Docling",
+        "MCP"
+      ],
+      "published_at": "2026-12-12T12:13:31Z",
+      "fetched_at": "2026-12-12T12:13:50Z",
+      "is_curated": true
+    },
+    {
+      "id": "3767ebdca3f4",
+      "title": "Datasette GraphQL & Agent: Truy vấn cơ sở dữ liệu kỹ thuật cùng AI",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "source": "RSS",
+      "category": "Repo/Code",
+      "score": 7,
+      "stars_or_votes": 0,
+      "summary_vi": "Công cụ bổ sung GraphQL endpoint cho Datasette kết hợp Datasette Agent, cho phép người dùng và AI agent tự động sinh truy vấn trên cơ sở dữ liệu SQLite. Giúp kiểm tra, phân tích và trích xuất dữ liệu có cấu trúc nhanh chóng mà không cần viết truy vấn thủ công phức tạp.",
+      "use_case_vi": "Xây dựng cổng tra cứu thông minh cho cơ sở dữ liệu vật tư, khối lượng dự toán hoặc dữ liệu GIS SpatiaLite của công trình.",
+      "tags": [
+        "Datasette",
+        "GraphQL",
+        "SQLite"
+      ],
+      "published_at": "2026-12-11T23:52:35Z",
+      "fetched_at": "2026-12-12T12:13:50Z",
       "is_curated": true
     }
   ]
