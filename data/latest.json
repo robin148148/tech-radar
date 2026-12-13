@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T12:15:02Z",
-  "count": 10,
+  "updated_at": "2026-12-13T09:57:09Z",
+  "count": 9,
   "is_curated": true,
   "source_stats": {
     "GitHub": 76,
@@ -11,193 +11,174 @@
   },
   "items": [
     {
-      "id": "94253870fe5a",
-      "title": "google/three-live: Sandboxed Three.js & Bộ công cụ CAD Parametric cho AI",
-      "url": "https://github.com/google/three-live",
-      "source": "GitHub",
-      "category": "Thiết kế Xây dựng & CAD",
-      "score": 9,
-      "stars_or_votes": 591,
-      "summary_vi": "Dự án mã nguồn mở của Google cung cấp môi trường Three.js biệt lập tích hợp sẵn công cụ MCP và bộ kit tham số hóa cho CAD. Hệ thống hỗ trợ biên dịch trực tiếp sang các định dạng 3D chuẩn như GLB, USDZ, RealityKit và Filament phục vụ đa nền tảng.",
-      "use_case_vi": "Tích hợp vào agent AI để tự động tạo và hiển thị mô hình 3D tham số trực tiếp trên web mà không gặp rủi ro bảo mật môi trường thực thi.",
-      "tags": [
-        "ThreeJS",
-        "Parametric CAD",
-        "MCP"
-      ],
-      "published_at": "2026-12-12T08:44:58Z",
-      "fetched_at": "2026-12-12T12:13:50Z",
-      "is_curated": true
-    },
-    {
-      "id": "414c07c706aa",
-      "title": "Civil Engineering MCP Platform: Cầu nối AI với AutoCAD, SAP2000 và P6",
-      "url": "https://github.com/berkaycari/civil-engineering-mcp-platform",
+      "id": "cd9135c2b690",
+      "title": "Awesome Engineering MCP",
+      "url": "https://github.com/northlarkhq/awesome-engineering-mcp",
       "source": "GitHub",
       "category": "Thiết kế Xây dựng & CAD",
       "score": 9,
       "stars_or_votes": 2,
-      "summary_vi": "Nền tảng MCP Server viết bằng Rust kèm ứng dụng desktop dành riêng cho kỹ sư xây dựng, hỗ trợ kết nối AI agent với AutoCAD, SAP2000, RFEM 6, Excel và Primavera P6. Giải pháp cho phép điều khiển phần mềm kết cấu và quản lý tiến độ dự án bằng ngôn ngữ tự nhiên thông qua giao thức MCP.",
-      "use_case_vi": "Tự động hóa việc trích xuất mô hình kết cấu SAP2000, đối soát tiến độ Primavera P6 và cập nhật đối tượng bản vẽ AutoCAD qua prompt.",
+      "summary_vi": "Kho tài nguyên tổng hợp các MCP Server chuyên biệt cho kỹ sư kết cấu, cơ điện và hạ tầng để kết nối AI với phần mềm chuyên dụng như AutoCAD, Revit, PLAXIS, Abaqus và KiCad. Dự án giúp AI Agent trực tiếp tương tác, đọc mô hình và chạy tác vụ thiết kế kỹ thuật.",
+      "use_case_vi": "Thiết lập AI Assistant kết nối trực tiếp vào AutoCAD và Revit để tự động kiểm tra mô hình BIM và chạy kịch bản phân tích địa kỹ thuật.",
       "tags": [
-        "AutoCAD MCP",
-        "SAP2000",
-        "Civil Engineering"
+        "MCP Server",
+        "BIM Revit",
+        "AutoCAD"
       ],
-      "published_at": "2026-12-11T21:03:11Z",
-      "fetched_at": "2026-12-12T12:13:50Z",
+      "published_at": "2026-12-13T08:16:34Z",
+      "fetched_at": "2026-12-13T09:55:58Z",
       "is_curated": true
     },
     {
-      "id": "67aaadd9763e",
-      "title": "StruXllence/StaadPro.Interop: Thư viện C# API tự động hóa Bentley STAAD.Pro",
-      "url": "https://github.com/StruXllence/StaadPro.Interop",
+      "id": "20d51eeedc18",
+      "title": "CDCRD-Digital: Bộ MCP Server cho Revit, ETABS & Civil 3D",
+      "url": "https://github.com/dashy2004/CDCRD-Digital",
       "source": "GitHub",
       "category": "Thiết kế Xây dựng & CAD",
       "score": 9,
       "stars_or_votes": 1,
-      "summary_vi": "Thư viện C# bọc giao tiếp OpenSTAAD COM API giúp lập trình tự động hóa các tác vụ phân tích và thiết kế kết cấu trên Bentley STAAD.Pro. Cung cấp hệ thống kiểu dữ liệu tĩnh an toàn cho nút, phần tử thanh, tải trọng, điều kiện biên và kết quả nội lực.",
-      "use_case_vi": "Xây dựng công cụ hoặc plugin C# tự động gán tổ hợp tải trọng và xuất bảng kiểm toán kết cấu từ STAAD.Pro sang Excel.",
+      "summary_vi": "Dự án số hóa tiêu chuẩn quy chuẩn xây dựng kèm bộ MCP Server tích hợp thẳng vào quy trình của Revit, ETABS, SAFE, Civil 3D và AutoCAD. Cho phép kỹ sư dùng AI tra cứu quy chuẩn thiết kế và đối soát trực tiếp các thông số kết cấu, hạ tầng trên mô hình.",
+      "use_case_vi": "Tự động hóa việc kiểm tra tính tuân thủ quy chuẩn thiết kế hình học đường trong Civil 3D hoặc tải trọng kết cấu trong ETABS qua AI.",
       "tags": [
-        "STAAD Pro",
-        "OpenSTAAD",
-        "KetCau"
+        "Civil 3D",
+        "ETABS",
+        "Quy chuẩn BIM"
       ],
-      "published_at": "2026-12-12T12:11:05Z",
-      "fetched_at": "2026-12-12T12:13:50Z",
+      "published_at": "2026-12-13T08:33:28Z",
+      "fetched_at": "2026-12-13T09:55:58Z",
       "is_curated": true
     },
     {
-      "id": "3e3f6795876e",
-      "title": "Kinh nghiệm thiết kế Tool hiệu quả cho MCP Server",
-      "url": "https://dev.to/infoxicator/just-give-them-the-tools-designing-mcp-servers-in-2026-part-2-1i03",
-      "source": "Dev.to",
-      "category": "Mẹo & Thủ thuật",
+      "id": "42167409d519",
+      "title": "Cosmopolitan v5.0",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "source": "HN",
+      "category": "Repo/Code",
       "score": 8,
-      "stars_or_votes": 11,
-      "summary_vi": "Bài viết đúc kết thực chiến về tư duy thiết kế công cụ (tool design) cho các máy chủ Model Context Protocol (MCP). Nội dung hướng dẫn chi tiết cách chuẩn hóa schema, xử lý lỗi và phân tách quyền hạn để LLM gọi đúng công cụ với độ trễ tối thiểu.",
-      "use_case_vi": "Áp dụng chuẩn hóa danh sách hàm API khi tự viết MCP Server kết nối phần mềm CAD/BIM nội bộ cho phòng thiết kế.",
+      "stars_or_votes": 403,
+      "summary_vi": "Bản phát hành lớn của thư viện C cho phép biên dịch một tệp nhị phân duy nhất (Actually Portable Executable) chạy trực tiếp trên Linux, Mac, Windows, FreeBSD mà không cần cài thêm runtime hay container. Giúp tối ưu kích thước và tốc độ phân phối các công cụ dòng lệnh.",
+      "use_case_vi": "Biên dịch các công cụ CLI xử lý dữ liệu bản vẽ kỹ thuật chạy độc lập trên máy trạm của toàn bộ văn phòng thiết kế mà không lo lỗi môi trường.",
       "tags": [
-        "MCP Server",
-        "AI Agents",
-        "Tool Design"
+        "C",
+        "Cross-Platform",
+        "CLI Tool"
       ],
-      "published_at": "2026-12-10T22:25:58Z",
-      "fetched_at": "2026-12-12T12:13:50Z",
+      "published_at": "2026-12-11T23:10:41Z",
+      "fetched_at": "2026-12-13T09:55:58Z",
       "is_curated": true
     },
     {
-      "id": "e60bdc900668",
-      "title": "mcp-cad-studio: Studio CAD tham số tích hợp giao thức MCP",
-      "url": "https://github.com/flujo-app/mcp-cad-studio",
+      "id": "01d0ff9de005",
+      "title": "Rolidium: 3D CAD & FEA tích hợp Live MCP Server",
+      "url": "https://github.com/MrRolid/Rolidium",
       "source": "GitHub",
       "category": "Thiết kế Xây dựng & CAD",
       "score": 8,
-      "stars_or_votes": 4,
-      "summary_vi": "Máy chủ MCP độc lập cung cấp studio CAD tham số hóa, tích hợp giao diện tương tác và lõi hình học WebAssembly. Nền tảng hỗ trợ giao thức truyền tải stdio và HTTPS, giúp AI agent trực tiếp thao tác và tạo dựng các khối hình học 3D phức tạp.",
-      "use_case_vi": "Dựng trợ lý AI tạo nhanh các cấu kiện hình học tham số và xuất sang định dạng CAD tiêu chuẩn cho thiết kế cơ điện hoặc kết cấu.",
+      "stars_or_votes": 8,
+      "summary_vi": "Phần mềm CAD 3D dạng direct-modeling viết bằng Rust tích hợp sẵn module phân tích ứng suất tĩnh (FEA) và MCP Server nội tại. Thiết kế này cho phép AI Agent trực tiếp quan sát hình học, tham số hóa chi tiết và kích hoạt bài toán phân tích cơ học.",
+      "use_case_vi": "Cho AI đề xuất hình học chi tiết máy hoặc thanh giằng kết cấu và tự động chạy tính toán bền FEA để tối ưu hóa vật liệu.",
       "tags": [
-        "MCP CAD",
-        "Parametric",
-        "WebAssembly"
+        "Rust CAD",
+        "FEA",
+        "MCP Server"
       ],
-      "published_at": "2026-12-12T08:33:28Z",
-      "fetched_at": "2026-12-12T12:13:50Z",
+      "published_at": "2026-12-13T04:19:29Z",
+      "fetched_at": "2026-12-13T09:55:58Z",
       "is_curated": true
     },
     {
-      "id": "bcdc7d0a0d0f",
-      "title": "OpenFace: Kho lưu trữ vĩnh viễn cho mô hình AI mã nguồn mở",
-      "url": "https://openface.co/",
-      "source": "HN",
-      "category": "Phần mềm miễn phí",
-      "score": 7,
-      "stars_or_votes": 959,
-      "summary_vi": "Nền tảng lưu trữ và bảo tồn vĩnh viễn các trọng số mô hình AI mã nguồn mở nhằm hạn chế rủi ro mất mát dữ liệu từ các kho công cộng. Hệ thống cung cấp cơ chế tải về tốc độ cao cùng mã kiểm tra tính toàn vẹn minh bạch.",
-      "use_case_vi": "Tải và lưu trữ dự phòng các mô hình LLM nội bộ dùng cho văn phòng thiết kế để vận hành an toàn và độc lập với Internet.",
-      "tags": [
-        "OpenSource",
-        "Model Hub",
-        "AI Archive"
-      ],
-      "published_at": "2026-12-11T08:57:01Z",
-      "fetched_at": "2026-12-12T12:13:50Z",
-      "is_curated": true
-    },
-    {
-      "id": "2ae4826d0059",
-      "title": "Portable Markdown: Giải pháp tài liệu gọn nhẹ thay thế PDF",
-      "url": "https://portablemarkdown.com",
-      "source": "HN",
-      "category": "Phần mềm miễn phí",
-      "score": 7,
-      "stars_or_votes": 436,
-      "summary_vi": "Định dạng tài liệu số độc lập phát triển dựa trên Markdown với khả năng di động cao, thân thiện với cả người đọc và các mô hình AI. Công cụ giải quyết nhược điểm cồng kềnh và khó trích xuất nội dung bảng tính, code hay công thức kỹ thuật của tệp PDF.",
-      "use_case_vi": "Lưu trữ thuyết minh tính toán và hồ sơ kỹ thuật dạng số để các công cụ AI và hệ thống quản lý dữ liệu dự án dễ dàng đọc trích xuất.",
-      "tags": [
-        "Markdown",
-        "TaiLieu",
-        "OpenSource"
-      ],
-      "published_at": "2026-12-11T21:32:56Z",
-      "fetched_at": "2026-12-12T12:13:50Z",
-      "is_curated": true
-    },
-    {
-      "id": "2a2f29022fce",
-      "title": "100% Test Pass nhưng vẫn lỗi: Bài học kiểm thử phần mềm thực chiến",
-      "url": "https://dev.to/necoz/my-tests-were-100-green-then-a-stranger-ran-my-cli-on-a-real-repo-4nfb",
-      "source": "Dev.to",
-      "category": "Mẹo & Thủ thuật",
-      "score": 7,
-      "stars_or_votes": 51,
-      "summary_vi": "Bài viết chia sẻ bài học thực tế khi một công cụ CLI đạt tuyệt đối 100% test xanh trên môi trường giả lập nhưng lại phát sinh lỗi khi chạy trên dữ liệu thực tế. Tác giả phân tích các điểm mù điển hình của unit test và đề xuất phương pháp bổ sung integration test hiệu quả.",
-      "use_case_vi": "Hoàn thiện quy trình kiểm thử cho các script AutoLISP, macro CAD và plugin Revit tự phát triển trước khi triển khai rộng rãi.",
-      "tags": [
-        "Testing",
-        "KinhNghiem",
-        "BestPractices"
-      ],
-      "published_at": "2026-12-11T13:07:12Z",
-      "fetched_at": "2026-12-12T12:13:50Z",
-      "is_curated": true
-    },
-    {
-      "id": "09580f4555f9",
-      "title": "DeltaRAG: Engine tri thức kỹ thuật quản lý tài liệu thay đổi liên tục",
-      "url": "https://github.com/DeltaRAG-Studio/DeltaRAG",
+      "id": "92ce19ef9c29",
+      "title": "Solidworks-MCP-NET",
+      "url": "https://github.com/Screaminlean/Solidworks-MCP-NET",
       "source": "GitHub",
-      "category": "AI Skills",
-      "score": 7,
-      "stars_or_votes": 4,
-      "summary_vi": "Hệ thống RAG mã nguồn mở tập trung vào việc quản lý hồ sơ và tài liệu kỹ thuật có sự thay đổi theo thời gian mà không làm sai lệch trích dẫn. Nền tảng phân tách rạch ròi giữa nội dung văn bản, nguồn dẫn chứng và mốc thời gian hiệu lực, tương thích giao thức MCP.",
-      "use_case_vi": "Xây dựng hệ thống tra cứu quy chuẩn, tiêu chuẩn xây dựng (TCVN) và hồ sơ thiết kế kỹ thuật luôn đảm bảo đúng phiên bản cập nhật.",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 1,
+      "summary_vi": "MCP Server phát triển trên nền .NET cho phép Claude hoặc AI Agent điều khiển phần mềm SolidWorks qua API. Hỗ trợ tự động tạo và kiểm tra chi tiết 3D, thao tác phác thảo sketch, đồng thời trích xuất bản vẽ kỹ thuật định dạng DXF và PDF.",
+      "use_case_vi": "Tự động hóa tác vụ dựng mô hình 3D từ prompt văn bản và xuất nhanh bộ hồ sơ bản vẽ chế tạo DXF/PDF trong thiết kế cơ khí - kết cấu.",
       "tags": [
-        "RAG",
-        "Docling",
-        "MCP"
+        "SolidWorks",
+        "MCP Server",
+        "DXF CAD"
       ],
-      "published_at": "2026-12-12T12:13:31Z",
-      "fetched_at": "2026-12-12T12:13:50Z",
+      "published_at": "2026-12-13T09:55:34Z",
+      "fetched_at": "2026-12-13T09:55:58Z",
       "is_curated": true
     },
     {
-      "id": "3767ebdca3f4",
-      "title": "Datasette GraphQL & Agent: Truy vấn cơ sở dữ liệu kỹ thuật cùng AI",
-      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-      "source": "RSS",
+      "id": "9452f720aec8",
+      "title": "SWCLI: Giao diện dòng lệnh & Runtime cho SolidWorks",
+      "url": "https://github.com/YJBeetle/SWCLI",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 1,
+      "summary_vi": "Giao thức tự động hóa đa nền tảng kết hợp CLI và agent runtime dành cho SolidWorks. Giải pháp giúp lập trình viên và kỹ sư đưa quy trình dựng hình CAD vào các luồng CI/CD hoặc kích hoạt tác vụ hàng loạt mà không cần thao tác thủ công qua GUI.",
+      "use_case_vi": "Tích hợp vào pipeline tự động kiểm tra và kết xuất hàng loạt mô hình chi tiết máy/kết cấu thép trong xưởng gia công.",
+      "tags": [
+        "SolidWorks",
+        "CLI",
+        "Tự động hóa CAD"
+      ],
+      "published_at": "2026-12-13T09:54:15Z",
+      "fetched_at": "2026-12-13T09:55:58Z",
+      "is_curated": true
+    },
+    {
+      "id": "40e95170c9a6",
+      "title": "BetterDB Monitor: Giám sát & Tự động phục hồi Redis/Valkey",
+      "url": "https://github.com/BetterDB-inc/monitor",
+      "source": "GitHub",
+      "category": "Phần mềm miễn phí",
+      "score": 7,
+      "stars_or_votes": 2013,
+      "summary_vi": "Công cụ self-hosted chuyên giám sát hệ thống in-memory database Valkey và Redis với tính năng tự động khắc phục bất thường. Hệ thống không chỉ cảnh báo mà còn phân tích sự cố, đề xuất phương án và tự kích hoạt kịch bản khắc phục theo ngưỡng cho phép.",
+      "use_case_vi": "Đảm bảo tính sẵn sàng cao cho tầng cache lưu trữ phiên làm việc của các nền tảng WebGIS hoặc hệ thống quản lý dữ liệu bản đồ trực tuyến.",
+      "tags": [
+        "Redis",
+        "DevOps",
+        "Self-Hosted"
+      ],
+      "published_at": "2026-12-13T09:55:31Z",
+      "fetched_at": "2026-12-13T09:55:58Z",
+      "is_curated": true
+    },
+    {
+      "id": "d0e684dd25d4",
+      "title": "AWS IDP Accelerator: Trích xuất tài liệu thông minh",
+      "url": "https://github.com/aws-solutions-library-samples/accelerated-intelligent-document-processing-on-aws",
+      "source": "GitHub",
       "category": "Repo/Code",
       "score": 7,
-      "stars_or_votes": 0,
-      "summary_vi": "Công cụ bổ sung GraphQL endpoint cho Datasette kết hợp Datasette Agent, cho phép người dùng và AI agent tự động sinh truy vấn trên cơ sở dữ liệu SQLite. Giúp kiểm tra, phân tích và trích xuất dữ liệu có cấu trúc nhanh chóng mà không cần viết truy vấn thủ công phức tạp.",
-      "use_case_vi": "Xây dựng cổng tra cứu thông minh cho cơ sở dữ liệu vật tư, khối lượng dự toán hoặc dữ liệu GIS SpatiaLite của công trình.",
+      "stars_or_votes": 330,
+      "summary_vi": "Bộ khung kiến trúc mẫu không máy chủ (serverless) của AWS kết hợp OCR và mô hình nền tảng Amazon Bedrock để xử lý tài liệu quy mô lớn. Giải pháp giúp tự động hóa việc đọc, phân loại và bóc tách dữ liệu có cấu trúc từ tệp PDF, scan và bảng biểu phức tạp.",
+      "use_case_vi": "Tự động trích xuất thông số kỹ thuật, bảng khối lượng (BOQ) và ghi chú từ hồ sơ thiết kế PDF scan vào cơ sở dữ liệu dự án.",
       "tags": [
-        "Datasette",
-        "GraphQL",
-        "SQLite"
+        "AWS Bedrock",
+        "OCR",
+        "Document Processing"
       ],
-      "published_at": "2026-12-11T23:52:35Z",
-      "fetched_at": "2026-12-12T12:13:50Z",
+      "published_at": "2026-12-13T09:53:38Z",
+      "fetched_at": "2026-12-13T09:55:58Z",
+      "is_curated": true
+    },
+    {
+      "id": "d0db6da137e3",
+      "title": "Chạy Agent nội bộ bằng On-Device Model trên macOS",
+      "url": "https://dev.to/aws-heroes/apples-free-on-device-model-as-a-strands-agent-backend-cli-python-and-rust-19i3",
+      "source": "Dev.to",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 14,
+      "summary_vi": "Hướng dẫn tận dụng lệnh `fm serve` để biến mô hình AI chạy trên thiết bị (on-device) của macOS thành một endpoint tương thích OpenAI Chat Completions. Giúp nhà phát triển xây dựng AI Agent bằng Python, Rust hoặc CLI hoàn toàn offline mà không phát sinh chi phí token.",
+      "use_case_vi": "Xây dựng AI Agent xử lý bảo mật nội bộ tại văn phòng thiết kế để tóm tắt hồ sơ dự án và mã hóa kịch bản CAD mà không rò rỉ dữ liệu lên đám mây.",
+      "tags": [
+        "Local AI",
+        "macOS",
+        "AI Agent"
+      ],
+      "published_at": "2026-12-11T20:23:32Z",
+      "fetched_at": "2026-12-13T09:55:58Z",
       "is_curated": true
     }
   ]
