@@ -1,7 +1,216 @@
 {
-  "updated_at": "2026-12-13T09:57:09Z",
-  "count": 196,
+  "updated_at": "2026-12-14T10:36:38Z",
+  "count": 207,
   "items": [
+    {
+      "id": "326181d8e2b8",
+      "title": "AI for Structural Engineers & Eurocode MCP",
+      "url": "https://github.com/JoniNykanen/ai-for-structural-engineers",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 2,
+      "summary_vi": "Kho tài nguyên kết hợp AI với kỹ thuật kết cấu, hỗ trợ tính toán tiêu chuẩn Eurocode bằng Python và phân tích khung thông qua PyNite. Dự án tích hợp sẵn MCP Server kết nối trực tiếp Claude Code với Revit và Robot Structural Analysis để tự động hóa kiểm tra mô hình.",
+      "use_case_vi": "Ứng dụng AI để thẩm tra tự động nội lực dầm cột từ mô hình Revit và xuất bảng tính kết cấu theo Eurocode mà không cần nhập liệu thủ công.",
+      "tags": [
+        "Revit MCP",
+        "Robot Structural",
+        "Eurocode"
+      ],
+      "published_at": "2026-12-14T06:36:02Z",
+      "fetched_at": "2026-12-14T10:33:49Z",
+      "is_curated": true
+    },
+    {
+      "id": "7f406bd7bfd8",
+      "title": "AutoCAD MCP Native Bridge",
+      "url": "https://github.com/Yimmingyang/autocad-mcp-native",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 1,
+      "summary_vi": "Cầu nối Model Context Protocol (MCP) chạy cục bộ trên Windows, kết nối các trợ lý AI với AutoCAD qua Node.js, Named Pipes và .NET API. Công cụ cho phép AI truy vấn thông tin đối tượng, đọc thông số bản vẽ và thực hiện lệnh chỉnh sửa CAD theo thời gian thực.",
+      "use_case_vi": "Cho phép AI tự động bóc tách khối lượng layer, kiểm tra dim/text hoặc vẽ bổ sung các chi tiết hình học trực tiếp trên bản vẽ DWG đang mở.",
+      "tags": [
+        "AutoCAD",
+        "MCP Server",
+        ".NET CAD"
+      ],
+      "published_at": "2026-12-14T01:40:57Z",
+      "fetched_at": "2026-12-14T10:33:49Z",
+      "is_curated": true
+    },
+    {
+      "id": "fe97cb3f539c",
+      "title": "IvanMurzak/Unity-MCP",
+      "url": "https://github.com/IvanMurzak/Unity-MCP",
+      "source": "GitHub",
+      "category": "AI Skills",
+      "score": 8,
+      "stars_or_votes": 4843,
+      "summary_vi": "Bộ công cụ biến bất kỳ hàm C# nào trong Unity Engine thành một MCP Tool chỉ bằng một dòng code, hỗ trợ Claude Code, Cursor và Gemini. Giúp AI hiểu toàn diện ngữ cảnh scene 3D, điều khiển runtime và tự động chạy test kiểm thử.",
+      "use_case_vi": "Xây dựng các ứng dụng Digital Twin mô phỏng công trình giao thông hoặc đô thị 3D tương tác với sự trợ giúp của AI agent.",
+      "tags": [
+        "Unity",
+        "MCP Server",
+        "Digital Twin"
+      ],
+      "published_at": "2026-12-14T10:33:42Z",
+      "fetched_at": "2026-12-14T10:33:49Z",
+      "is_curated": true
+    },
+    {
+      "id": "5cad944f4ce9",
+      "title": "BIM Engineering Suite (Revit, Advance Steel & Plant 3D)",
+      "url": "https://github.com/ramonmistrello99-collab/bim-engineering-suite",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 1,
+      "summary_vi": "Bộ plugin mã nguồn mở cho hệ sinh thái Autodesk gồm Revit, Advance Steel, AutoCAD Plant 3D và Robot Structural Analysis. Dự án hỗ trợ giao thức MCP cho Advance Steel, mở đường cho việc điều khiển và dựng mô hình kết cấu thép bằng các mô hình ngôn ngữ lớn.",
+      "use_case_vi": "Tự động hóa dựng liên kết kết cấu thép trong Advance Steel và đồng bộ tham số đường ống Plant 3D sang mô hình kết cấu.",
+      "tags": [
+        "Revit",
+        "Advance Steel",
+        "BIM Plugins"
+      ],
+      "published_at": "2026-12-13T16:30:15Z",
+      "fetched_at": "2026-12-14T10:33:49Z",
+      "is_curated": true
+    },
+    {
+      "id": "8fab7f8f1f4a",
+      "title": "ByteChef: Nền tảng tự động hóa luồng việc & AI Agent",
+      "url": "https://github.com/bytechefhq/bytechef",
+      "source": "GitHub",
+      "category": "Phần mềm miễn phí",
+      "score": 7,
+      "stars_or_votes": 1069,
+      "summary_vi": "Nền tảng tự động hóa quy trình mã nguồn mở chuẩn Apache 2.0, được xem là giải pháp thay thế tự host cho Zapier và n8n. Hỗ trợ điều phối các AI agent và kết nối hàng trăm dịch vụ nội bộ mà không lo rò rỉ dữ liệu.",
+      "use_case_vi": "Xây dựng luồng tự động nhận file DWG/IFC từ email hoặc lưu trữ đám mây, kích hoạt script xử lý và gửi thông báo kiểm duyệt cho kỹ sư.",
+      "tags": [
+        "Workflow",
+        "Self Hosted",
+        "Automation"
+      ],
+      "published_at": "2026-12-14T10:32:14Z",
+      "fetched_at": "2026-12-14T10:33:49Z",
+      "is_curated": true
+    },
+    {
+      "id": "88e6bdc6f2d3",
+      "title": "Tái tạo thế giới 3D 144 km² từ bản đồ và AI",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "source": "HN",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 364,
+      "summary_vi": "Bài viết kỹ thuật chia sẻ quy trình chuyển đổi dữ liệu địa hình và hạ tầng thực tế của một thị trấn thành môi trường 3D thế giới mở quy mô 144 km². Tác giả kết hợp dữ liệu GIS, quy trình sinh địa hình tự động và điều khiển bằng prompt giọng nói.",
+      "use_case_vi": "Tham khảo kỹ thuật xử lý dữ liệu GIS và mesh địa hình diện rộng phục vụ quy hoạch hạ tầng giao thông hoặc mô phỏng cảnh quan công trình.",
+      "tags": [
+        "GIS",
+        "3D Terrain",
+        "Quy hoạch"
+      ],
+      "published_at": "2026-12-13T14:14:38Z",
+      "fetched_at": "2026-12-14T10:33:49Z",
+      "is_curated": true
+    },
+    {
+      "id": "07a109e2a65b",
+      "title": "Agentest: Pytest cho AI Agents",
+      "url": "https://github.com/srpadmanabhuni/agentest",
+      "source": "GitHub",
+      "category": "Repo/Code",
+      "score": 7,
+      "stars_or_votes": 82,
+      "summary_vi": "Thư viện kiểm thử tự động ngoại tuyến dành riêng cho AI Agent, hoạt động xác thực dựa trên trace mà không cần gọi thêm LLM judge tốn kém. Giúp phát hiện sớm các lỗi gọi tool sai thẩm quyền, rò rỉ dữ liệu PII hoặc agent báo hoàn thành ảo.",
+      "use_case_vi": "Thiết lập CI/CD kiểm thử độ tin cậy của các AI script chuyên tự động hóa xuất bản vẽ CAD trước khi đưa vào vận hành nội bộ.",
+      "tags": [
+        "Testing",
+        "AI Agents",
+        "Python"
+      ],
+      "published_at": "2026-12-14T10:33:39Z",
+      "fetched_at": "2026-12-14T10:33:49Z",
+      "is_curated": true
+    },
+    {
+      "id": "79b4c8f389fd",
+      "title": "Kinh nghiệm xử lý Tool Schema WebMCP khi làm việc với Gemini",
+      "url": "https://dev.to/gde/which-parts-of-a-webmcp-tool-schema-reach-gemini-3j8i",
+      "source": "Dev.to",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 23,
+      "summary_vi": "Bài phân tích chuyên sâu về cách Google Gemini tiếp nhận và xử lý Tool Schema trong giao thức WebMCP. Tác giả chỉ ra các trường hợp schema phức tạp (như union types) bị lược bỏ hoặc hiểu sai, kèm giải pháp tối ưu hóa định nghĩa hàm.",
+      "use_case_vi": "Tối ưu khai báo hàm trong MCP Server tự viết cho CAD/BIM để AI nhận diện đúng kiểu tham số tọa độ và tên layer.",
+      "tags": [
+        "WebMCP",
+        "Gemini",
+        "Schema Design"
+      ],
+      "published_at": "2026-12-11T14:58:00Z",
+      "fetched_at": "2026-12-14T10:33:49Z",
+      "is_curated": true
+    },
+    {
+      "id": "006dea42129e",
+      "title": "Kinh nghiệm vận hành hạ tầng 25.000 người dùng với 20 USD/tháng",
+      "url": "https://dev.to/varshithvhegde/how-i-run-two-free-products-with-25k-users-on-a-20-bill-4e00",
+      "source": "Dev.to",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 7,
+      "summary_vi": "Bài viết thực tế chia sẻ cấu trúc kỹ thuật và giải pháp tối ưu tài nguyên máy chủ để duy trì 2 sản phẩm phục vụ hơn 25.000 người dùng với chi phí tối thiểu. Cung cấp bài học giá trị về kiến trúc phi trạng thái, CDN caching và tận dụng nền tảng miễn phí.",
+      "use_case_vi": "Ứng dụng để triển khai cổng thông tin tra cứu bản vẽ hoặc web viewer 3D nội bộ cho văn phòng thiết kế với ngân sách vận hành thấp.",
+      "tags": [
+        "DevOps",
+        "Tối ưu chi phí",
+        "Cloud"
+      ],
+      "published_at": "2026-12-14T09:15:43Z",
+      "fetched_at": "2026-12-14T10:33:49Z",
+      "is_curated": true
+    },
+    {
+      "id": "562ea87b7531",
+      "title": "Alien Forma: Parametric CAD tích hợp MCP",
+      "url": "https://github.com/congestedai/Forma",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 7,
+      "stars_or_votes": 2,
+      "summary_vi": "Phần mềm thiết kế CAD tham số cục bộ hỗ trợ mô hình hóa 3D, xuất bản vẽ kỹ thuật, gắn vật liệu và in 3D. Điểm nổi bật là tích hợp sẵn giao thức MCP, cho phép các AI assistant can thiệp và dựng hình trực tiếp qua câu lệnh tự nhiên.",
+      "use_case_vi": "Dựng nhanh các khối chi tiết tham số 3D hoặc linh kiện cơ điện phụ trợ phục vụ mô phỏng BIM.",
+      "tags": [
+        "Parametric CAD",
+        "MCP",
+        "3D Modeling"
+      ],
+      "published_at": "2026-12-14T08:24:34Z",
+      "fetched_at": "2026-12-14T10:33:49Z",
+      "is_curated": true
+    },
+    {
+      "id": "c080168af431",
+      "title": "shot-scraper video: Quay video thao tác tự động cho AI Agent",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "source": "RSS",
+      "category": "Repo/Code",
+      "score": 7,
+      "stars_or_votes": 0,
+      "summary_vi": "Tính năng mới trong CLI shot-scraper của Simon Willison cho phép định nghĩa chuỗi hành động trên web bằng định dạng YAML để ghi lại video chất lượng cao. Giúp các tác vụ AI tự động có thể lưu lại bằng chứng trực quan và minh bạch từng bước xử lý.",
+      "use_case_vi": "Tự động ghi hình quá trình AI agent tra cứu web tra cứu quy chuẩn xây dựng hoặc kiểm tra trạng thái dịch vụ trên nền tảng quản lý dự án.",
+      "tags": [
+        "CLI",
+        "Automation",
+        "Screen Record"
+      ],
+      "published_at": "2026-12-13T23:45:15Z",
+      "fetched_at": "2026-12-14T10:33:49Z",
+      "is_curated": true
+    },
     {
       "id": "cd9135c2b690",
       "title": "Awesome Engineering MCP",
