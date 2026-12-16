@@ -1,7 +1,330 @@
 {
-  "updated_at": "2026-12-15T16:37:42Z",
-  "count": 229,
+  "updated_at": "2026-12-16T10:08:53Z",
+  "count": 246,
   "items": [
+    {
+      "id": "c45d94b6d279",
+      "title": "new-acad - AI Bridge cho AutoCAD & Civil 3D",
+      "url": "https://github.com/Jjo37/new-acad",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 10,
+      "stars_or_votes": 81,
+      "summary_vi": "Công cụ kết nối AI trực tiếp với AutoCAD và Civil 3D, tích hợp 274 công cụ MCP và 420 phương thức plugin. Hệ thống cho phép điều khiển bằng ngôn ngữ tự nhiên để thiết kế bề mặt địa hình, tuyến đường, hành lang giao thông và mạng lưới đường ống.",
+      "use_case_vi": "Giúp kỹ sư hạ tầng ra lệnh cho AI dựng tuyến đường, hiệu chỉnh bề mặt địa hình và biên tập bản vẽ Civil 3D hoàn toàn tự động.",
+      "tags": [
+        "AutoCAD",
+        "Civil 3D",
+        "MCP Server"
+      ],
+      "published_at": "2026-12-16T09:26:26Z",
+      "fetched_at": "2026-12-16T10:07:12Z",
+      "is_curated": true
+    },
+    {
+      "id": "669c31638d38",
+      "title": "AutoCAD MCP Server - Tự Động Hóa Bản Vẽ AutoCAD 2027",
+      "url": "https://github.com/ed-fos/autocad-mcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 26,
+      "summary_vi": "Máy chủ MCP chạy dưới dạng add-in trong AutoCAD 2027 và AutoCAD Architecture với hơn 150 công cụ điều khiển. Công cụ hỗ trợ các LLM truy vấn mô hình, chỉnh sửa đối tượng CAD và thực thi tác vụ vẽ kỹ thuật tự động.",
+      "use_case_vi": "Kết nối Claude Desktop với AutoCAD để tự động rà soát, xuất khối lượng và chỉnh sửa lớp bản vẽ DWG/DXF.",
+      "tags": [
+        "AutoCAD",
+        "MCP Server",
+        "DWG DXF"
+      ],
+      "published_at": "2026-12-16T05:22:08Z",
+      "fetched_at": "2026-12-16T10:07:12Z",
+      "is_curated": true
+    },
+    {
+      "id": "132bc76f7094",
+      "title": "Revit MCP Server - Điều Khiển Autodesk Revit Bằng AI",
+      "url": "https://github.com/KenLP/RevitMCPServer",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 16,
+      "summary_vi": "Máy chủ Model Context Protocol (MCP) dành cho Autodesk Revit 2025-2027, cho phép AI đọc mô hình BIM, truy vấn và tạo/sửa phần tử công trình. Mọi thao tác phức tạp từ AI được đóng gói thành một Transaction duy nhất giúp dễ dàng hoàn tất hoặc hoán tác.",
+      "use_case_vi": "Ứng dụng cho kỹ sư BIM dùng AI tự động dựng hình cột, dầm, tường và kiểm tra thuộc tính mô hình Revit.",
+      "tags": [
+        "Revit",
+        "BIM",
+        "MCP Server"
+      ],
+      "published_at": "2026-12-16T05:20:29Z",
+      "fetched_at": "2026-12-16T10:07:12Z",
+      "is_curated": true
+    },
+    {
+      "id": "a1c8b1a333a7",
+      "title": "OpenSWX - CAD 3D Tham Số Mở Cho Kỹ Sư Và AI Agent",
+      "url": "https://github.com/DukeOfCheese/openswx",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 7,
+      "summary_vi": "Phần mềm CAD tham số mã nguồn mở hỗ trợ kỹ sư và các AI Agent cùng đồng bộ chỉnh sửa mô hình 3D theo thời gian thực. Hệ thống tích hợp máy chủ self-hosted, phân quyền chỉnh sửa và MCP server đọc trực tiếp định dạng SOLIDWORKS, STEP, IGES và Parasolid.",
+      "use_case_vi": "Thích hợp cho nhóm thiết kế cơ khí và kết cấu phối hợp cùng AI Agent để dựng mô hình 3D từ dữ liệu STEP/IGES.",
+      "tags": [
+        "CAD 3D",
+        "MCP Server",
+        "SOLIDWORKS"
+      ],
+      "published_at": "2026-12-16T07:38:33Z",
+      "fetched_at": "2026-12-16T10:07:12Z",
+      "is_curated": true
+    },
+    {
+      "id": "29c06bf1c300",
+      "title": "CAD-For-AI - Bộ Công Cụ CAD & MCP Server Cho AI Agent",
+      "url": "https://github.com/DenislavLitsov/CAD-For-AI",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 4,
+      "summary_vi": "Bộ thư viện CAD và MCP server bằng Python giúp AI Agent thao tác mô hình B-rep, mesh và kiểm định thiết kế (DFM). Công cụ trả về dữ liệu số dưới dạng JSON giúp tối ưu hóa token thay vì truyền ảnh, hỗ trợ xuất nhập tệp STEP, STL, 3MF và DXF.",
+      "use_case_vi": "Dành cho lập trình viên xây dựng AI Agent phân tích hình học bản vẽ DXF/STEP và kiểm tra lỗi kỹ thuật tự động.",
+      "tags": [
+        "CAD",
+        "DXF",
+        "MCP Server"
+      ],
+      "published_at": "2026-12-16T09:59:17Z",
+      "fetched_at": "2026-12-16T10:07:12Z",
+      "is_curated": true
+    },
+    {
+      "id": "d1dcce4e91a8",
+      "title": "Thrivima - CAD 3D Tham Số AI-Native Trực Tuyến",
+      "url": "https://github.com/Thrivima-Labs/thrivima",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 3,
+      "summary_vi": "Phần mềm CAD 3D tham số mã nguồn mở hỗ trợ cả trình duyệt lẫn desktop, tích hợp công nghệ B-rep, OpenSCAD và mô phỏng FEA. Hệ thống tích hợp sẵn giao thức MCP cho phép AI tham gia dựng hình và phân tích lực kết cấu.",
+      "use_case_vi": "Sử dụng để tạo mô hình 3D tham số nhanh và thực hiện tính toán mô phỏng kết cấu FEA bằng câu lệnh AI.",
+      "tags": [
+        "CAD 3D",
+        "OpenSCAD",
+        "FEA"
+      ],
+      "published_at": "2026-12-16T07:38:24Z",
+      "fetched_at": "2026-12-16T10:07:12Z",
+      "is_curated": true
+    },
+    {
+      "id": "846835537df5",
+      "title": "Tạo Môi Trường Sandbox Chạy Code Cho AI Agent Với Fly Sprites",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "source": "RSS",
+      "category": "AI Skills",
+      "score": 8,
+      "stars_or_votes": 0,
+      "summary_vi": "Hướng dẫn thiết lập môi trường sandbox bảo mật để thực thi mã nguồn Python do AI Agent sinh ra dựa trên nền tảng Fly Sprites 2.0. Giải pháp ngăn ngừa các rủi ro bảo mật hệ thống khi cho phép AI xử lý và phân tích dữ liệu tự do.",
+      "use_case_vi": "Áp dụng để cô lập môi trường chạy các script tự động hóa bản vẽ CAD và xử lý GIS do AI tạo ra trên máy chủ nội bộ.",
+      "tags": [
+        "Sandbox",
+        "AI Agent",
+        "Fly Sprites"
+      ],
+      "published_at": "2026-12-15T23:54:07Z",
+      "fetched_at": "2026-12-16T10:07:12Z",
+      "is_curated": true
+    },
+    {
+      "id": "f3f6dc27be45",
+      "title": "OpenPilot 1.0 - Hệ Thống Lái Tự Động Mã Nguồn Mở",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "source": "HN",
+      "category": "Phần mềm miễn phí",
+      "score": 7,
+      "stars_or_votes": 871,
+      "summary_vi": "Cột mốc phiên bản 1.0 của hệ thống hỗ trợ lái xe tự động mã nguồn mở OpenPilot từ Comma.ai. Phần mềm tương thích với hàng trăm dòng xe, cung cấp tính năng giữ làn, kiểm soát hành trình thích ứng và giám sát người lái.",
+      "use_case_vi": "Nghiên cứu ứng dụng trong các dự án giao thông thông minh, xe tự hành và phân tích dữ liệu cảm biến đường bộ.",
+      "tags": [
+        "OpenPilot",
+        "Lái tự động",
+        "Mã nguồn mở"
+      ],
+      "published_at": "2026-12-15T19:14:36Z",
+      "fetched_at": "2026-12-16T10:07:12Z",
+      "is_curated": true
+    },
+    {
+      "id": "7a42a362cec2",
+      "title": "DSH-X - Trình Khởi Chạy DeepSeek Trợ Lực AI & MCP",
+      "url": "https://github.com/yyh-001/DSH-X",
+      "source": "GitHub",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 814,
+      "summary_vi": "Công cụ khởi chạy DeepSeek đa nền tảng hỗ trợ cô lập nhiều instance, tích hợp chợ plugin/MCP và điều khiển từ xa qua SSH hay CLI. Giúp người dùng quản lý và vận hành hệ thống AI Agent hiệu quả.",
+      "use_case_vi": "Dùng để quản lý các MCP server local và điều khiển hệ thống AI tự động hóa công việc từ xa.",
+      "tags": [
+        "DeepSeek",
+        "MCP Market",
+        "CLI"
+      ],
+      "published_at": "2026-12-16T10:06:47Z",
+      "fetched_at": "2026-12-16T10:07:12Z",
+      "is_curated": true
+    },
+    {
+      "id": "c72ae5760855",
+      "title": "Giữ Vững Tư Duy Kỹ Thuật Trong Kỷ Nguyên AI Agent",
+      "url": "https://news.ycombinator.com/item?id=50906074",
+      "source": "HN",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 613,
+      "summary_vi": "Bài thảo luận trên Hacker News về nguy cơ giảm sút tư duy gốc khi lập trình viên quá phụ thuộc vào AI Agent. Bài viết chia sẻ kinh nghiệm giúp kỹ sư trẻ làm chủ kiến thức nền thay vì chỉ lướt qua log của AI.",
+      "use_case_vi": "Tham khảo phương pháp chủ động rà soát mã nguồn do AI sinh ra để không bị hổng kiến thức cốt lõi trong kỹ thuật.",
+      "tags": [
+        "Tư duy kỹ thuật",
+        "AI Agent",
+        "Kỹ năng lập trình"
+      ],
+      "published_at": "2026-12-15T15:26:14Z",
+      "fetched_at": "2026-12-16T10:07:12Z",
+      "is_curated": true
+    },
+    {
+      "id": "8e0443790841",
+      "title": "Thực Trạng Sử Dụng Công Cụ Nội Bộ Do AI Tạo Ra",
+      "url": "https://news.ycombinator.com/item?id=50908326",
+      "source": "HN",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 350,
+      "summary_vi": "Thảo luận về hiện tượng nhân sự tự phát triển công cụ nội bộ bằng AI (vibecoding) nhưng ít khi được đồng nghiệp áp dụng. Bài viết phân tích các rào cản về trải nghiệm người dùng, độ tin cậy và khả năng bảo trì.",
+      "use_case_vi": "Giúp các trưởng nhóm kỹ thuật đánh giá quy trình chuẩn hóa công cụ tự động hóa nội bộ nhằm tránh lãng phí tài nguyên.",
+      "tags": [
+        "Vibecoding",
+        "Công cụ nội bộ",
+        "Quản lý kỹ thuật"
+      ],
+      "published_at": "2026-12-15T18:02:09Z",
+      "fetched_at": "2026-12-16T10:07:12Z",
+      "is_curated": true
+    },
+    {
+      "id": "6f8bf2ac1412",
+      "title": "After Effects MCP - Tự Động Hóa Đồ Họa Động Với AI",
+      "url": "https://github.com/JUNKDOGE-JOE/after-effects-mcp",
+      "source": "GitHub",
+      "category": "Repo/Code",
+      "score": 7,
+      "stars_or_votes": 114,
+      "summary_vi": "Thư viện kết nối Adobe After Effects với các AI Agent thông qua giao thức MCP và bảng điều khiển CEP panel. Cung cấp 16 công cụ hỗ trợ chỉnh sửa video, preview, khôi phục file và chạy kịch bản tự động.",
+      "use_case_vi": "Phù hợp cho kỹ sư truyền thông công trình tự động hóa xuất video diễn họa 3D và dựng phim tiến độ dự án.",
+      "tags": [
+        "After Effects",
+        "MCP Server",
+        "Automation"
+      ],
+      "published_at": "2026-12-16T10:06:48Z",
+      "fetched_at": "2026-12-16T10:07:12Z",
+      "is_curated": true
+    },
+    {
+      "id": "f79771a8cc48",
+      "title": "Liệu MCP Apps Có Thay Thế Trình Duyệt Web Truyền Thống?",
+      "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+      "source": "Dev.to",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 39,
+      "summary_vi": "Bài viết và demo trực quan về xu hướng hiển thị giao diện ứng dụng trực tiếp ngay trong cuộc trò chuyện với AI thông qua giao thức MCP. Phân tích sự chuyển dịch từ giao diện Web truyền thống sang giao diện tương tác AI.",
+      "use_case_vi": "Định hướng thiết kế giao diện UI/UX cho các ứng dụng kỹ thuật tích hợp trực tiếp vào AI Agent qua MCP.",
+      "tags": [
+        "MCP Protocol",
+        "AI Agent",
+        "UI UX"
+      ],
+      "published_at": "2026-12-16T08:37:07Z",
+      "fetched_at": "2026-12-16T10:07:12Z",
+      "is_curated": true
+    },
+    {
+      "id": "a8598b027ecc",
+      "title": "Kinh Nghiệm Xây Dựng Ứng Dụng Native macOS Cho Colima",
+      "url": "https://dev.to/necoz/lessons-i-learned-from-building-a-mac-app-for-colima-4id7",
+      "source": "Dev.to",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 27,
+      "summary_vi": "Bài viết chia sẻ kinh nghiệm thực chiến khi phát triển ứng dụng GUI native cho Colima - giải pháp thay thế Docker Desktop trên macOS. Nội dung tập trung vào việc tối ưu hóa hiệu năng và quản lý tiến trình hệ thống.",
+      "use_case_vi": "Áp dụng các mẹo lập trình Swift và quản lý tiến trình khi phát triển ứng dụng desktop phục vụ kỹ sư.",
+      "tags": [
+        "macOS",
+        "Colima",
+        "Docker"
+      ],
+      "published_at": "2026-12-16T07:12:01Z",
+      "fetched_at": "2026-12-16T10:07:12Z",
+      "is_curated": true
+    },
+    {
+      "id": "72ca35828b74",
+      "title": "Area - Nền Tảng Tự Động Hóa Workflow Self-Hosted",
+      "url": "https://github.com/EwanCz/Area",
+      "source": "GitHub",
+      "category": "Phần mềm miễn phí",
+      "score": 7,
+      "stars_or_votes": 3,
+      "summary_vi": "Nền tảng tự động hóa quy trình mã nguồn mở viết bằng Go, hoạt động tương tự Zapier trên hạ tầng self-hosted. Công cụ hỗ trợ kết nối nhiều dịch vụ và thiết lập luồng xử lý tự động giữa Action và Reaction.",
+      "use_case_vi": "Triển khai nội bộ để tự động hóa việc thu thập dữ liệu công trình, gửi thông báo bản vẽ và đồng bộ hệ thống quản lý.",
+      "tags": [
+        "Self-Hosted",
+        "Automation",
+        "Workflow"
+      ],
+      "published_at": "2026-12-16T10:04:24Z",
+      "fetched_at": "2026-12-16T10:07:12Z",
+      "is_curated": true
+    },
+    {
+      "id": "a7a8d60a7c5c",
+      "title": "datasette-agent-sandbox-sprites - Thư Viện Sandbox Cho Datasette Agent",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "source": "RSS",
+      "category": "Repo/Code",
+      "score": 7,
+      "stars_or_votes": 0,
+      "summary_vi": "Plugin mã nguồn mở cho Datasette Agent giúp thực thi code trong môi trường sandbox được cung cấp bởi Fly Sprites 2.0. Plugin cho phép AI Agent tự do phân tích dữ liệu và chạy kịch bản mà không ảnh hưởng đến hệ thống chính.",
+      "use_case_vi": "Tích hợp vào hệ thống phân tích dữ liệu công trình để AI Agent tự động truy vấn cơ sở dữ liệu an toàn.",
+      "tags": [
+        "Datasette",
+        "Sandbox",
+        "Python"
+      ],
+      "published_at": "2026-12-15T22:58:14Z",
+      "fetched_at": "2026-12-16T10:07:12Z",
+      "is_curated": true
+    },
+    {
+      "id": "8ebac720af30",
+      "title": "Học Sâu Tầng Dưới Để Không Phụ Thuộc AI",
+      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+      "source": "RSS",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 0,
+      "summary_vi": "Lời khuyên từ Simon Willison và Brad Fitzpatrick về tầm quan trọng của việc học các tầng công nghệ phía dưới (lower layers). Giúp kỹ sư hiểu rõ bản chất hệ thống thay vì phụ thuộc hoàn toàn vào gợi ý AI.",
+      "use_case_vi": "Áp dụng làm nguyên tắc phát triển kỹ năng: chủ động tìm hiểu cấu trúc toán học và API bên dưới của phần mềm CAD/BIM.",
+      "tags": [
+        "Kỹ năng kỹ sư",
+        "Tư duy hệ thống",
+        "Lập trình"
+      ],
+      "published_at": "2026-12-15T15:58:40Z",
+      "fetched_at": "2026-12-16T10:07:12Z",
+      "is_curated": true
+    },
     {
       "id": "f92e40210253",
       "title": "Nikola1Davydov/AnalyzeTool",
