@@ -1,7 +1,159 @@
 {
-  "updated_at": "2026-12-16T10:08:53Z",
-  "count": 246,
+  "updated_at": "2026-12-17T03:07:20Z",
+  "count": 254,
   "items": [
+    {
+      "id": "34122491ce50",
+      "title": "Baku: Headless Blender qua giao thức MCP và CLI",
+      "url": "https://github.com/anomalyco/baku",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 933,
+      "summary_vi": "Công cụ chạy nền (daemon) cho Blender ở chế độ không giao diện (headless), hỗ trợ CLI và giao thức MCP (Model Context Protocol). Dự án cho phép các AI Agent trực tiếp tương tác, truy vấn và điều khiển API dựng hình 3D của Blender thông qua JavaScript thay vì Python.",
+      "use_case_vi": "Tích hợp vào workflow AI Agent để tự động hóa xử lý mesh 3D, chuyển đổi định dạng mô hình công trình hoặc render diễn họa tự động không cần mở Blender.",
+      "tags": [
+        "Blender",
+        "MCP Server",
+        "3D Modeling"
+      ],
+      "published_at": "2026-12-17T03:05:53Z",
+      "fetched_at": "2026-12-17T03:06:01Z",
+      "is_curated": true
+    },
+    {
+      "id": "e294a92d5ca0",
+      "title": "OrbitScan Studio: Máy quét 3D và công cụ Mesh-to-CAD qua MCP",
+      "url": "https://github.com/hone1er/orbitscan-studio",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 38,
+      "summary_vi": "Dự án mã nguồn mở biến iPhone thành máy quét 3D độ chính xác milimet, kết hợp phần cứng xoay AutoRig chuẩn CAD. Đáng chú ý, hệ thống tích hợp bộ công cụ MCP Mesh-to-CAD và kết nối AI giúp tự động hóa quá trình tái tạo hình học từ dữ liệu lưới quét thực tế.",
+      "use_case_vi": "Phục vụ quét hiện trạng chi tiết kết cấu hoặc hiện vật công trường thành dữ liệu lưới và tự động chuyển đổi sang mô hình CAD tham số.",
+      "tags": [
+        "Mesh to CAD",
+        "3D Scan",
+        "MCP Server"
+      ],
+      "published_at": "2026-12-17T02:19:05Z",
+      "fetched_at": "2026-12-17T03:06:01Z",
+      "is_curated": true
+    },
+    {
+      "id": "b4f7eee1a778",
+      "title": "Phonebox: Tận dụng điện thoại cũ làm bàn phím macro điều khiển",
+      "url": "https://github.com/ersinkoc/phonebox",
+      "source": "GitHub",
+      "category": "Phần mềm miễn phí",
+      "score": 8,
+      "stars_or_votes": 17396,
+      "summary_vi": "Ứng dụng mã nguồn mở biến điện thoại Android cũ thành bảng điều khiển cảm ứng tương tự Stream Deck cho máy tính qua Wi-Fi hoặc USB nội bộ. Cung cấp sẵn hơn 120 widget và template tùy biến sâu để kích hoạt nhanh phím tắt, kịch bản tự động và giám sát hệ thống mà không cần đám mây.",
+      "use_case_vi": "Thiết lập bảng phím tắt nhanh cho các lệnh thường dùng trong AutoCAD, Civil 3D hoặc Revit giúp thao tác vẽ và điều hướng mô hình nhanh hơn.",
+      "tags": [
+        "Macro Pad",
+        "Productivity",
+        "Open Source"
+      ],
+      "published_at": "2026-12-17T03:01:50Z",
+      "fetched_at": "2026-12-17T03:06:01Z",
+      "is_curated": true
+    },
+    {
+      "id": "1986f8ffe774",
+      "title": "Datasette Enrichments: Làm giàu dữ liệu bảng và Geocoding cùng AI Agent",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "source": "RSS",
+      "category": "Phần mềm miễn phí",
+      "score": 8,
+      "stars_or_votes": 0,
+      "summary_vi": "Công cụ mở rộng cho hệ sinh thái Datasette cho phép xử lý hàng loạt theo từng dòng dữ liệu, tiêu biểu như gắn tọa độ địa lý (Geocoding) hoặc trích xuất thông tin qua AI. Bản cập nhật mới bổ sung tích hợp Agent để gợi ý và tự động cấu hình các pipeline làm giàu dữ liệu.",
+      "use_case_vi": "Xử lý chuẩn hóa danh sách địa chỉ khảo sát công trình, tự động Geocode thành tọa độ GIS để nạp vào QGIS hoặc cơ sở dữ liệu hạ tầng.",
+      "tags": [
+        "GIS",
+        "Geocoding",
+        "Datasette"
+      ],
+      "published_at": "2026-12-16T23:54:15Z",
+      "fetched_at": "2026-12-17T03:06:01Z",
+      "is_curated": true
+    },
+    {
+      "id": "11a94563aec9",
+      "title": "Volumetric Clouds in WebGL 2: Kỹ thuật render mây thể tích thời gian thực",
+      "url": "https://cloud-lab-lovis.vercel.app",
+      "source": "HN",
+      "category": "Repo/Code",
+      "score": 7,
+      "stars_or_votes": 448,
+      "summary_vi": "Dự án trình diễn kỹ thuật render mây thể tích (volumetric clouds) chân thực trực tiếp trên trình duyệt bằng WebGL 2 với hiệu năng mượt mà. Mã nguồn minh họa cách xử lý ánh sáng phân tán và mật độ thể tích bằng shader mà không cần engine đồ họa cồng kềnh.",
+      "use_case_vi": "Tham khảo kỹ thuật shader để nâng cao hiệu ứng môi trường trong các ứng dụng WebGIS, sa bàn ảo 3D hoặc Digital Twin hạ tầng trên web.",
+      "tags": [
+        "WebGL",
+        "3D Graphics",
+        "Shader"
+      ],
+      "published_at": "2026-12-16T10:14:21Z",
+      "fetched_at": "2026-12-17T03:06:01Z",
+      "is_curated": true
+    },
+    {
+      "id": "0d340f4cbf19",
+      "title": "Tối ưu chi phí Token và bộ nhớ cho AI Agent tự hành",
+      "url": "https://dev.to/holasoymalva/i-trapped-an-ai-agent-in-a-dungeon-every-decision-costs-tokens-18h7",
+      "source": "Dev.to",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 14,
+      "summary_vi": "Bài viết phân tích thực chiến về việc vận hành AI Agent tự chủ trong môi trường giới hạn tài nguyên và đo kiểm bằng công cụ APM. Tác giả chỉ ra các điểm nghẽn bộ nhớ ẩn, cơ chế đánh đổi của Prompt Caching và cách cắt giảm 31.6% lượng token tiêu thụ mà không giảm hiệu quả suy luận.",
+      "use_case_vi": "Ứng dụng để thiết kế bộ nhớ ngữ cảnh và tối ưu chi phí API khi xây dựng agent tự động rà soát tài liệu kỹ thuật hoặc bóc tách khối lượng.",
+      "tags": [
+        "AI Agent",
+        "Token Optimization",
+        "LLM Benchmark"
+      ],
+      "published_at": "2026-12-16T22:33:43Z",
+      "fetched_at": "2026-12-17T03:06:01Z",
+      "is_curated": true
+    },
+    {
+      "id": "21ec6ecd19c9",
+      "title": "Cách ly ghi chú cá nhân và cấu hình AI khỏi Git Repo chung",
+      "url": "https://dev.to/thegdsks/keep-your-private-notes-out-of-a-shared-git-repo-in-5-minutes-3ggl",
+      "source": "Dev.to",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 5,
+      "summary_vi": "Quy trình thiết lập đơn giản trong 5 phút giúp lưu trữ quy tắc AI Agent, prompt nội bộ và ghi chú công việc ngay cạnh thư mục mã nguồn mà không sợ bị commit nhầm lên repo công ty. Giải pháp sử dụng cơ chế kiểm tra tự động ngăn chặn rò rỉ dữ liệu nhạy cảm ra bên ngoài.",
+      "use_case_vi": "Bảo vệ các system prompt cá nhân, ghi chú kỹ thuật nội bộ và API keys khi tham gia các dự án phát triển phần mềm thiết kế dùng chung repository.",
+      "tags": [
+        "Git",
+        "Security",
+        "DevOps"
+      ],
+      "published_at": "2026-12-16T20:11:07Z",
+      "fetched_at": "2026-12-17T03:06:01Z",
+      "is_curated": true
+    },
+    {
+      "id": "59bc889e8b95",
+      "title": "Phương pháp thiết lập Evals để tối ưu kỹ năng cho AI Coding Agent",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "source": "RSS",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 0,
+      "summary_vi": "Hướng dẫn từng bước từ đội ngũ kỹ sư GitHub về cách xây dựng bộ đánh giá (evals) định lượng cho các công cụ AI hỗ trợ lập trình. Phương pháp này giúp nhà phát triển kiểm thử khách quan độ chính xác của các prompt phức tạp và custom agent skills trước khi đưa vào luồng làm việc chính thức.",
+      "use_case_vi": "Xây dựng tiêu chí kiểm thử tự động cho các prompt chuyên biệt như sinh mã AutoLISP, script Dynamo hoặc plugin tự động hóa CAD.",
+      "tags": [
+        "GitHub Copilot",
+        "Evals",
+        "Prompt Engineering"
+      ],
+      "published_at": "2026-12-16T17:31:44Z",
+      "fetched_at": "2026-12-17T03:06:01Z",
+      "is_curated": true
+    },
     {
       "id": "c45d94b6d279",
       "title": "new-acad - AI Bridge cho AutoCAD & Civil 3D",
