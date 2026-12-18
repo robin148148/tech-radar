@@ -1,7 +1,197 @@
 {
-  "updated_at": "2026-12-17T03:07:20Z",
-  "count": 254,
+  "updated_at": "2026-12-18T02:01:31Z",
+  "count": 264,
   "items": [
+    {
+      "id": "9efa16ece33f",
+      "title": "best-cad-mcp: AutoCAD MCP Server cho AI Agent",
+      "url": "https://github.com/LokmenoWer/best-cad-mcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 81,
+      "summary_vi": "Máy chủ MCP toàn diện cho AutoCAD trên Windows, mở ra giao diện điều khiển CAD mạnh mẽ cho các AI Agent qua Model Context Protocol. Dự án cung cấp các công cụ bậc cao cho phép AI vẽ hình, chỉnh sửa đối tượng, tạo layout, trích xuất dữ liệu và tương tác trực tiếp với không gian bản vẽ 2D/3D.",
+      "use_case_vi": "Tích hợp vào Claude Desktop hoặc Cursor để ra lệnh bằng văn bản tự động vẽ mặt bằng, dàn trang bản vẽ layout và gắn thẻ cao độ tự động trong AutoCAD.",
+      "tags": [
+        "AutoCAD",
+        "MCP Server",
+        "CAD Automation"
+      ],
+      "published_at": "2026-12-17T12:43:52Z",
+      "fetched_at": "2026-12-18T01:59:11Z",
+      "is_curated": true
+    },
+    {
+      "id": "c6540e019310",
+      "title": "BIM MCP Releases: Cầu nối AI với Revit và Archicad",
+      "url": "https://github.com/magmitandrij-glitch/bim-mcp-releases",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 2,
+      "summary_vi": "Bộ cài đặt Windows cung cấp giao thức MCP kết nối trực tiếp Claude Desktop với các phần mềm BIM hàng đầu gồm Revit và Archicad. Công cụ cho phép AI truy vấn mô hình BIM, kiểm tra thông số phần tử và hỗ trợ xử lý dữ liệu thiết kế theo thời gian thực.",
+      "use_case_vi": "Kết nối trợ lý AI để tự động truy vấn thông tin cấu kiện, kiểm tra xung đột cơ bản và xuất bảng thống kê khối lượng cấu kiện trong Revit.",
+      "tags": [
+        "Revit",
+        "BIM",
+        "MCP Server"
+      ],
+      "published_at": "2026-12-17T17:35:40Z",
+      "fetched_at": "2026-12-18T01:59:11Z",
+      "is_curated": true
+    },
+    {
+      "id": "9e0754f40894",
+      "title": "rCAD: Nền tảng CAD/CAM tham số viết bằng Rust tích hợp AI",
+      "url": "https://github.com/JonasMerrell/rCAD",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 7,
+      "summary_vi": "Phần mềm CAD/CAM tham số nguồn mở hiệu năng cao xây dựng trên nền Rust, egui, wgpu và lõi hình học OpenCascade. rCAD gom thiết kế chi tiết, lắp ráp, bản vẽ 2D, mô phỏng FEA và mạch PCB vào cùng một tệp tài liệu, đồng thời tích hợp sẵn MCP server cho AI.",
+      "use_case_vi": "Dựng hình chi tiết cơ khí và kiểm tra tải trọng kết cấu trực tiếp bằng AI prompting qua giao thức MCP tích hợp sẵn.",
+      "tags": [
+        "OpenCascade",
+        "Rust",
+        "CAD"
+      ],
+      "published_at": "2026-12-18T01:02:55Z",
+      "fetched_at": "2026-12-18T01:59:11Z",
+      "is_curated": true
+    },
+    {
+      "id": "5388c77c6d7a",
+      "title": "cae-lanes: Tự động hóa CAD/CAE với Abaqus, COMSOL và Creo",
+      "url": "https://github.com/Amano-Tooko/cae-lanes",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 6,
+      "summary_vi": "Khung quy trình Python kết hợp MCP cho phép AI Agent tự động vận hành các phần mềm mô phỏng và CAD chuyên sâu như Creo, COMSOL và Abaqus. Hệ thống tự động hóa chu trình từ dựng hình tham số, chia lưới phần tử hữu hạn (meshing) đến chạy phân tích tĩnh học và âm học.",
+      "use_case_vi": "Thiết lập pipeline tự động chạy phân tích phần tử hữu hạn và kiểm toán ứng suất kết cấu công trình lặp lại thông qua lệnh prompt.",
+      "tags": [
+        "CAE",
+        "Creo",
+        "FEA"
+      ],
+      "published_at": "2026-12-18T01:50:27Z",
+      "fetched_at": "2026-12-18T01:59:11Z",
+      "is_curated": true
+    },
+    {
+      "id": "5c44440a72a7",
+      "title": "Partsmith: Parametric-CAD Server cho AI Agents",
+      "url": "https://github.com/JLay2026/partsmith",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 5,
+      "summary_vi": "Máy chủ dựng hình tham số qua REST và MCP dành riêng cho AI Agent, xây dựng trên thư viện dựng hình code-based build123d. Cho phép mô hình ngôn ngữ tự động tạo khối, cắt mặt cắt, kiểm định kích thước hình học và xuất file định dạng STEP, STL hoặc 3MF.",
+      "use_case_vi": "Tự động sinh mô hình 3D phụ kiện hoặc chi tiết cấu kiện công trình phức tạp chuẩn xác theo tọa độ từ mô tả kỹ thuật.",
+      "tags": [
+        "build123d",
+        "Parametric CAD",
+        "3D Modeling"
+      ],
+      "published_at": "2026-12-18T00:39:57Z",
+      "fetched_at": "2026-12-18T01:59:11Z",
+      "is_curated": true
+    },
+    {
+      "id": "12be5a024826",
+      "title": "Mistral 5 Nano và Flash: Thế hệ mô hình AI nhẹ và siêu tốc",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "HN",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 968,
+      "summary_vi": "Mistral AI phát hành hai mô hình mới tập trung vào tốc độ phản hồi cực nhanh và khả năng xử lý tác vụ suy luận biên với chi phí thấp. Hai phiên bản tối ưu sâu cho tác vụ gọi hàm (tool calling), phù hợp chạy trực tiếp trên máy trạm hoặc máy chủ cục bộ.",
+      "use_case_vi": "Dùng làm mô hình cục bộ phân tích lệnh và điều khiển script CAD/BIM mà không cần kết nối Internet hoặc lo ngại rò rỉ dữ liệu dự án.",
+      "tags": [
+        "Mistral",
+        "Local AI",
+        "LLM"
+      ],
+      "published_at": "2026-12-17T18:33:57Z",
+      "fetched_at": "2026-12-18T01:59:11Z",
+      "is_curated": true
+    },
+    {
+      "id": "b84b7d97f942",
+      "title": "Task Orchestrator: MCP Quản lý Luồng Công việc cho AI Agent",
+      "url": "https://github.com/jpicklyk/task-orchestrator",
+      "source": "GitHub",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 216,
+      "summary_vi": "Máy chủ MCP thiết lập kỷ luật quy trình làm việc nghiêm ngặt cho các AI Agent thông qua đồ thị phụ thuộc và cổng kiểm soát chất lượng (quality gates). Hệ thống bắt buộc AI phải tuân thủ schema đầu ra và xác thực kết quả trước khi tiếp tục chuỗi tác vụ.",
+      "use_case_vi": "Kiểm soát quy trình sinh mã nguồn plugin CAD hoặc script AutoLISP tự động, ngăn AI đi chệch khỏi tiêu chuẩn kỹ thuật đề ra.",
+      "tags": [
+        "AI Agent",
+        "MCP Server",
+        "Workflow"
+      ],
+      "published_at": "2026-12-18T01:59:03Z",
+      "fetched_at": "2026-12-18T01:59:11Z",
+      "is_curated": true
+    },
+    {
+      "id": "4ae02245aa57",
+      "title": "Thủ thuật đưa toàn bộ Codebase dự án vào Chatbot miễn phí",
+      "url": "https://dev.to/reptclip/how-to-make-any-free-chatbot-work-with-your-multi-file-codebase-1h5n",
+      "source": "Dev.to",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 58,
+      "summary_vi": "Hướng dẫn phương pháp đóng gói cấu trúc thư mục và nội dung mã nguồn nhiều tệp thành định dạng chuẩn để nạp vào cửa sổ ngữ cảnh của các chatbot miễn phí. Giúp giải quyết hạn chế về số lượng tệp đính kèm mà vẫn đảm bảo LLM nắm bắt toàn vẹn ngữ cảnh kiến trúc.",
+      "use_case_vi": "Đóng gói toàn bộ bộ thư viện AutoLISP hoặc script tự động hóa Civil 3D/Revit vào ChatGPT để nhờ tối ưu và tìm lỗi toàn diện.",
+      "tags": [
+        "Prompting",
+        "Codebase",
+        "Productivity"
+      ],
+      "published_at": "2026-12-17T04:37:23Z",
+      "fetched_at": "2026-12-18T01:59:11Z",
+      "is_curated": true
+    },
+    {
+      "id": "3d5171ea74ce",
+      "title": "web-app-optimizer: Kỹ năng Claude Code tự động sửa lỗi Web App",
+      "url": "https://dev.to/devpato/i-built-a-claude-code-skill-that-fixes-your-web-app-instead-of-just-scoring-it-6dg",
+      "source": "Dev.to",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 9,
+      "summary_vi": "Skill mã nguồn mở dành cho công cụ Claude Code, không chỉ dừng lại ở việc chấm điểm hiệu năng web mà còn trực tiếp can thiệp mã nguồn để sửa lỗi. Công cụ tự động cấu hình caching, PWA, accessibility, bảo mật HTTP headers và tạo Pull Request minh bạch.",
+      "use_case_vi": "Tự động tối ưu hóa hiệu năng và bảo mật cho các ứng dụng web nội bộ quản lý tiến độ dự án xây dựng hoặc portal tra cứu hồ sơ kỹ thuật.",
+      "tags": [
+        "Claude Code",
+        "Web Dev",
+        "Automation"
+      ],
+      "published_at": "2026-12-16T05:48:17Z",
+      "fetched_at": "2026-12-18T01:59:11Z",
+      "is_curated": true
+    },
+    {
+      "id": "baef9ba7501e",
+      "title": "Mô hình lai kết hợp Qwen cục bộ và Cloud LLM tối ưu chi phí",
+      "url": "https://dev.to/marcobblk/local-qwen4-is-not-opus-but-a-hybrid-workflow-turns-a-20-plan-into-a-200-one-1ldp",
+      "source": "Dev.to",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 5,
+      "summary_vi": "Chiến lược phân tầng tác vụ kết hợp giữa model mã nguồn mở chạy local (Qwen) và các mô hình đám mây cao cấp giúp giảm tải 80% chi phí API. Tác giả chỉ ra cách định tuyến các tác vụ sơ chế, trích xuất dữ liệu cho mô hình nội bộ và chỉ dùng mô hình lớn cho bước tư duy phức tạp.",
+      "use_case_vi": "Thiết lập quy trình cho máy trạm nội bộ tự xử lý trích xuất số liệu từ bản vẽ DXF và chỉ gửi yêu cầu tính toán kết cấu phức tạp lên API đám mây.",
+      "tags": [
+        "Local LLM",
+        "Qwen",
+        "Cost Optimization"
+      ],
+      "published_at": "2026-12-16T08:00:16Z",
+      "fetched_at": "2026-12-18T01:59:11Z",
+      "is_curated": true
+    },
     {
       "id": "34122491ce50",
       "title": "Baku: Headless Blender qua giao thức MCP và CLI",
