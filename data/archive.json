@@ -1,7 +1,159 @@
 {
-  "updated_at": "2026-12-18T02:01:31Z",
-  "count": 264,
+  "updated_at": "2026-12-19T01:57:18Z",
+  "count": 272,
   "items": [
+    {
+      "id": "e04a9d0cc033",
+      "title": "bimproxy/bimproxy-mcp: Autodesk Revit MCP Server",
+      "url": "https://github.com/bimproxy/bimproxy-mcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 10,
+      "stars_or_votes": 98,
+      "summary_vi": "MCP Server mã nguồn mở cho phép các trợ lý AI như Claude kết nối trực tiếp với Autodesk Revit. Công cụ hỗ trợ đọc thông số, dựng mô hình và tự động hóa xuất hồ sơ BIM với cơ chế ẩn danh hóa dữ liệu an toàn.",
+      "use_case_vi": "Tích hợp Claude Desktop để tự động bóc tách khối lượng, kiểm tra xung đột hoặc sinh cấu kiện mô hình Revit bằng câu lệnh ngôn ngữ tự nhiên.",
+      "tags": [
+        "Revit",
+        "BIM",
+        "MCP Server"
+      ],
+      "published_at": "2026-12-19T00:16:11Z",
+      "fetched_at": "2026-12-19T01:56:31Z",
+      "is_curated": true
+    },
+    {
+      "id": "ced5648794af",
+      "title": "frontsail-ai/aspicio: DXF & Vector PDF Viewer với MCP Server",
+      "url": "https://github.com/frontsail-ai/aspicio",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 7,
+      "summary_vi": "Thư viện phân tích cú pháp và hiển thị file bản vẽ DXF cùng PDF vector trên nền web bằng WebGL qua TypeScript. Dự án tích hợp sẵn MCP Server giúp AI agent như Claude và ChatGPT đọc, hiển thị và tương tác trực tiếp với bản vẽ kỹ thuật.",
+      "use_case_vi": "Nhúng bộ đọc bản vẽ CAD vào web app nội bộ công ty xây dựng và cấp quyền cho AI Agent đọc thông số bản vẽ hạ tầng từ file DXF.",
+      "tags": [
+        "DXF",
+        "AutoCAD",
+        "MCP Server"
+      ],
+      "published_at": "2026-12-19T01:24:58Z",
+      "fetched_at": "2026-12-19T01:56:31Z",
+      "is_curated": true
+    },
+    {
+      "id": "81a7dc557ad3",
+      "title": "Ebony-Vinyl/dsh-our-free-model: Gateway AI Model Local & Multi-Account",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "source": "GitHub",
+      "category": "AI Skills",
+      "score": 8,
+      "stars_or_votes": 99694,
+      "summary_vi": "Cổng kết nối AI cục bộ tương thích chuẩn API OpenAI, gom các kênh DeepSeek, Kimi, GLM, Qwen thành một đầu mối duy nhất. Phần mềm cung cấp ứng dụng Desktop Windows, quản lý pool tài khoản và theo dõi lượng token tiêu thụ trực quan.",
+      "use_case_vi": "Cấu hình làm endpoint LLM cục bộ cho các công cụ tự động hóa bản vẽ CAD hoặc trợ lý viết code AutoLISP tại văn phòng thiết kế.",
+      "tags": [
+        "Local AI",
+        "Gateway",
+        "DeepSeek"
+      ],
+      "published_at": "2026-12-18T16:15:24Z",
+      "fetched_at": "2026-12-19T01:56:31Z",
+      "is_curated": true
+    },
+    {
+      "id": "009223454286",
+      "title": "jlcodes99/cockpit-tools: Quản lý tài khoản AI IDE đa năng",
+      "url": "https://github.com/jlcodes99/cockpit-tools",
+      "source": "GitHub",
+      "category": "Phần mềm miễn phí",
+      "score": 8,
+      "stars_or_votes": 21998,
+      "summary_vi": "Công cụ viết bằng Rust chuyên quản lý, chuyển đổi tài khoản và giám sát hạn ngạch (quota) cho hàng loạt AI IDE phổ biến như Cursor, Windsurf, Copilot, Kiro. Tiện ích hỗ trợ quản lý đa phiên làm việc và tự động duy trì kết nối cho lập trình viên.",
+      "use_case_vi": "Luân chuyển linh hoạt giữa các tài khoản và gói thuê bao Cursor/Windsurf trong nhóm kỹ sư phát triển phần mềm mà không phải đăng xuất thủ công.",
+      "tags": [
+        "Cursor",
+        "AI Tools",
+        "Rust"
+      ],
+      "published_at": "2026-12-19T01:55:34Z",
+      "fetched_at": "2026-12-19T01:56:31Z",
+      "is_curated": true
+    },
+    {
+      "id": "38ecc9cd9f7b",
+      "title": "jonathanmuller/NoModem: Kết nối LTE trên vi điều khiển ESP32-S3 không cần SIM",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "source": "HN",
+      "category": "Repo/Code",
+      "score": 8,
+      "stars_or_votes": 665,
+      "summary_vi": "Giải pháp phần cứng và firmware độc đáo cho phép ESP32-S3 kết nối mạng viễn thông LTE trực tiếp mà không cần dùng module modem rời hay thẻ SIM vật lý. Dự án khai thác kiến trúc vô tuyến SDR mức thấp nhằm tối ưu hóa chi phí cảm biến.",
+      "use_case_vi": "Ứng dụng chế tạo trạm quan trắc IoT giá rẻ thu thập độ lún, mực nước ngầm hoặc chấn động công trình truyền về server qua mạng di động.",
+      "tags": [
+        "ESP32",
+        "IoT",
+        "Embedded"
+      ],
+      "published_at": "2026-12-18T05:40:48Z",
+      "fetched_at": "2026-12-19T01:56:31Z",
+      "is_curated": true
+    },
+    {
+      "id": "259b49d0f833",
+      "title": "Lies, Damned Lies, and AI Benchmarks: Đánh giá LLM Thực Chiến",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "source": "HN",
+      "category": "Mẹo & Thủ thuật",
+      "score": 8,
+      "stars_or_votes": 484,
+      "summary_vi": "Bài phân tích chuyên sâu của Hamel Husain vạch trần các cạm bẫy khi phụ thuộc vào điểm chuẩn (benchmark) công bố của các mô hình LLM. Tác giả cung cấp phương pháp luận thực tế để tự xây dựng bộ test case đặc thù của doanh nghiệp.",
+      "use_case_vi": "Thiết lập quy trình chấm điểm và đánh giá độc lập khi lựa chọn LLM tối ưu cho tác vụ bóc tách dự toán hoặc phân loại hồ sơ thầu.",
+      "tags": [
+        "LLM",
+        "Evaluation",
+        "Testing"
+      ],
+      "published_at": "2026-12-18T08:44:07Z",
+      "fetched_at": "2026-12-19T01:56:31Z",
+      "is_curated": true
+    },
+    {
+      "id": "636d373226d7",
+      "title": "theexperiencecompany/gaia: Trợ lý AI cá nhân Self-Hosted tự động hóa",
+      "url": "https://github.com/theexperiencecompany/gaia",
+      "source": "GitHub",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 337,
+      "summary_vi": "Nền tảng trợ lý AI chủ động cho phép tự lưu trữ (self-host), tích hợp sâu với hơn 30 ứng dụng như Gmail, Outlook, Google Calendar và Slack để tự phân loại công việc và đặt lịch. Hệ thống hỗ trợ tương tác qua WhatsApp, Telegram hoặc mô hình Ollama cục bộ.",
+      "use_case_vi": "Thiết lập trợ lý tự động lọc email trao đổi hiện trường, tổng hợp biên bản họp và nhắc lịch bàn giao hồ sơ thiết kế công trình.",
+      "tags": [
+        "AI Agent",
+        "Self-Hosted",
+        "Automation"
+      ],
+      "published_at": "2026-12-19T01:55:27Z",
+      "fetched_at": "2026-12-19T01:56:31Z",
+      "is_curated": true
+    },
+    {
+      "id": "342786964901",
+      "title": "Hướng dẫn Import file SVG và tạo hình khối 3D trong FreeCAD",
+      "url": "https://www.freecad.org/news/tutorial-festive-svg-import/",
+      "source": "RSS",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 7,
+      "stars_or_votes": 0,
+      "summary_vi": "Bài hướng dẫn thực tế về quy trình nhập bản vẽ đồ họa vector (SVG) vào FreeCAD để chuyển đổi thành hình học phác thảo (sketch) và dựng khối 3D tham số. Kỹ thuật này giúp xử lý các biên dạng phức tạp hoặc logo công trình nhanh chóng.",
+      "use_case_vi": "Chuyển các họa tiết kiến trúc, mặt cắt phức tạp từ vector 2D sang mô hình 3D FreeCAD để thiết kế chi tiết cấu kiện.",
+      "tags": [
+        "FreeCAD",
+        "BIM",
+        "3D CAD"
+      ],
+      "published_at": "2026-12-18T00:00:00Z",
+      "fetched_at": "2026-12-19T01:56:31Z",
+      "is_curated": true
+    },
     {
       "id": "9efa16ece33f",
       "title": "best-cad-mcp: AutoCAD MCP Server cho AI Agent",
