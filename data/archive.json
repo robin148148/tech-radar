@@ -1,7 +1,178 @@
 {
-  "updated_at": "2026-12-19T01:57:18Z",
-  "count": 272,
+  "updated_at": "2026-12-20T01:46:19Z",
+  "count": 281,
   "items": [
+    {
+      "id": "adc0ebee82fb",
+      "title": "Revit-Bridge: Bộ công cụ AI và MCP kết nối Autodesk Revit",
+      "url": "https://github.com/nikolaikrasilnikov/Revit-Bridge",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 10,
+      "stars_or_votes": 2,
+      "summary_vi": "Cầu nối mã nguồn mở cung cấp giao thức MCP cục bộ cho Autodesk Revit, cho phép thực thi mã C# quản lý trực tiếp và tích hợp trợ lý pyRevit. Công cụ giúp các AI agent tương tác, truy xuất dữ liệu mô hình và tự động hóa thao tác trực tiếp trên nền tảng Revit.",
+      "use_case_vi": "Kết nối Claude hoặc Cursor qua MCP để tự động xuất bảng khối lượng, gắn tham số cấu kiện và kiểm tra mô hình BIM trong Revit.",
+      "tags": [
+        "Revit",
+        "BIM",
+        "MCP"
+      ],
+      "published_at": "2026-12-19T09:04:39Z",
+      "fetched_at": "2026-12-20T01:44:20Z",
+      "is_curated": true
+    },
+    {
+      "id": "1a765e54fd41",
+      "title": "dwg-read: Bộ bóc tách bản vẽ DWG cho LLM và AI Agent",
+      "url": "https://github.com/Khriaaaa/dwg-read",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 10,
+      "stars_or_votes": 1,
+      "summary_vi": "Giải pháp đọc bản vẽ CAD (.dwg) cục bộ bằng Python chuẩn, chuyển đổi dữ liệu hình học và văn bản thành định dạng có cấu trúc JSON hoặc Markdown cho LLM xử lý. Hỗ trợ tùy chọn dịch vụ chuyển đổi chính xác cao thông qua ODA để bóc tách thông tin chi tiết.",
+      "use_case_vi": "Cung cấp ngữ cảnh bản vẽ DWG trực tiếp cho AI agent tự động đọc cao độ, trích xuất ghi chú kỹ thuật và đếm khối lượng thiết kế CAD.",
+      "tags": [
+        "DWG",
+        "AutoCAD",
+        "LLM"
+      ],
+      "published_at": "2026-12-19T16:48:05Z",
+      "fetched_at": "2026-12-20T01:44:20Z",
+      "is_curated": true
+    },
+    {
+      "id": "9f395589b893",
+      "title": "sculta-rattle: Engine mô hình hóa 3D tham số tích hợp AI và MCP",
+      "url": "https://github.com/ShuaixinHuang/sculta-rattle",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 39,
+      "summary_vi": "Engine đồ họa 3D mã nguồn mở thiết kế dạng AI-native, hỗ trợ mô hình hóa tham số CAD, mô phỏng cơ cấu chuyển động và phát hiện xung đột. Hệ thống tích hợp sẵn giao thức MCP và xuất định dạng chuẩn OBJ/STL phục vụ trực quan hóa mô hình lớn.",
+      "use_case_vi": "Sử dụng làm nền tảng kiểm tra va chạm hình học và tự động tạo mô hình tham số 3D thông qua câu lệnh prompt từ AI agent.",
+      "tags": [
+        "Parametric CAD",
+        "3D Engine",
+        "MCP"
+      ],
+      "published_at": "2026-12-20T01:43:52Z",
+      "fetched_at": "2026-12-20T01:44:20Z",
+      "is_curated": true
+    },
+    {
+      "id": "f6de8fae7727",
+      "title": "chonk.cpp: Chạy mô hình ngôn ngữ lớn siêu tốc trên GPU đơn",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "source": "HN",
+      "category": "Repo/Code",
+      "score": 8,
+      "stars_or_votes": 412,
+      "summary_vi": "Dự án tối ưu hóa inference mô hình cục bộ viết bằng C++, đạt tốc độ ấn tượng lên tới 107.9 token/giây với mô hình lớn trên một card RTX 3090 duy nhất. Giúp hạ thấp ngưỡng phần cứng cần thiết để vận hành các mô hình cục bộ tốc độ cao trong quy trình kỹ thuật.",
+      "use_case_vi": "Tự dựng máy chủ AI cục bộ tốc độ cao tại văn phòng thiết kế để xử lý dữ liệu hồ sơ dự án bảo mật mà không tốn chi phí thuê API đám mây.",
+      "tags": [
+        "LLM",
+        "C++",
+        "Inference"
+      ],
+      "published_at": "2026-12-18T19:57:18Z",
+      "fetched_at": "2026-12-20T01:44:20Z",
+      "is_curated": true
+    },
+    {
+      "id": "dc7575a04e55",
+      "title": "skills-repo: Sao lưu và di chuyển Agent Skills và MCP ngoại tuyến",
+      "url": "https://github.com/Luckycat133/skills-repo",
+      "source": "GitHub",
+      "category": "AI Skills",
+      "score": 8,
+      "stars_or_votes": 2,
+      "summary_vi": "Tiện ích Python hỗ trợ sao lưu, di chuyển và phục hồi ngoại tuyến toàn bộ cấu hình quy tắc, Agent Skills và kết nối MCP giữa các môi trường lập trình. Tương thích liền mạch với Cursor, Claude Code, Codex, Windsurf, Cline và GitHub Copilot.",
+      "use_case_vi": "Đồng bộ hóa tức thì các custom skills và cấu hình MCP server CAD/BIM cá nhân giữa máy tính văn phòng và máy cá nhân mà không lộ bí mật dữ liệu.",
+      "tags": [
+        "MCP",
+        "Agent Skills",
+        "Cursor"
+      ],
+      "published_at": "2026-12-20T01:44:07Z",
+      "fetched_at": "2026-12-20T01:44:20Z",
+      "is_curated": true
+    },
+    {
+      "id": "1f4df1ec414b",
+      "title": "Gỡ lỗi AI Agent: Bắt lỗi bùng nổ token và vòng lặp vô tận bằng Sentry",
+      "url": "https://dev.to/robinamirbahar/debugging-the-on-call-agent-how-sentry-agent-tracing-caught-a-99-token-explosion-and-silent-retry-1ig7",
+      "source": "Dev.to",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 16,
+      "summary_vi": "Bài viết kỹ thuật chia sẻ giải pháp giám sát hành vi agent (agent tracing) để phát hiện và ngăn chặn tình trạng tăng đột biến 99% lượng token tiêu thụ. Tác giả chỉ rõ cách định vị vòng lặp thử lại ngầm (silent retry loop) gây lãng phí tài nguyên và làm nghẽn hệ thống.",
+      "use_case_vi": "Ứng dụng cơ chế giám sát trace để kiểm soát ngân sách API và phát hiện lỗi kẹt lệnh khi chạy script AI tự động hóa rà soát hồ sơ bản vẽ.",
+      "tags": [
+        "AI Tracing",
+        "Sentry",
+        "Debugging"
+      ],
+      "published_at": "2026-12-17T07:47:07Z",
+      "fetched_at": "2026-12-20T01:44:20Z",
+      "is_curated": true
+    },
+    {
+      "id": "f0711d0b4862",
+      "title": "linux-hardener: Tự động hóa thiết lập bảo mật máy chủ Linux bằng Rust",
+      "url": "https://github.com/tidynest/linux-hardener",
+      "source": "GitHub",
+      "category": "Repo/Code",
+      "score": 7,
+      "stars_or_votes": 11,
+      "summary_vi": "Công cụ CLI bằng Rust hỗ trợ đa bản phân phối Linux nhằm tự động hóa quá trình tăng cứng bảo mật hệ thống từ cấu hình tường lửa đến chính sách AppArmor. Giúp kỹ sư triển khai môi trường máy chủ an toàn chỉ qua một vài thao tác tiêu chuẩn.",
+      "use_case_vi": "Tự động thiết lập bảo mật cho máy chủ nội bộ lưu trữ dữ liệu bản vẽ, mô hình BIM và cơ sở dữ liệu GIS của đơn vị tư vấn thiết kế.",
+      "tags": [
+        "Linux",
+        "Rust",
+        "DevOps"
+      ],
+      "published_at": "2026-12-20T01:37:03Z",
+      "fetched_at": "2026-12-20T01:44:20Z",
+      "is_curated": true
+    },
+    {
+      "id": "6a57c36b933e",
+      "title": "Vapor: CLI và khay hệ thống điều phối Coding Agent cục bộ",
+      "url": "https://github.com/vaportown/vapor",
+      "source": "GitHub",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 9,
+      "summary_vi": "Ứng dụng viết bằng Rust chạy nền trên thanh menu hệ thống, cho phép giao nhiệm vụ nhanh cho các coding agent như Claude Code và Codex. Công cụ cung cấp giải pháp chuyển đổi tác vụ mượt mà khi tài khoản gói trả phí chạm ngưỡng giới hạn request.",
+      "use_case_vi": "Quản lý và kích hoạt nhanh các tác vụ AI sinh mã tự động hóa AutoLISP/Python từ khay màn hình máy trạm thiết kế.",
+      "tags": [
+        "Rust",
+        "Coding Agent",
+        "Claude Code"
+      ],
+      "published_at": "2026-12-20T01:43:44Z",
+      "fetched_at": "2026-12-20T01:44:20Z",
+      "is_curated": true
+    },
+    {
+      "id": "ede019471ecf",
+      "title": "sgx: Bộ nhớ dự án và đồ thị mã nguồn cho AI Coding Agent",
+      "url": "https://github.com/TimMikeladze/sgx",
+      "source": "GitHub",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 1,
+      "summary_vi": "Công cụ quản lý bộ nhớ dự án cho coding agent bằng cách liên kết ghi chú với ngữ cảnh mã nguồn, phiên làm việc của Claude Code và xây dựng đồ thị quan hệ mã. Giúp tác nhân AI duy trì ngữ cảnh nhất quán qua các phiên lập trình dài mà không bị mất dấu kiến trúc.",
+      "use_case_vi": "Lưu trữ cấu trúc logic và quy ước code của hệ thống plugin CAD/BIM phức tạp để AI agent không tạo mã sai lệch quy chuẩn qua các phiên làm việc.",
+      "tags": [
+        "Code Graph",
+        "AI Memory",
+        "TypeScript"
+      ],
+      "published_at": "2026-12-20T01:43:34Z",
+      "fetched_at": "2026-12-20T01:44:20Z",
+      "is_curated": true
+    },
     {
       "id": "e04a9d0cc033",
       "title": "bimproxy/bimproxy-mcp: Autodesk Revit MCP Server",
