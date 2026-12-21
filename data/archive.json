@@ -1,7 +1,121 @@
 {
-  "updated_at": "2026-12-20T01:46:19Z",
-  "count": 281,
+  "updated_at": "2026-12-21T01:56:09Z",
+  "count": 287,
   "items": [
+    {
+      "id": "6ec1f997b8f7",
+      "title": "medmonie/revit-mcp",
+      "url": "https://github.com/medmonie/revit-mcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 2,
+      "summary_vi": "Cầu nối MCP Server cục bộ kết nối các trợ lý AI như Claude hay ChatGPT trực tiếp với Autodesk Revit (2024–2027). Công cụ cho phép AI đọc hiểu mô hình, chuyển đổi bản vẽ CAD sang Revit, dựng mô hình kết cấu, xuất hồ sơ bản vẽ và tự động thống kê cốt thép kèm bảng uốn thép.",
+      "use_case_vi": "Tích hợp với Claude Code để tự động dựng mô hình kết cấu từ bản vẽ CAD và xuất bảng thống kê cốt thép tự động trong dự án BIM.",
+      "tags": [
+        "Revit",
+        "BIM AI",
+        "MCP Server"
+      ],
+      "published_at": "2026-12-20T09:09:34Z",
+      "fetched_at": "2026-12-21T01:54:19Z",
+      "is_curated": true
+    },
+    {
+      "id": "ceab08a39c44",
+      "title": "armpro24-blip/cad-cae-copilot",
+      "url": "https://github.com/armpro24-blip/cad-cae-copilot",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 112,
+      "summary_vi": "Nền tảng CAD/CAE thuần AI hỗ trợ AI agent mô hình hóa 3D trực tiếp từ câu lệnh (text-to-CAD/CAE) trên nền OpenCASCADE và build123d. Hệ thống duy trì các tham số hình học có thể biên tập, định danh cấu trúc topo chuẩn xác và tích hợp sẵn bộ công cụ MCP Server.",
+      "use_case_vi": "Sử dụng AI agent để tự động sinh mã nguồn tham số hóa hình học 3D và trích xuất tệp CAD chuẩn cho kết cấu hoặc chi tiết cơ khí.",
+      "tags": [
+        "Text-to-CAD",
+        "OpenCASCADE",
+        "MCP Server"
+      ],
+      "published_at": "2026-12-20T23:28:30Z",
+      "fetched_at": "2026-12-21T01:54:19Z",
+      "is_curated": true
+    },
+    {
+      "id": "c26f7d3e6897",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "HN",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 960,
+      "summary_vi": "Bài viết phân tích các chiến lược kỹ thuật thực chiến giúp cắt giảm chi phí Claude API khi vận hành AI agent. Tác giả hướng dẫn tận dụng tối đa Prompt Caching, kỹ thuật gom lô (Batch API) và tối ưu hóa ngữ cảnh để tiết kiệm tới 70-80% chi phí gọi mô hình lớn.",
+      "use_case_vi": "Tối ưu hóa cấu hình cache ngữ cảnh và batching khi cho AI agent đọc quét các bộ thuyết minh và tiêu chuẩn kỹ thuật dài hàng trăm trang.",
+      "tags": [
+        "Claude API",
+        "Tối ưu chi phí",
+        "Prompt Caching"
+      ],
+      "published_at": "2026-12-19T22:47:07Z",
+      "fetched_at": "2026-12-21T01:54:19Z",
+      "is_curated": true
+    },
+    {
+      "id": "e0ff94536337",
+      "title": "Canvas Browser",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "source": "HN",
+      "category": "Phần mềm miễn phí",
+      "score": 7,
+      "stars_or_votes": 423,
+      "summary_vi": "Trình duyệt web mã nguồn mở thay thế thanh tab truyền thống bằng giao diện canvas vô cực 2D. Ứng dụng giúp người dùng mở, bố trí và nhóm các trang tài liệu web trực quan trên cùng một mặt phẳng làm việc, hạn chế tình trạng quá tải tab khi tra cứu sâu.",
+      "use_case_vi": "Mở và đối chiếu đồng thời nhiều trang quy chuẩn xây dựng, tài liệu kỹ thuật và bản vẽ tham khảo cạnh nhau trên một không gian làm việc liền mạch.",
+      "tags": [
+        "Canvas Browser",
+        "Nghiên cứu",
+        "Productivity"
+      ],
+      "published_at": "2026-12-20T09:50:06Z",
+      "fetched_at": "2026-12-21T01:54:19Z",
+      "is_curated": true
+    },
+    {
+      "id": "5542137fec57",
+      "title": "Perplexity Rebuilt Its Agent Harness Like a CPU",
+      "url": "https://dev.to/amananandrai/perplexity-rebuilt-its-agent-harness-like-a-cpu-heres-the-architecture-3h8d",
+      "source": "Dev.to",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 22,
+      "summary_vi": "Bài phân tích chuyên sâu về kiến trúc điều phối agent thế hệ mới của Perplexity, mô phỏng cơ chế của CPU với pipeline xử lý chỉ lệnh, bộ nhớ đệm và thực thi công cụ song song. Cách tiếp cận này giúp hạn chế tình trạng trôi ngữ cảnh và giảm độ trễ đáng kể trong các chuỗi tác vụ AI phức tạp.",
+      "use_case_vi": "Tham khảo kiến trúc pipeline để thiết kế hệ thống multi-agent tự động hóa quy trình rà soát và kiểm tra chéo hồ sơ thiết kế kỹ thuật.",
+      "tags": [
+        "AI Agent",
+        "Kiến trúc hệ thống",
+        "LLM Orchestration"
+      ],
+      "published_at": "2026-12-18T07:08:15Z",
+      "fetched_at": "2026-12-21T01:54:19Z",
+      "is_curated": true
+    },
+    {
+      "id": "13aad0967948",
+      "title": "The <datasette-lite> Web Component",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "source": "RSS",
+      "category": "Repo/Code",
+      "score": 7,
+      "stars_or_votes": 0,
+      "summary_vi": "Thành phần Web Component đóng gói Datasette Lite chạy hoàn toàn trên trình duyệt thông qua Pyodide và WebAssembly. Giải pháp này cho phép nhúng bảng dữ liệu SQLite/CSV tương tác trực tiếp lên trang web mà không cần triển khai hạ tầng backend phức tạp.",
+      "use_case_vi": "Nhúng bảng dữ liệu chỉ tiêu cơ lý địa chất hoặc định mức dự toán vào dashboard nội bộ để kỹ sư tra cứu và truy vấn SQL nhanh.",
+      "tags": [
+        "WebAssembly",
+        "Datasette",
+        "SQLite"
+      ],
+      "published_at": "2026-12-20T22:50:17Z",
+      "fetched_at": "2026-12-21T01:54:19Z",
+      "is_curated": true
+    },
     {
       "id": "adc0ebee82fb",
       "title": "Revit-Bridge: Bộ công cụ AI và MCP kết nối Autodesk Revit",
