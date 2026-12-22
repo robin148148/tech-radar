@@ -1,7 +1,159 @@
 {
-  "updated_at": "2026-12-21T01:56:09Z",
-  "count": 287,
+  "updated_at": "2026-12-22T03:45:07Z",
+  "count": 295,
   "items": [
+    {
+      "id": "6843471aaab9",
+      "title": "Autocad-MCP: MCP Server điều khiển AutoCAD và xử lý DWG/DXF không cần phần mềm",
+      "url": "https://github.com/U-C4N/Autocad-MCP",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 10,
+      "stars_or_votes": 667,
+      "summary_vi": "Máy chủ MCP cung cấp hơn 240 công cụ cho AI Agent (Claude, Cursor) để vẽ, chỉnh sửa và đọc dữ liệu bản vẽ kỹ thuật. Hỗ trợ kết nối trực tiếp với AutoCAD qua COM hoặc chạy chế độ headless độc lập bằng thư viện ezdxf mà không cần cài đặt AutoCAD.",
+      "use_case_vi": "Tự động hóa bóc tách khối lượng đường ống, dây cáp điện và xuất bản vẽ mặt bằng hoặc sơ đồ công nghệ P&ID hoàn toàn bằng câu lệnh AI.",
+      "tags": [
+        "AutoCAD",
+        "MCP",
+        "DWG"
+      ],
+      "published_at": "2026-12-21T19:26:34Z",
+      "fetched_at": "2026-12-22T03:43:33Z",
+      "is_curated": true
+    },
+    {
+      "id": "fc0253f4a305",
+      "title": "AEC Pilot MCP: Cầu nối AI Agent với hệ sinh thái Autodesk AEC",
+      "url": "https://github.com/halismertkaraman/aec-pilot-mcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 10,
+      "stars_or_votes": 4,
+      "summary_vi": "MCP Server cục bộ tích hợp trực tiếp bên trong Revit, AutoCAD, Civil 3D, Navisworks và Fusion. Cung cấp hơn 550 hành động cho phép Claude, Cursor hay ChatGPT tương tác và thao tác trực tiếp với mô hình BIM và hạ tầng.",
+      "use_case_vi": "Kiểm tra xung đột mô hình Navisworks, truy xuất thông số địa hình trong Civil 3D và tự động hóa dựng hình cấu kiện trong Revit thông qua prompt.",
+      "tags": [
+        "BIM",
+        "Civil3D",
+        "Revit"
+      ],
+      "published_at": "2026-12-21T18:38:52Z",
+      "fetched_at": "2026-12-22T03:43:33Z",
+      "is_curated": true
+    },
+    {
+      "id": "771f970cee34",
+      "title": "Revit Operator: Trợ lý AI và cầu nối MCP cho Autodesk Revit",
+      "url": "https://github.com/epowell40/revit-operator",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 5,
+      "summary_vi": "Công cụ mã nguồn mở đóng vai trò cầu nối MCP chuyên biệt cho Autodesk Revit. Cho phép AI Agent kiểm tra mô hình kiến trúc, kết cấu, tự động hóa các thao tác chỉnh sửa tham số và kiểm tra tính hợp lệ của mô hình.",
+      "use_case_vi": "Tự động kiểm tra tiêu chuẩn mô hình BIM, rà soát thông số cấu kiện và điều chỉnh hàng loạt tham số Family trong Revit theo yêu cầu.",
+      "tags": [
+        "Revit",
+        "BIM",
+        "MCP"
+      ],
+      "published_at": "2026-12-21T16:55:08Z",
+      "fetched_at": "2026-12-22T03:43:33Z",
+      "is_curated": true
+    },
+    {
+      "id": "f425676461d1",
+      "title": "Perplexity MCP Server: Tích hợp tìm kiếm chuyên sâu thời gian thực cho Agent",
+      "url": "https://github.com/perplexityai/modelcontextprotocol",
+      "source": "GitHub",
+      "category": "AI Skills",
+      "score": 8,
+      "stars_or_votes": 2709,
+      "summary_vi": "Triển khai máy chủ Model Context Protocol chính thức từ Perplexity AI. Cho phép các AI Agent kết nối trực tiếp với công cụ tìm kiếm và tổng hợp tài liệu trực tuyến với trích dẫn nguồn chính xác.",
+      "use_case_vi": "Tích hợp vào IDE Cursor hoặc Claude Desktop để tra cứu tức thì các tiêu chuẩn xây dựng, quy chuẩn kỹ thuật mới nhất mà LLM chưa cập nhật dữ liệu.",
+      "tags": [
+        "Perplexity",
+        "MCP",
+        "TraCuu"
+      ],
+      "published_at": "2026-12-22T03:43:15Z",
+      "fetched_at": "2026-12-22T03:43:33Z",
+      "is_curated": true
+    },
+    {
+      "id": "6f5d43403e06",
+      "title": "Kodbox: Hệ thống quản trị tệp tin và không gian làm việc đám mây tự lưu trữ",
+      "url": "https://github.com/kalcaddle/kodbox",
+      "source": "GitHub",
+      "category": "Phần mềm miễn phí",
+      "score": 7,
+      "stars_or_votes": 3384,
+      "summary_vi": "Nền tảng quản lý tệp trên trình duyệt dạng desktop ảo, hỗ trợ xem trước nhiều định dạng tài liệu, tích hợp trình chỉnh sửa mã nguồn và quản lý quyền người dùng linh hoạt. Có thể tự host dễ dàng trên máy chủ nội bộ Linux hoặc Windows.",
+      "use_case_vi": "Thiết lập máy chủ lưu trữ và chia sẻ hồ sơ bản vẽ, tài liệu dự án nội bộ cho các đội nhóm thiết kế công trình với giao diện kéo thả trực quan.",
+      "tags": [
+        "SelfHosted",
+        "FileManager",
+        "QuanLyHoSo"
+      ],
+      "published_at": "2026-12-21T09:15:04Z",
+      "fetched_at": "2026-12-22T03:43:33Z",
+      "is_curated": true
+    },
+    {
+      "id": "48d531e18d28",
+      "title": "Vidact: Giao diện thị giác và thao tác giao diện máy tính Windows cho AI Agent",
+      "url": "https://github.com/bigrayszn/vidact",
+      "source": "GitHub",
+      "category": "Repo/Code",
+      "score": 7,
+      "stars_or_votes": 1,
+      "summary_vi": "Bộ công cụ tự động hóa giao diện trên Windows thông qua OCR màn hình trả về tọa độ có thể nhấp, kết hợp UI Automation và máy chủ MCP. Giúp các tác nhân AI có thể 'nhìn' và điều khiển trực tiếp các ứng dụng desktop.",
+      "use_case_vi": "Hỗ trợ AI tự động click và nhập liệu trên các phần mềm kỹ thuật xây dựng cũ không có API hoặc không hỗ trợ viết script tự động hóa.",
+      "tags": [
+        "Windows",
+        "UIAutomation",
+        "AIAgent"
+      ],
+      "published_at": "2026-12-22T03:38:11Z",
+      "fetched_at": "2026-12-22T03:43:33Z",
+      "is_curated": true
+    },
+    {
+      "id": "72c47037205f",
+      "title": "Kinh nghiệm thực chiến xây dựng Copilot Skills nội bộ từ kỹ sư GitHub",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "source": "RSS",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 0,
+      "summary_vi": "Bài viết đúc kết cách các kỹ sư tại GitHub thiết kế và ứng dụng các kỹ năng tự động hóa trong công việc lập trình hàng ngày. Cung cấp hướng dẫn chi tiết về tư duy phân rã tác vụ và cách xây dựng skill riêng phục vụ quy trình làm việc.",
+      "use_case_vi": "Áp dụng để thiết lập các prompt workflow và kỹ năng chuyên biệt cho lập trình viên phát triển plugin CAD/BIM trong tổ chức.",
+      "tags": [
+        "Copilot",
+        "Workflow",
+        "KinhNghiem"
+      ],
+      "published_at": "2026-12-21T16:00:00Z",
+      "fetched_at": "2026-12-22T03:43:33Z",
+      "is_curated": true
+    },
+    {
+      "id": "55fe23636d63",
+      "title": "Điểm mới trên Git 2.98: Tăng tốc push repository dung lượng lớn",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "source": "RSS",
+      "category": "Repo/Code",
+      "score": 7,
+      "stars_or_votes": 0,
+      "summary_vi": "Bản phát hành Git 2.98 tối ưu hóa đáng kể tốc độ đẩy dữ liệu vào các kho mã nguồn lớn và cải thiện hiệu năng chia sẻ object thông qua alternates, dọn đường cho phiên bản lớn Git 3.0.",
+      "use_case_vi": "Tối ưu hóa quản lý phiên bản mã nguồn cho các repository lưu trữ thư viện đồ họa, tài nguyên CAD/BIM có kích thước file lớn.",
+      "tags": [
+        "Git",
+        "Performance",
+        "DevOps"
+      ],
+      "published_at": "2026-12-21T17:30:16Z",
+      "fetched_at": "2026-12-22T03:43:33Z",
+      "is_curated": true
+    },
     {
       "id": "6ec1f997b8f7",
       "title": "medmonie/revit-mcp",
