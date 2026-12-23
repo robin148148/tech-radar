@@ -1,165 +1,374 @@
 {
-  "updated_at": "2026-12-22T03:45:07Z",
-  "count": 8,
+  "updated_at": "2026-12-23T03:12:19Z",
+  "count": 19,
   "is_curated": true,
   "source_stats": {
     "GitHub": 78,
     "Reddit": 0,
     "HN": 25,
-    "Dev.to": 18,
+    "Dev.to": 19,
     "RSS": 17
   },
   "items": [
     {
-      "id": "6843471aaab9",
-      "title": "Autocad-MCP: MCP Server điều khiển AutoCAD và xử lý DWG/DXF không cần phần mềm",
-      "url": "https://github.com/U-C4N/Autocad-MCP",
+      "id": "362c25d6f98e",
+      "title": "dsh-sw-cad: MCP Server & Skills Tự Động Hóa AutoCAD & SolidWorks",
+      "url": "https://github.com/27painter/dsh-sw-cad",
       "source": "GitHub",
       "category": "Thiết kế Xây dựng & CAD",
       "score": 10,
-      "stars_or_votes": 667,
-      "summary_vi": "Máy chủ MCP cung cấp hơn 240 công cụ cho AI Agent (Claude, Cursor) để vẽ, chỉnh sửa và đọc dữ liệu bản vẽ kỹ thuật. Hỗ trợ kết nối trực tiếp với AutoCAD qua COM hoặc chạy chế độ headless độc lập bằng thư viện ezdxf mà không cần cài đặt AutoCAD.",
-      "use_case_vi": "Tự động hóa bóc tách khối lượng đường ống, dây cáp điện và xuất bản vẽ mặt bằng hoặc sơ đồ công nghệ P&ID hoàn toàn bằng câu lệnh AI.",
+      "stars_or_votes": 29,
+      "summary_vi": "Bộ giải pháp kết nối AI Agent (Codex/Antigravity) với AutoCAD và SolidWorks qua giao thức MCP và COM API trên Windows. Hệ thống hỗ trợ đọc ngược bản vẽ để thẩm định chất lượng và tự động từ chối các thông số nằm ngoài bảng tiêu chuẩn kỹ thuật.",
+      "use_case_vi": "Ứng dụng trong việc tự động kiểm tra bản vẽ CAD công trình, đối soát khối lượng và áp quy chuẩn thiết kế hạ tầng hoàn toàn tự động qua AI Agent.",
       "tags": [
         "AutoCAD",
-        "MCP",
-        "DWG"
+        "MCP Server",
+        "Kiểm tra bản vẽ"
       ],
-      "published_at": "2026-12-21T19:26:34Z",
-      "fetched_at": "2026-12-22T03:43:33Z",
+      "published_at": "2026-12-22T14:22:19Z",
+      "fetched_at": "2026-12-23T03:10:33Z",
       "is_curated": true
     },
     {
-      "id": "fc0253f4a305",
-      "title": "AEC Pilot MCP: Cầu nối AI Agent với hệ sinh thái Autodesk AEC",
-      "url": "https://github.com/halismertkaraman/aec-pilot-mcp",
+      "id": "d4bf1a59d3a4",
+      "title": "tianheluo-core: Kho Plugin Revit Mở Tích Hợp MCP Server Cho Claude/Cursor",
+      "url": "https://github.com/H8DIDI/tianheluo-core",
       "source": "GitHub",
       "category": "Thiết kế Xây dựng & CAD",
       "score": 10,
-      "stars_or_votes": 4,
-      "summary_vi": "MCP Server cục bộ tích hợp trực tiếp bên trong Revit, AutoCAD, Civil 3D, Navisworks và Fusion. Cung cấp hơn 550 hành động cho phép Claude, Cursor hay ChatGPT tương tác và thao tác trực tiếp với mô hình BIM và hạ tầng.",
-      "use_case_vi": "Kiểm tra xung đột mô hình Navisworks, truy xuất thông số địa hình trong Civil 3D và tự động hóa dựng hình cấu kiện trong Revit thông qua prompt.",
-      "tags": [
-        "BIM",
-        "Civil3D",
-        "Revit"
-      ],
-      "published_at": "2026-12-21T18:38:52Z",
-      "fetched_at": "2026-12-22T03:43:33Z",
-      "is_curated": true
-    },
-    {
-      "id": "771f970cee34",
-      "title": "Revit Operator: Trợ lý AI và cầu nối MCP cho Autodesk Revit",
-      "url": "https://github.com/epowell40/revit-operator",
-      "source": "GitHub",
-      "category": "Thiết kế Xây dựng & CAD",
-      "score": 9,
-      "stars_or_votes": 5,
-      "summary_vi": "Công cụ mã nguồn mở đóng vai trò cầu nối MCP chuyên biệt cho Autodesk Revit. Cho phép AI Agent kiểm tra mô hình kiến trúc, kết cấu, tự động hóa các thao tác chỉnh sửa tham số và kiểm tra tính hợp lệ của mô hình.",
-      "use_case_vi": "Tự động kiểm tra tiêu chuẩn mô hình BIM, rà soát thông số cấu kiện và điều chỉnh hàng loạt tham số Family trong Revit theo yêu cầu.",
+      "stars_or_votes": 3,
+      "summary_vi": "Nền tảng plugin mã nguồn mở tích hợp trực tiếp vào Autodesk Revit (từ bản 2018 đến 2026) với hơn 280 tiện ích miễn phí. Hệ thống hỗ trợ Hot Reload code Python/C# không cần khởi động lại Revit và tích hợp sẵn MCP Server để AI Agent điều khiển mô hình BIM.",
+      "use_case_vi": "Giúp kỹ sư BIM và lập trình viên ứng dụng AI tự động hóa việc xuất dữ liệu, dựng mô hình 3D và viết script điều khiển Revit trực tiếp bằng tin nhắn tự nhiên.",
       "tags": [
         "Revit",
         "BIM",
+        "MCP Server"
+      ],
+      "published_at": "2026-12-23T02:35:54Z",
+      "fetched_at": "2026-12-23T03:10:33Z",
+      "is_curated": true
+    },
+    {
+      "id": "81ad69d9d39b",
+      "title": "VibeCAD: Thiết Kế Mô Hình CAD Trong AutoCAD Bằng AI Agent Qua MCP",
+      "url": "https://github.com/fatalitsu/vibecad",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 10,
+      "stars_or_votes": 1,
+      "summary_vi": "Công cụ kết nối bất kỳ AI Agent nào hỗ trợ MCP để sinh mô hình 3D, bản vẽ 2D và kiểm tra quy chuẩn thiết kế trong AutoCAD từ câu lệnh văn bản. Giải pháp tối ưu hóa việc tạo nhanh cấu kiện và bản vẽ chi tiết.",
+      "use_case_vi": "Dùng để dựng nhanh bản vẽ thi công 2D/3D trong AutoCAD bằng các lệnh nhắc (prompt) tự nhiên mà không cần vẽ thủ công từng nét.",
+      "tags": [
+        "AutoCAD",
+        "VibeCAD",
+        "Tự động hóa CAD"
+      ],
+      "published_at": "2026-12-22T19:58:42Z",
+      "fetched_at": "2026-12-23T03:10:33Z",
+      "is_curated": true
+    },
+    {
+      "id": "b8edc1d57620",
+      "title": "Cuba: Phần Mềm CAD Tham Số Siêu Nhẹ Viết Bằng Rust Tích Hợp MCP",
+      "url": "https://github.com/sikandervsn/cuba",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 35,
+      "summary_vi": "Phần mềm dựng hình CAD tham số siêu nhẹ (dung lượng chỉ 26MB) viết bằng Rust, khởi động dưới 1 giây và chạy mượt trên laptop thông thường. Công cụ có giao diện GUI hoàn chỉnh và được thiết kế chuẩn 'Agent-first' thông qua MCP.",
+      "use_case_vi": "Thích hợp cho kỹ sư cần phác thảo nhanh mô hình 3D tham số hoặc tích hợp vào luồng tự động hóa mô hình hóa công trình bằng AI.",
+      "tags": [
+        "Parametric CAD",
+        "Rust",
         "MCP"
       ],
-      "published_at": "2026-12-21T16:55:08Z",
-      "fetched_at": "2026-12-22T03:43:33Z",
+      "published_at": "2026-12-23T02:58:04Z",
+      "fetched_at": "2026-12-23T03:10:33Z",
       "is_curated": true
     },
     {
-      "id": "f425676461d1",
-      "title": "Perplexity MCP Server: Tích hợp tìm kiếm chuyên sâu thời gian thực cho Agent",
-      "url": "https://github.com/perplexityai/modelcontextprotocol",
+      "id": "7d0330e1d4c3",
+      "title": "qcad-mcp: MCP Server & Webapp Tự Động Hóa QCAD Pro",
+      "url": "https://github.com/sandraschi/qcad-mcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 21,
+      "summary_vi": "Dự án cung cấp MCP Server (dựa trên FastMCP 3.4) cùng giao diện Webapp giúp điều khiển phần mềm QCAD Pro. Hỗ trợ đắc lực cho việc đùn dựng 3D và thao tác bản vẽ kiến trúc/kỹ thuật bằng lệnh AI.",
+      "use_case_vi": "Áp dụng để tự động hóa sinh bản vẽ 2D kỹ thuật và trích xuất dữ liệu CAD trên hệ thống QCAD Pro.",
+      "tags": [
+        "QCAD",
+        "FastMCP",
+        "CAD 2D"
+      ],
+      "published_at": "2026-12-22T23:16:51Z",
+      "fetched_at": "2026-12-23T03:10:33Z",
+      "is_curated": true
+    },
+    {
+      "id": "5b4038794626",
+      "title": "Bài Học Rút Ra Khi AI Agent Suýt Xóa Nhầm Môi Trường Production Trên AWS",
+      "url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
+      "source": "Dev.to",
+      "category": "Mẹo & Thủ thuật",
+      "score": 8,
+      "stars_or_votes": 36,
+      "summary_vi": "Phân tích thực chiến một tình huống thực tế khi cấp quyền cho AI Agent dọn dẹp tài nguyên AWS và những lần nó truy vấn nhầm sang môi trường Prod. Bài viết chia sẻ cách dùng Sentry và CloudTrail để giám sát cũng như thiết lập ranh giới an toàn.",
+      "use_case_vi": "Rút kinh nghiệm khi phân quyền IAM và thiết lập sandbox an toàn trước khi cho phép AI Agent thực thi lệnh can thiệp vào hạ tầng cloud.",
+      "tags": [
+        "AWS",
+        "AI Security",
+        "DevOps"
+      ],
+      "published_at": "2026-12-22T13:28:59Z",
+      "fetched_at": "2026-12-23T03:10:33Z",
+      "is_curated": true
+    },
+    {
+      "id": "68e6d50b7789",
+      "title": "Thiết Lập Bộ Nhớ Dài Hạn Cho AI Agent Bằng AGENTS.md Tránh Lỗi UI/A11y",
+      "url": "https://dev.to/startupcafe/stop-letting-ai-agents-ship-inaccessible-ui-writing-an-agentsmd-for-accessibility-31nf",
+      "source": "Dev.to",
+      "category": "Mẹo & Thủ thuật",
+      "score": 8,
+      "stars_or_votes": 34,
+      "summary_vi": "Bài viết phân tích lý do file cấu hình AGENTS.md thường thất bại trong việc duy trì quy chuẩn giao diện và cung cấp giải pháp cấp bộ nhớ dài hạn (persistent memory) cho AI Agent như Claude Code hay Cursor.",
+      "use_case_vi": "Áp dụng khi thiết lập rule dự án cho Cursor/Claude Code để đảm bảo AI luôn tuân thủ quy chuẩn viết code và UI/UX của team mà không bị quên giữa chừng.",
+      "tags": [
+        "AI Agents",
+        "AGENTS.md",
+        "Cursor"
+      ],
+      "published_at": "2026-12-21T13:49:52Z",
+      "fetched_at": "2026-12-23T03:10:33Z",
+      "is_curated": true
+    },
+    {
+      "id": "88ef07556c00",
+      "title": "Phân Tích Lỗ Hổng Indirect Prompt Injection Trên AI Web Agent",
+      "url": "https://dev.to/johnnylemonny/your-ai-gift-agent-trusts-the-product-page-thats-the-vulnerability-5f0o",
+      "source": "Dev.to",
+      "category": "Mẹo & Thủ thuật",
+      "score": 8,
+      "stars_or_votes": 19,
+      "summary_vi": "Bài viết chỉ ra lỗ hổng bảo mật khi AI Agent quá tin tưởng vào dữ liệu từ trang web (chứa các thẻ div ẩn mang prompt độc hại) và hướng dẫn xây dựng ranh giới kiểm duyệt dữ liệu đầu vào.",
+      "use_case_vi": "Giúp lập trình viên xây dựng các AI agent cào dữ liệu web hoặc đọc tài liệu CAD/BIM biết cách lọc prompt ẩn nguy hiểm.",
+      "tags": [
+        "Prompt Injection",
+        "AI Security",
+        "LLM Vulnerability"
+      ],
+      "published_at": "2026-12-22T17:30:00Z",
+      "fetched_at": "2026-12-23T03:10:33Z",
+      "is_curated": true
+    },
+    {
+      "id": "69060d4aae0f",
+      "title": "Đánh Giá Hiệu Năng Tính Năng Gộp Commit Mới Trong Git 2.98",
+      "url": "https://dev.to/alexgeorgiev17/timing-gits-new-way-to-fold-commits-against-the-old-one-2848",
+      "source": "Dev.to",
+      "category": "Mẹo & Thủ thuật",
+      "score": 8,
+      "stars_or_votes": 12,
+      "summary_vi": "Bài đo đạc thực tế so sánh lệnh gộp lịch sử mới `git history squash` trên Git 2.98 với phương pháp rebase tương tác truyền thống, cho thấy tốc độ nhanh hơn từ 7 đến 13 lần nhưng có một số hạn chế với nhánh phân kỳ.",
+      "use_case_vi": "Áp dụng để tối ưu hóa quy trình dọn dẹp commit history trong các dự án phần mềm lớn hoặc dự án quản lý mã nguồn bản vẽ.",
+      "tags": [
+        "Git",
+        "DevOps",
+        "Workflow Optimization"
+      ],
+      "published_at": "2026-12-22T11:00:00Z",
+      "fetched_at": "2026-12-23T03:10:33Z",
+      "is_curated": true
+    },
+    {
+      "id": "7d7fad5fbd60",
+      "title": "acebmxer/linux_util: Công Cụ TUI Quản Lý Vận Hành Hệ Thống Linux",
+      "url": "https://github.com/acebmxer/linux_util",
+      "source": "GitHub",
+      "category": "Phần mềm miễn phí",
+      "score": 8,
+      "stars_or_votes": 1,
+      "summary_vi": "Ứng dụng TUI tương tác giúp cài đặt, dọn dẹp và cập nhật hơn 100 tiện ích hệ thống trên mọi bản phân phối Linux. Hỗ trợ tự động chụp ảnh đĩa (snapshot) trước khi thao tác và chạy CLI tự động.",
+      "use_case_vi": "Sử dụng để nhanh chóng thiết lập môi trường máy chủ Linux hoặc workstation cho kỹ sư mà không cần gõ lệnh thủ công rườm rà.",
+      "tags": [
+        "Linux",
+        "TUI",
+        "SysAdmin"
+      ],
+      "published_at": "2026-12-23T03:05:58Z",
+      "fetched_at": "2026-12-23T03:10:33Z",
+      "is_curated": true
+    },
+    {
+      "id": "32e0bc726155",
+      "title": "Aurora Silicon: Chạy Linux Nguyên Bản Trên Chip Apple Silicon M1-M6",
+      "url": "https://aurorasilicon.org/",
+      "source": "HN",
+      "category": "Phần mềm miễn phí",
+      "score": 7,
+      "stars_or_votes": 773,
+      "summary_vi": "Dự án mã nguồn mở cho phép cài đặt và vận hành hệ điều hành Linux trực tiếp trên các dòng máy Mac sử dụng vi xử lý Apple Silicon từ M1 đến M6 với hiệu năng cao.",
+      "use_case_vi": "Thích hợp cho kỹ sư muốn tận dụng phần cứng máy Mac để chạy môi trường Linux native phục vụ lập trình và tính toán toán học.",
+      "tags": [
+        "Apple Silicon",
+        "Linux",
+        "Open Source"
+      ],
+      "published_at": "2026-12-22T13:38:26Z",
+      "fetched_at": "2026-12-23T03:10:33Z",
+      "is_curated": true
+    },
+    {
+      "id": "261ddbf149b5",
+      "title": "the911fund/skill-of-skills: Công Cụ Tìm Kiếm AI Agent Skills & MCP Servers",
+      "url": "https://github.com/the911fund/skill-of-skills",
       "source": "GitHub",
       "category": "AI Skills",
-      "score": 8,
-      "stars_or_votes": 2709,
-      "summary_vi": "Triển khai máy chủ Model Context Protocol chính thức từ Perplexity AI. Cho phép các AI Agent kết nối trực tiếp với công cụ tìm kiếm và tổng hợp tài liệu trực tuyến với trích dẫn nguồn chính xác.",
-      "use_case_vi": "Tích hợp vào IDE Cursor hoặc Claude Desktop để tra cứu tức thì các tiêu chuẩn xây dựng, quy chuẩn kỹ thuật mới nhất mà LLM chưa cập nhật dữ liệu.",
+      "score": 7,
+      "stars_or_votes": 92,
+      "summary_vi": "Công cụ tìm kiếm và xếp hạng chất lượng dành cho các skill lập trình AI, plugin và MCP server hỗ trợ đa nền tảng từ Claude Code, Cursor đến Windsurf và Cline.",
+      "use_case_vi": "Dùng để tra cứu nhanh các MCP server hoặc Skill đã được cộng đồng kiểm định nhằm mở rộng khả năng cho AI coding agent.",
       "tags": [
-        "Perplexity",
-        "MCP",
-        "TraCuu"
+        "MCP Server",
+        "Agent Skills",
+        "Cursor"
       ],
-      "published_at": "2026-12-22T03:43:15Z",
-      "fetched_at": "2026-12-22T03:43:33Z",
+      "published_at": "2026-12-23T03:10:00Z",
+      "fetched_at": "2026-12-23T03:10:33Z",
       "is_curated": true
     },
     {
-      "id": "6f5d43403e06",
-      "title": "Kodbox: Hệ thống quản trị tệp tin và không gian làm việc đám mây tự lưu trữ",
-      "url": "https://github.com/kalcaddle/kodbox",
+      "id": "eb2a4aa0483f",
+      "title": "ReptClip: Browser Extension Đồng Bộ Code Trực Tiếp Vào VS Code",
+      "url": "https://dev.to/reptclip/reptclip-got-a-browser-extension-no-more-ctrlc-ctrlv-57ib",
+      "source": "Dev.to",
+      "category": "Phần mềm miễn phí",
+      "score": 7,
+      "stars_or_votes": 61,
+      "summary_vi": "Tiện ích mở rộng trình duyệt kết nối với VS Code giúp chuyển trực tiếp các đoạn mã snippet từ web vào trình soạn thảo mà không cần thao tác Ctrl+C và Ctrl+V thủ công.",
+      "use_case_vi": "Giúp tăng tốc độ trích xuất các đoạn mã mẫu, script AutoLISP hoặc thuật toán từ trình duyệt web vào không gian làm việc VS Code.",
+      "tags": [
+        "VS Code",
+        "Productivity",
+        "Browser Extension"
+      ],
+      "published_at": "2026-12-22T12:01:28Z",
+      "fetched_at": "2026-12-23T03:10:33Z",
+      "is_curated": true
+    },
+    {
+      "id": "c46dac7b310e",
+      "title": "Giải Thích Chi Tiết Về Embeddings: Từ LLM Đến Vector Database Và RAG",
+      "url": "https://dev.to/amananandrai/embeddings-explained-from-llm-internals-to-vector-databases-and-rag-31b",
+      "source": "Dev.to",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 26,
+      "summary_vi": "Bài viết hướng dẫn toàn diện giải thích khái niệm Vector Embedding từ bản chất toán học trong LLM đến ứng dụng thực tế trong cơ sở dữ liệu vector và kiến trúc RAG.",
+      "use_case_vi": "Cần thiết cho kỹ sư muốn xây dựng hệ thống tra cứu tài liệu kỹ thuật, tiêu chuẩn xây dựng hoặc bản vẽ bằng ngữ nghĩa.",
+      "tags": [
+        "Embeddings",
+        "RAG",
+        "Vector DB"
+      ],
+      "published_at": "2026-12-21T03:44:01Z",
+      "fetched_at": "2026-12-23T03:10:33Z",
+      "is_curated": true
+    },
+    {
+      "id": "bebc0d7b9de3",
+      "title": "yourbossdonpely/musecodeicon: Giao Diện Quản Lý MCP Server Và CLI Agent",
+      "url": "https://github.com/yourbossdonpely/musecodeicon",
       "source": "GitHub",
       "category": "Phần mềm miễn phí",
       "score": 7,
-      "stars_or_votes": 3384,
-      "summary_vi": "Nền tảng quản lý tệp trên trình duyệt dạng desktop ảo, hỗ trợ xem trước nhiều định dạng tài liệu, tích hợp trình chỉnh sửa mã nguồn và quản lý quyền người dùng linh hoạt. Có thể tự host dễ dàng trên máy chủ nội bộ Linux hoặc Windows.",
-      "use_case_vi": "Thiết lập máy chủ lưu trữ và chia sẻ hồ sơ bản vẽ, tài liệu dự án nội bộ cho các đội nhóm thiết kế công trình với giao diện kéo thả trực quan.",
+      "stars_or_votes": 4,
+      "summary_vi": "Ứng dụng desktop/web miễn phí hỗ trợ quản lý MCP server, điều hướng skill, trình duyệt tích hợp và quản lý worktree cho Meta Muse Code CLI trên Windows, Mac và Linux.",
+      "use_case_vi": "Sử dụng làm bảng điều khiển trực quan để quản lý tập trung các kết nối MCP Server và điều khiển agent tiện lợi hơn.",
       "tags": [
-        "SelfHosted",
-        "FileManager",
-        "QuanLyHoSo"
+        "MCP Manager",
+        "Desktop App",
+        "GUI Tools"
       ],
-      "published_at": "2026-12-21T09:15:04Z",
-      "fetched_at": "2026-12-22T03:43:33Z",
+      "published_at": "2026-12-23T03:09:31Z",
+      "fetched_at": "2026-12-23T03:10:33Z",
       "is_curated": true
     },
     {
-      "id": "48d531e18d28",
-      "title": "Vidact: Giao diện thị giác và thao tác giao diện máy tính Windows cho AI Agent",
-      "url": "https://github.com/bigrayszn/vidact",
+      "id": "658f6d36a503",
+      "title": "fex-leocadio/datastack: Đảm Bảo An Toàn Dữ Liệu Cho AI Agent Truy Thuộc Cơ Sở Dữ Liệu",
+      "url": "https://github.com/fex-leocadio/datastack",
+      "source": "GitHub",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 3,
+      "summary_vi": "Giải pháp đóng vai trò lớp bảo vệ cơ sở dữ liệu cho AI Agent, đảm bảo mọi truy vấn từ Agent đều ở chế độ Chỉ đọc (Read-only) và trả về định nghĩa số liệu chính xác.",
+      "use_case_vi": "Áp dụng khi tích hợp AI Agent vào cơ sở dữ liệu dự án xây dựng/hạ tầng để đảm bảo AI không làm thay đổi hoặc xóa dữ liệu gốc.",
+      "tags": [
+        "Database Guard",
+        "PostgreSQL",
+        "AI Safety"
+      ],
+      "published_at": "2026-12-23T03:10:09Z",
+      "fetched_at": "2026-12-23T03:10:33Z",
+      "is_curated": true
+    },
+    {
+      "id": "5ef9910836c4",
+      "title": "Atypical-Consulting/AdrMcp: Quản Lý Hồ Sơ Quyết Định Kiến Trúc Qua MCP",
+      "url": "https://github.com/Atypical-Consulting/AdrMcp",
+      "source": "GitHub",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 1,
+      "summary_vi": "Công cụ kết nối quản lý Hồ sơ Quyết định Kiến trúc (ADR) qua MCP, cho phép các AI như Claude, Cursor tìm kiếm, khởi tạo và truy vết các quyết định thiết kế phần mềm ngay trên đĩa cứng.",
+      "use_case_vi": "Giúp các kiến trúc sư phần mềm duy trì và truy vết lịch sử thay đổi kiến trúc hệ thống tự động thông qua AI.",
+      "tags": [
+        "ADR",
+        "Software Architecture",
+        "MCP"
+      ],
+      "published_at": "2026-12-23T03:10:08Z",
+      "fetched_at": "2026-12-23T03:10:33Z",
+      "is_curated": true
+    },
+    {
+      "id": "974be36278b9",
+      "title": "hyr106/assertboard: Agent Thẩm Định Bản Vẽ Mạch Điện Tử EDA",
+      "url": "https://github.com/hyr106/assertboard",
       "source": "GitHub",
       "category": "Repo/Code",
       "score": 7,
       "stars_or_votes": 1,
-      "summary_vi": "Bộ công cụ tự động hóa giao diện trên Windows thông qua OCR màn hình trả về tọa độ có thể nhấp, kết hợp UI Automation và máy chủ MCP. Giúp các tác nhân AI có thể 'nhìn' và điều khiển trực tiếp các ứng dụng desktop.",
-      "use_case_vi": "Hỗ trợ AI tự động click và nhập liệu trên các phần mềm kỹ thuật xây dựng cũ không có API hoặc không hỗ trợ viết script tự động hóa.",
+      "summary_vi": "Agent kiểm định bo mạch dựa trên các câu khẳng định (assertion-based inspection) dành cho EasyEDA/嘉立创EDA, hỗ trợ tự động hóa khâu nghiệm thu thiết kế phần cứng.",
+      "use_case_vi": "Tham khảo mô hình kiểm tra quy chuẩn tự động này để xây dựng các agent thẩm định bản vẽ kỹ thuật CAD/BIM tương tự.",
       "tags": [
-        "Windows",
-        "UIAutomation",
-        "AIAgent"
+        "EDA Validation",
+        "Hardware Agent",
+        "Python"
       ],
-      "published_at": "2026-12-22T03:38:11Z",
-      "fetched_at": "2026-12-22T03:43:33Z",
+      "published_at": "2026-12-23T03:09:49Z",
+      "fetched_at": "2026-12-23T03:10:33Z",
       "is_curated": true
     },
     {
-      "id": "72c47037205f",
-      "title": "Kinh nghiệm thực chiến xây dựng Copilot Skills nội bộ từ kỹ sư GitHub",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "id": "09e764d8e7ce",
+      "title": "Sử Dụng OpenTelemetry Traces Trong Datasette Để Tối Ưu Truy Vấn SQL Trì Trệ",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
       "source": "RSS",
       "category": "Mẹo & Thủ thuật",
       "score": 7,
       "stars_or_votes": 0,
-      "summary_vi": "Bài viết đúc kết cách các kỹ sư tại GitHub thiết kế và ứng dụng các kỹ năng tự động hóa trong công việc lập trình hàng ngày. Cung cấp hướng dẫn chi tiết về tư duy phân rã tác vụ và cách xây dựng skill riêng phục vụ quy trình làm việc.",
-      "use_case_vi": "Áp dụng để thiết lập các prompt workflow và kỹ năng chuyên biệt cho lập trình viên phát triển plugin CAD/BIM trong tổ chức.",
+      "summary_vi": "Bài hướng dẫn thực hành cách tích hợp OpenTelemetry vào Datasette để phát hiện các truy vấn SQL chậm trên cơ sở dữ liệu hàng triệu bản ghi và xử lý triệt để bằng Indexing.",
+      "use_case_vi": "Ứng dụng để theo vết và tối ưu hiệu năng cơ sở dữ liệu quản lý tài sản hạ tầng hoặc nhật ký công trình dung lượng lớn.",
       "tags": [
-        "Copilot",
-        "Workflow",
-        "KinhNghiem"
+        "OpenTelemetry",
+        "SQL Optimization",
+        "Datasette"
       ],
-      "published_at": "2026-12-21T16:00:00Z",
-      "fetched_at": "2026-12-22T03:43:33Z",
-      "is_curated": true
-    },
-    {
-      "id": "55fe23636d63",
-      "title": "Điểm mới trên Git 2.98: Tăng tốc push repository dung lượng lớn",
-      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-      "source": "RSS",
-      "category": "Repo/Code",
-      "score": 7,
-      "stars_or_votes": 0,
-      "summary_vi": "Bản phát hành Git 2.98 tối ưu hóa đáng kể tốc độ đẩy dữ liệu vào các kho mã nguồn lớn và cải thiện hiệu năng chia sẻ object thông qua alternates, dọn đường cho phiên bản lớn Git 3.0.",
-      "use_case_vi": "Tối ưu hóa quản lý phiên bản mã nguồn cho các repository lưu trữ thư viện đồ họa, tài nguyên CAD/BIM có kích thước file lớn.",
-      "tags": [
-        "Git",
-        "Performance",
-        "DevOps"
-      ],
-      "published_at": "2026-12-21T17:30:16Z",
-      "fetched_at": "2026-12-22T03:43:33Z",
+      "published_at": "2026-12-22T23:58:27Z",
+      "fetched_at": "2026-12-23T03:10:33Z",
       "is_curated": true
     }
   ]
