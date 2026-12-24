@@ -1,7 +1,216 @@
 {
-  "updated_at": "2026-12-23T03:12:19Z",
-  "count": 314,
+  "updated_at": "2026-12-24T03:07:21Z",
+  "count": 325,
   "items": [
+    {
+      "id": "66478d6be540",
+      "title": "Civil3D MCP Roslyn Server",
+      "url": "https://github.com/nezolder/civil3d-mcp-roslyn",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 6,
+      "summary_vi": "Máy chủ MCP cho phép các trợ lý AI điều khiển trực tiếp Autodesk Civil 3D 2025 thông qua mã C# Roslyn được kiểm duyệt an toàn. Hệ thống hỗ trợ thực thi các thao tác thiết kế hạ tầng, mô hình hóa mặt đất và truy vấn dữ liệu dự án một cách tự động.",
+      "use_case_vi": "Tự động hóa quá trình dựng mô hình bề mặt địa hình và xuất thông số kỹ thuật tuyến đường trong Autodesk Civil 3D bằng câu lệnh tự nhiên.",
+      "tags": [
+        "Civil 3D",
+        "MCP Server",
+        "AutoCAD"
+      ],
+      "published_at": "2026-12-24T03:01:07Z",
+      "fetched_at": "2026-12-24T03:03:16Z",
+      "is_curated": true
+    },
+    {
+      "id": "21039cf34662",
+      "title": "Bosch Official Heat Pump APIs",
+      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "source": "HN",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 498,
+      "summary_vi": "Tập hợp API chính thức từ Bosch cho phép điều khiển và truy xuất dữ liệu thiết bị bơm nhiệt qua mạng cục bộ hoặc từ xa. Công cụ giúp kỹ sư MEP tích hợp hệ thống sưởi và điều hòa vào hạ tầng quản lý tòa nhà thông minh (BMS).",
+      "use_case_vi": "Tích hợp hệ thống bơm nhiệt Bosch vào phần mềm quản lý năng lượng tòa nhà hoặc hệ thống tự động hóa MEP.",
+      "tags": [
+        "MEP",
+        "Smart Building",
+        "API"
+      ],
+      "published_at": "2026-12-22T11:36:06Z",
+      "fetched_at": "2026-12-24T03:03:16Z",
+      "is_curated": true
+    },
+    {
+      "id": "e6e7f68fba07",
+      "title": "Mesh Repair MCP Server",
+      "url": "https://github.com/alphadl/mesh-repair-mcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 195,
+      "summary_vi": "Công cụ máy chủ MCP nội bộ giúp kiểm tra và sửa lỗi mô hình 3D xuất từ các phần mềm CAD. Nó cho phép trợ lý AI tự động xác minh kích thước hình học STL/OBJ và khắc phục lỗi bề mặt lưới trước khi đưa vào in 3D hoặc dựng mô hình BIM.",
+      "use_case_vi": "Tự động phát hiện lỗi thủng lưới và kiểm tra kích thước file CAD 3D xuất ra từ phần mềm thiết kế trước khi đưa vào sản xuất hoặc phối cảnh.",
+      "tags": [
+        "3D CAD",
+        "MCP Server",
+        "Mesh Repair"
+      ],
+      "published_at": "2026-12-24T02:54:42Z",
+      "fetched_at": "2026-12-24T03:03:16Z",
+      "is_curated": true
+    },
+    {
+      "id": "7a3898b17fdd",
+      "title": "VoidLLM Privacy Proxy & MCP Gateway",
+      "url": "https://github.com/voidmind-io/voidllm",
+      "source": "GitHub",
+      "category": "AI Skills",
+      "score": 8,
+      "stars_or_votes": 152,
+      "summary_vi": "Cổng AI gateway tự host bảo đảm quyền riêng tư, không lưu nhật ký prompt và tự động ẩn danh thông tin cá nhân. Công cụ tích hợp sẵn MCP Gateway, phân tải và quản lý quyền truy cập theo team phù hợp với tiêu chuẩn GDPR.",
+      "use_case_vi": "Thiết lập trạm trung chuyển LLM an toàn nội bộ cho doanh nghiệp thiết kế để ngăn chặn rò rỉ dữ liệu bản vẽ và tài liệu dự án.",
+      "tags": [
+        "AI Gateway",
+        "MCP Gateway",
+        "Bảo mật LLM"
+      ],
+      "published_at": "2026-12-24T03:02:28Z",
+      "fetched_at": "2026-12-24T03:03:16Z",
+      "is_curated": true
+    },
+    {
+      "id": "7bf46461917a",
+      "title": "Intuition CAD MCP & Sim Tools",
+      "url": "https://github.com/maxhersc/intuition-cad",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 2,
+      "summary_vi": "Máy chủ MCP kết hợp công cụ mô phỏng vật lý dành cho quy trình thiết kế CAD. Công cụ hỗ trợ trợ lý AI phân tích và đưa ra gợi ý tối ưu hóa kết cấu hình học dựa trên các tham số mô phỏng thực tế.",
+      "use_case_vi": "Tối ưu hóa thông số hình học của chi tiết kết cấu thông qua tương tác lệnh tự nhiên giữa AI agent và công cụ mô phỏng CAD.",
+      "tags": [
+        "CAD",
+        "MCP Server",
+        "Mô phỏng"
+      ],
+      "published_at": "2026-12-24T02:43:37Z",
+      "fetched_at": "2026-12-24T03:03:16Z",
+      "is_curated": true
+    },
+    {
+      "id": "61805c940f9a",
+      "title": "Datasette Edit Web Tool",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "source": "RSS",
+      "category": "Phần mềm miễn phí",
+      "score": 8,
+      "stars_or_votes": 0,
+      "summary_vi": "Ứng dụng web chạy trực tiếp trong trình duyệt sử dụng WebAssembly cho phép chỉnh sửa, làm sạch và quản lý file SQLite nội bộ. Dữ liệu xử lý an toàn ngay trên máy tính cá nhân mà không cần tải lên máy chủ.",
+      "use_case_vi": "Chỉnh sửa và làm sạch các tập dữ liệu bảng, danh mục vật tư hoặc cơ sở dữ liệu địa chất SQLite trực tiếp trên trình duyệt.",
+      "tags": [
+        "SQLite",
+        "WebAssembly",
+        "Data Cleaning"
+      ],
+      "published_at": "2026-12-23T23:55:15Z",
+      "fetched_at": "2026-12-24T03:03:16Z",
+      "is_curated": true
+    },
+    {
+      "id": "fde318c80e4b",
+      "title": "Bài học tự động hóa mã nguồn với Claude Code",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "source": "RSS",
+      "category": "Mẹo & Thủ thuật",
+      "score": 8,
+      "stars_or_votes": 0,
+      "summary_vi": "Phân tích thực tế từ Boris Cherny về lộ trình chuyển đổi giúp AI viết phần lớn mã nguồn trong đội ngũ phát triển tại Anthropic. Bài viết chia sẻ chiến lược và kinh nghiệm thực chiến khi triển khai coding agent ở quy mô lớn.",
+      "use_case_vi": "Tham khảo định hướng tổ chức quy trình làm việc kết hợp AI Agent để tối ưu hóa năng suất lập trình và tự động hóa viết mã.",
+      "tags": [
+        "AI Coding",
+        "Claude Code",
+        "Kinh nghiệm thực chiến"
+      ],
+      "published_at": "2026-12-23T10:29:47Z",
+      "fetched_at": "2026-12-24T03:03:16Z",
+      "is_curated": true
+    },
+    {
+      "id": "2424ed3cdac8",
+      "title": "FLUJO Agentic Workflow Framework",
+      "url": "https://github.com/mario-andreschak/FLUJO",
+      "source": "GitHub",
+      "category": "Repo/Code",
+      "score": 7,
+      "stars_or_votes": 677,
+      "summary_vi": "Framework xây dựng quy trình tự động hóa đa AI Agent dựa trên đồ thị, tích hợp chuẩn kết nối MCP và giao diện React/Next.js. Công cụ cho phép thiết lập các luồng làm việc phức tạp có khả năng tự cải thiện theo thời gian.",
+      "use_case_vi": "Xây dựng các luồng công việc tự động hóa kết hợp nhiều AI Agent để xử lý dữ liệu và tài liệu kỹ thuật.",
+      "tags": [
+        "Multi-Agent",
+        "MCP",
+        "Workflow"
+      ],
+      "published_at": "2026-12-24T03:01:41Z",
+      "fetched_at": "2026-12-24T03:03:16Z",
+      "is_curated": true
+    },
+    {
+      "id": "0508ebca8e25",
+      "title": "Weave Portable Agent Work System",
+      "url": "https://github.com/grunion-ai/weave",
+      "source": "GitHub",
+      "category": "Repo/Code",
+      "score": 7,
+      "stars_or_votes": 31,
+      "summary_vi": "Hệ thống quản lý dữ liệu di động dành cho AI Agent, lưu trữ trên SQLite không phụ thuộc runtime. Hỗ trợ giao tiếp qua MCP, REST API và CLI giúp quản lý tài liệu, bản ghi và luồng tự động hóa một cách nhất quán.",
+      "use_case_vi": "Lưu trữ và quản lý tập trung các ghi chú dự án, nhật ký công trình để các AI agent truy cập qua giao thức MCP.",
+      "tags": [
+        "MCP",
+        "SQLite",
+        "Data Management"
+      ],
+      "published_at": "2026-12-24T02:59:22Z",
+      "fetched_at": "2026-12-24T03:03:16Z",
+      "is_curated": true
+    },
+    {
+      "id": "20ba86ca7587",
+      "title": "Phương pháp xác định và xử lý lỗi kỹ thuật đúng hướng",
+      "url": "https://dev.to/kate_astrid/how-to-stop-proving-the-wrong-bug-theory-5ai0",
+      "source": "Dev.to",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 9,
+      "summary_vi": "Hướng dẫn thực hành về tư duy chẩn đoán lỗi phần mềm, giúp kỹ sư tránh lãng phí thời gian đi theo các giả thiết sai lầm. Bài viết chia sẻ quy trình từng bước để khoanh vùng và xác minh nguyên nhân gốc rễ của sự cố.",
+      "use_case_vi": "Áp dụng phương pháp phân tích giả thuyết để khắc phục nhanh các lỗi xung đột phần mềm CAD hoặc hệ thống tính toán kỹ thuật.",
+      "tags": [
+        "Debugging",
+        "Kỹ năng lập trình",
+        "Quy trình kỹ thuật"
+      ],
+      "published_at": "2026-12-23T14:00:00Z",
+      "fetched_at": "2026-12-24T03:03:16Z",
+      "is_curated": true
+    },
+    {
+      "id": "1193ce299f3b",
+      "title": "Swan Lake Lanhu MCP Tool",
+      "url": "https://github.com/flycran/swan-lake",
+      "source": "GitHub",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 8,
+      "summary_vi": "Trợ lý MCP đọc hiểu dữ liệu thiết kế từ kết nối Lanhu để tự động sinh mã nguồn và rà soát tính khả thi của bản vẽ. Công cụ giúp rút ngắn khoảng cách giữa hồ sơ thiết kế giao diện và lập trình thực tế.",
+      "use_case_vi": "Trích xuất yêu cầu và bản vẽ thiết kế để tự động tạo mã nguồn front-end cũng như kiểm tra độ khớp với thiết kế gốc.",
+      "tags": [
+        "Design to Code",
+        "MCP Tool",
+        "AI Automation"
+      ],
+      "published_at": "2026-12-24T03:03:14Z",
+      "fetched_at": "2026-12-24T03:03:16Z",
+      "is_curated": true
+    },
     {
       "id": "362c25d6f98e",
       "title": "dsh-sw-cad: MCP Server & Skills Tự Động Hóa AutoCAD & SolidWorks",
