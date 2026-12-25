@@ -1,7 +1,216 @@
 {
-  "updated_at": "2026-12-24T03:07:21Z",
-  "count": 325,
+  "updated_at": "2026-12-25T02:59:55Z",
+  "count": 336,
   "items": [
+    {
+      "id": "17fafa9302dd",
+      "title": "DraftCode Revit MCP Server",
+      "url": "https://github.com/DraftCodeLab/revit-mcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 10,
+      "stars_or_votes": 26,
+      "summary_vi": "MCP Server mã nguồn mở dành riêng cho Autodesk Revit hỗ trợ từ phiên bản 2019 đến 2027. Dự án tích hợp cơ sở dữ liệu mô hình SQLite Model DB cùng khả năng chạy script C# tức thì qua giao thức AI.",
+      "use_case_vi": "Truy vấn nhanh thông số cấu kiện BIM, kiểm tra xung đột mô hình và chỉnh sửa tham số Family Revit bằng câu lệnh ngôn ngữ tự nhiên.",
+      "tags": [
+        "Revit",
+        "BIM",
+        "MCP Server"
+      ],
+      "published_at": "2026-12-24T11:20:31Z",
+      "fetched_at": "2026-12-25T02:56:09Z",
+      "is_curated": true
+    },
+    {
+      "id": "9025015cc948",
+      "title": "AutoCAD & Civil 3D MCP Gateway (.NET 10)",
+      "url": "https://github.com/LuiccianDev/autocad-mcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 10,
+      "stars_or_votes": 2,
+      "summary_vi": "Máy chủ MCP kết nối AI agent với AutoCAD 2027 và Civil 3D thông qua cổng .NET 10 ObjectARX. Cung cấp bộ công cụ toàn diện với 89 chức năng từ vẽ tự động hàng loạt, xuất in ấn đến thực thi mã AutoLISP trực tiếp.",
+      "use_case_vi": "Tự động hóa bóc tách khối lượng, phát sinh bình đồ trắc dọc và in ấn hồ sơ thiết kế hàng loạt trong các dự án hạ tầng giao thông trên Civil 3D.",
+      "tags": [
+        "Civil 3D",
+        "AutoCAD",
+        "MCP Server"
+      ],
+      "published_at": "2026-12-25T00:01:55Z",
+      "fetched_at": "2026-12-25T02:56:09Z",
+      "is_curated": true
+    },
+    {
+      "id": "4c79730b1062",
+      "title": "CADAI - Trợ lý AI & Watchdog cho AutoCAD",
+      "url": "https://github.com/zly258/CADAI",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 3,
+      "summary_vi": "Bộ công cụ mã nguồn mở chạy in-process tích hợp cửa sổ chat AI và bộ giám sát hộp thoại thông minh cho AutoCAD (2019-2026). Công cụ giải quyết triệt để vấn đề hộp thoại CAD làm gián đoạn các luồng lệnh tự động.",
+      "use_case_vi": "Chạy các chuỗi lệnh vẽ hoặc xuất bản vẽ hàng loạt qua đêm mà không bị dừng đột ngột bởi các cửa sổ cảnh báo popup của AutoCAD.",
+      "tags": [
+        "AutoCAD",
+        "Tự động hóa",
+        "AutoLISP"
+      ],
+      "published_at": "2026-12-25T02:49:28Z",
+      "fetched_at": "2026-12-25T02:56:09Z",
+      "is_curated": true
+    },
+    {
+      "id": "840084e277a1",
+      "title": "hungpixi/revit-mcp Bridge",
+      "url": "https://github.com/hungpixi/revit-mcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 2,
+      "summary_vi": "Cầu nối C# và MCP server nhẹ gọn giúp liên kết trực tiếp các AI agent vào Autodesk Revit để thao tác mô hình 3D BIM. Dự án tập trung vào tính tương thích cao và cấu hình tối giản cho người dùng.",
+      "use_case_vi": "Tích hợp trợ lý ảo vào Claude Code hoặc Cursor để kiểm tra quy chuẩn thiết kế và sinh cấu kiện hình học trực tiếp trong Revit.",
+      "tags": [
+        "Revit",
+        "BIM",
+        "AI Agent"
+      ],
+      "published_at": "2026-12-24T18:06:00Z",
+      "fetched_at": "2026-12-25T02:56:09Z",
+      "is_curated": true
+    },
+    {
+      "id": "d9f5b2fc00c0",
+      "title": "CADX - Rust CLI & MCP Server cho DWG/DXF",
+      "url": "https://github.com/zerolovescandy/cadx",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 1,
+      "summary_vi": "Công cụ dòng lệnh và MCP server siêu nhẹ viết bằng Rust, chuyên xử lý bản vẽ DWG/DXF ở chế độ headless không cần mở AutoCAD. Hỗ trợ tra cứu thực thể, kiểm tra sai số, chỉnh sửa thuộc tính và xuất đồ họa chuẩn ABNT.",
+      "use_case_vi": "Tự động hóa việc quét lỗi layer, kiểm tra dim/text trên hàng trăm bản vẽ kỹ thuật trong luồng CI/CD hoặc máy chủ nội bộ.",
+      "tags": [
+        "DWG/DXF",
+        "Rust",
+        "CAD Automation"
+      ],
+      "published_at": "2026-12-24T21:27:41Z",
+      "fetched_at": "2026-12-25T02:56:09Z",
+      "is_curated": true
+    },
+    {
+      "id": "31661aae5fd3",
+      "title": "Agents Ecosystem Marketplace",
+      "url": "https://github.com/wshobson/agents",
+      "source": "GitHub",
+      "category": "AI Skills",
+      "score": 8,
+      "stars_or_votes": 44097,
+      "summary_vi": "Kho plugin, agent skills và command chuẩn hóa định dạng Markdown cho Claude Code, Cursor, Copilot và OpenCode. Hệ thống tự động chuyển đổi và kiểm thử tính hợp lệ của skill trên từng môi trường AI cụ thể.",
+      "use_case_vi": "Tạo bộ quy chuẩn kiến thức kỹ thuật (prompt & rules) dùng chung cho toàn bộ kỹ sư lập trình và thiết kế trong văn phòng.",
+      "tags": [
+        "Agent Skills",
+        "Claude Code",
+        "Cursor"
+      ],
+      "published_at": "2026-12-24T16:56:25Z",
+      "fetched_at": "2026-12-25T02:56:09Z",
+      "is_curated": true
+    },
+    {
+      "id": "ad5e3b1d8018",
+      "title": "Next AI Draw.io",
+      "url": "https://github.com/DayuanJiang/next-ai-draw-io",
+      "source": "GitHub",
+      "category": "Phần mềm miễn phí",
+      "score": 8,
+      "stars_or_votes": 37700,
+      "summary_vi": "Ứng dụng và MCP Server cho phép vẽ và chỉnh sửa sơ đồ draw.io bằng ngôn ngữ tự nhiên qua AI. Hỗ trợ tích hợp mượt mà với Claude Code, Cursor, VS Code và cả phiên bản desktop độc lập.",
+      "use_case_vi": "Tạo nhanh sơ đồ nguyên lý hạ tầng mạng, quy trình cấp thoát nước hoặc biểu đồ tổ chức dự án xây dựng mà không cần kéo thả thủ công.",
+      "tags": [
+        "Draw.io",
+        "Diagram",
+        "MCP"
+      ],
+      "published_at": "2026-12-25T02:55:17Z",
+      "fetched_at": "2026-12-25T02:56:09Z",
+      "is_curated": true
+    },
+    {
+      "id": "199edf5aaaf1",
+      "title": "Quy trình chuyển đổi tài liệu SDK sang SKILL.md",
+      "url": "https://dev.to/gde/how-to-turn-your-pdfs-and-sdk-docs-into-reusable-google-antigravity-skillmd-files-with-notebooklm-4caa",
+      "source": "Dev.to",
+      "category": "Mẹo & Thủ thuật",
+      "score": 8,
+      "stars_or_votes": 17,
+      "summary_vi": "Hướng dẫn chi tiết cách kết hợp NotebookLM để trích xuất các bộ tài liệu PDF hướng dẫn và SDK kỹ thuật phức tạp thành tệp SKILL.md tái sử dụng. Giúp các AI agent nắm vững API chuyên ngành mà không bị quá tải context.",
+      "use_case_vi": "Chuyển đổi toàn bộ tài liệu hướng dẫn ObjectARX hoặc Revit API thành bộ kỹ năng chuyên biệt cho AI trợ lý viết code CAD.",
+      "tags": [
+        "NotebookLM",
+        "Prompt Engineering",
+        "Skills"
+      ],
+      "published_at": "2026-12-24T11:50:49Z",
+      "fetched_at": "2026-12-25T02:56:09Z",
+      "is_curated": true
+    },
+    {
+      "id": "3dc35cb7129a",
+      "title": "DeskHawk - Computer Use bằng Accessibility Tree",
+      "url": "https://github.com/zakky8/deskhawk",
+      "source": "GitHub",
+      "category": "AI Skills",
+      "score": 8,
+      "stars_or_votes": 2,
+      "summary_vi": "Giải pháp AI điều khiển màn hình desktop viết bằng Rust, đọc cấu trúc ứng dụng Windows dưới dạng văn bản qua Accessibility Tree thay vì chụp ảnh màn hình. Tiết kiệm token đáng kể, phản hồi cực nhanh và bảo mật dữ liệu.",
+      "use_case_vi": "Điều khiển tự động các phần mềm kỹ thuật và kết cấu thế hệ cũ chưa hỗ trợ API hiện đại hoặc giao tiếp headless.",
+      "tags": [
+        "Rust",
+        "Desktop Automation",
+        "Windows UIA"
+      ],
+      "published_at": "2026-12-25T02:53:14Z",
+      "fetched_at": "2026-12-25T02:56:09Z",
+      "is_curated": true
+    },
+    {
+      "id": "283247909c5f",
+      "title": "Tối ưu hiệu năng tính toán: Rust đối đầu CUDA",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "source": "HN",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 416,
+      "summary_vi": "Bài viết kỹ thuật phân tích các kỹ thuật tối ưu hóa mã nguồn Rust tiêu chuẩn nhằm vượt qua hiệu năng của CUDA tối ưu trong các tác vụ tính toán lớn. Đưa ra góc nhìn sâu về quản lý bộ nhớ và kiến trúc vi xử lý hiện đại.",
+      "use_case_vi": "Tham khảo kiến trúc tính toán hiệu năng cao khi xây dựng các thuật toán phân tích kết cấu hoặc mô phỏng dòng chảy hạ tầng.",
+      "tags": [
+        "Rust",
+        "CUDA",
+        "Performance"
+      ],
+      "published_at": "2026-12-23T16:29:20Z",
+      "fetched_at": "2026-12-25T02:56:09Z",
+      "is_curated": true
+    },
+    {
+      "id": "2c3f3ae82138",
+      "title": "UTM 5 - Quản lý máy ảo macOS với Disposable VM",
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "source": "HN",
+      "category": "Phần mềm miễn phí",
+      "score": 7,
+      "stars_or_votes": 362,
+      "summary_vi": "Bản cập nhật lớn UTM 5 mang đến tính năng tạo bản chụp (snapshots) và máy ảo dùng một lần (disposable VMs) trên nền tảng Apple Virtualization. Hỗ trợ chạy các bản phân phối Linux và Windows nhẹ nhàng trên chip Apple Silicon.",
+      "use_case_vi": "Thiết lập môi trường sandbox cô lập để thử nghiệm an toàn các script tự động hóa CAD/BIM và công cụ dòng lệnh lạ.",
+      "tags": [
+        "UTM",
+        "Virtualization",
+        "macOS"
+      ],
+      "published_at": "2026-12-23T04:44:21Z",
+      "fetched_at": "2026-12-25T02:56:09Z",
+      "is_curated": true
+    },
     {
       "id": "66478d6be540",
       "title": "Civil3D MCP Roslyn Server",
