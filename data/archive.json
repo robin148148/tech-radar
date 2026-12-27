@@ -1,7 +1,273 @@
 {
-  "updated_at": "2026-12-26T02:50:54Z",
-  "count": 356,
+  "updated_at": "2026-12-27T02:24:26Z",
+  "count": 370,
   "items": [
+    {
+      "id": "0feda606c5df",
+      "title": "multiCAD-mcp: Server MCP điều khiển AutoCAD và phần mềm CAD bằng AI",
+      "url": "https://github.com/AnCode666/multiCAD-mcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 246,
+      "summary_vi": "Máy chủ MCP cho phép kết nối các mô hình AI như Claude Desktop hoặc Cursor trực tiếp với phần mềm CAD. Công cụ hỗ trợ điều khiển, tự động hóa thao tác vẽ và xử lý bản vẽ kỹ thuật thông qua giao tiếp ngôn ngữ tự nhiên.",
+      "use_case_vi": "Ứng dụng để ra lệnh cho AI tự động khởi tạo, chỉnh sửa bản vẽ DWG/DXF và truy xuất dữ liệu hình học trong AutoCAD.",
+      "tags": [
+        "AutoCAD",
+        "MCP Server",
+        "CAD Automation"
+      ],
+      "published_at": "2026-12-26T13:10:49Z",
+      "fetched_at": "2026-12-27T02:21:22Z",
+      "is_curated": true
+    },
+    {
+      "id": "fe2fb6ae50fd",
+      "title": "Solidworks-MCP-PRO: Điều khiển và kiểm tra mô hình SolidWorks qua MCP",
+      "url": "https://github.com/U-C4N/Solidworks-MCP-PRO",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 5,
+      "summary_vi": "Giải pháp MCP server kết nối SOLIDWORKS với các trợ lý AI như Claude hay Codex để dựng mô hình 3D, kiểm tra thiết kế và kết xuất hình ảnh. Giúp kỹ sư tối ưu hóa quy trình thiết kế mô hình qua hội thoại.",
+      "use_case_vi": "Dùng để AI tự động kiểm tra lỗi va chạm mô hình 3D và xuất báo cáo thiết kế trong SolidWorks.",
+      "tags": [
+        "SolidWorks",
+        "MCP Server",
+        "3D CAD"
+      ],
+      "published_at": "2026-12-26T23:27:33Z",
+      "fetched_at": "2026-12-27T02:21:22Z",
+      "is_curated": true
+    },
+    {
+      "id": "6fcb8445278a",
+      "title": "RelayCAD: Phần mềm CAD điện mã nguồn mở tích hợp vẽ AI qua MCP",
+      "url": "https://github.com/hadefuwa/RelayCAD",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 4,
+      "summary_vi": "Bản nâng cấp mã nguồn mở dành cho thiết kế sơ đồ điện với giao diện chuyên nghiệp chuẩn EPLAN. Phần mềm hỗ trợ xuất tài liệu tự động và tích hợp máy chủ MCP để dựng bản vẽ kỹ thuật bằng AI.",
+      "use_case_vi": "Sử dụng để tự động hóa việc thiết kế sơ đồ bản vẽ điện công trình và xuất danh mục vật tư nhanh chóng.",
+      "tags": [
+        "Electrical CAD",
+        "MCP Server",
+        "EPLAN"
+      ],
+      "published_at": "2026-12-27T02:20:06Z",
+      "fetched_at": "2026-12-27T02:21:22Z",
+      "is_curated": true
+    },
+    {
+      "id": "96e2b95a283a",
+      "title": "Awesome AI Plugins: Danh mục plugin và công cụ tích hợp cho AI Assistant",
+      "url": "https://github.com/hashgraph-online/awesome-ai-plugins",
+      "source": "GitHub",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 1356,
+      "summary_vi": "Bộ sưu tập chọn lọc các plugin và công cụ tích hợp dành cho trợ lý AI như Claude Code, ChatGPT, Gemini. Giúp lập trình viên và kỹ sư dễ dàng tìm kiếm các tiện ích mở rộng nâng cao năng suất.",
+      "use_case_vi": "Tra cứu plugin phù hợp để mở rộng khả năng xử lý dữ liệu và tự động hóa công việc cho trợ lý Claude hoặc ChatGPT.",
+      "tags": [
+        "AI Plugins",
+        "Claude Code",
+        "LLM Tools"
+      ],
+      "published_at": "2026-12-27T02:21:00Z",
+      "fetched_at": "2026-12-27T02:21:22Z",
+      "is_curated": true
+    },
+    {
+      "id": "45cdc552181d",
+      "title": "Epoch AI: Phân tích khoảng cách giữa Frontier AI và Local Open Model",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "HN",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 799,
+      "summary_vi": "Nghiên cứu của Epoch AI chỉ ra các mô hình mã nguồn mở chạy trực tiếp trên laptop hiện đạt sức mạnh tiệm cận mô hình thương mại hàng đầu với khoảng cách chỉ 11 tháng. Bài viết cung cấp dữ liệu đo lường thực tế về tốc độ phát triển của AI cục bộ.",
+      "use_case_vi": "Tham khảo dữ liệu để đánh giá thời điểm triển khai mô hình AI mã nguồn mở chạy local cho doanh nghiệp thiết kế.",
+      "tags": [
+        "Open Source AI",
+        "Local AI",
+        "AI Benchmark"
+      ],
+      "published_at": "2026-12-26T16:19:19Z",
+      "fetched_at": "2026-12-27T02:21:22Z",
+      "is_curated": true
+    },
+    {
+      "id": "fbc3c261c902",
+      "title": "Đề xuất hệ thống thiết kế giao diện (Design System) mới cho KDE",
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "source": "HN",
+      "category": "Repo/Code",
+      "score": 7,
+      "stars_or_votes": 368,
+      "summary_vi": "Đề án cải tiến kiến trúc giao diện người dùng cho môi trường KDE Desktop với cấu trúc styling hiện đại. Thiết kế tập trung vào tính đồng nhất, khả năng tùy biến cao và tối ưu trải nghiệm cho ứng dụng desktop.",
+      "use_case_vi": "Nghiên cứu nguyên lý thiết kế UI/UX ứng dụng desktop để phát triển phần mềm hoặc tiện ích bổ trợ CAD.",
+      "tags": [
+        "KDE",
+        "UI UX Design",
+        "Desktop App"
+      ],
+      "published_at": "2026-12-25T04:38:21Z",
+      "fetched_at": "2026-12-27T02:21:22Z",
+      "is_curated": true
+    },
+    {
+      "id": "9ec2f5380716",
+      "title": "Namios: Giải pháp quản lý môi trường và gói phần mềm thay thế Nix",
+      "url": "https://namios.dev/#",
+      "source": "HN",
+      "category": "Repo/Code",
+      "score": 7,
+      "stars_or_votes": 326,
+      "summary_vi": "Công cụ quản lý gói nhẹ và tốc độ cao được thiết kế nhằm đơn giản hóa quy trình cấu hình môi trường phát triển so với Nix. Namios giúp tối ưu hóa việc đóng gói phần mềm và đảm bảo tính nhất quán trên các máy lập trình.",
+      "use_case_vi": "Sử dụng để chuẩn hóa môi trường chạy kịch bản Python/C++ trong các dự án tự động hóa bản vẽ của nhóm.",
+      "tags": [
+        "DevOps",
+        "Package Manager",
+        "Developer Tool"
+      ],
+      "published_at": "2026-12-26T13:08:10Z",
+      "fetched_at": "2026-12-27T02:21:22Z",
+      "is_curated": true
+    },
+    {
+      "id": "e4a986529b68",
+      "title": "C-Portify: Bộ mạch chuyển đổi cổng USB-B sang USB-C cho phần cứng",
+      "url": "https://github.com/1c3d1v3r/C-Portify",
+      "source": "HN",
+      "category": "Repo/Code",
+      "score": 7,
+      "stars_or_votes": 282,
+      "summary_vi": "Dự án phần cứng mở cung cấp sơ đồ thiết kế mạch PCB giúp nâng cấp thiết bị dùng cổng USB-B vuông cũ sang chuẩn USB-C hiện đại. Dự án bao gồm đầy đủ file thiết kế mạch và mô hình in 3D vỏ bọc.",
+      "use_case_vi": "Ứng dụng để tự nâng cấp phần cứng các thiết bị đo đạc công trình hay bàn vẽ kỹ thuật dùng chuẩn giao tiếp cũ.",
+      "tags": [
+        "Hardware Mod",
+        "USB C",
+        "PCB Design"
+      ],
+      "published_at": "2026-12-25T09:12:35Z",
+      "fetched_at": "2026-12-27T02:21:22Z",
+      "is_curated": true
+    },
+    {
+      "id": "004ddbda8222",
+      "title": "Tầm quan trọng của việc đọc mã nguồn trong kỷ nguyên AI Generator",
+      "url": "https://news.ycombinator.com/item?id=51063238",
+      "source": "HN",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 277,
+      "summary_vi": "Thảo luận trên Hacker News khẳng định mã nguồn vẫn là đặc tả chính xác nhất cho hành vi phần mềm mà ngôn ngữ tự nhiên không thể thay thế. Đọc code giúp kỹ sư xây dựng tư duy hệ thống chính xác thay vì phụ thuộc hoàn toàn vào gợi ý LLM.",
+      "use_case_vi": "Áp dụng tư duy thẩm định mã nguồn khi làm việc với AI để phát hiện lỗi logic trong các kịch bản AutoLISP hoặc Python CAD.",
+      "tags": [
+        "Code Quality",
+        "Software Engineering",
+        "AI Coding"
+      ],
+      "published_at": "2026-12-26T16:42:17Z",
+      "fetched_at": "2026-12-27T02:21:22Z",
+      "is_curated": true
+    },
+    {
+      "id": "a8197a292e65",
+      "title": "Pictaria Server: Tự động quản lý và phân loại thư viện ảnh Immich bằng AI",
+      "url": "https://github.com/pictaria-ai/pictaria-server",
+      "source": "GitHub",
+      "category": "Phần mềm miễn phí",
+      "score": 7,
+      "stars_or_votes": 209,
+      "summary_vi": "Giải pháp self-hosted hỗ trợ tự động hóa, phân tích và lọc bộ sưu tập ảnh cá nhân chạy trên nền Immich. Hệ thống cung cấp bảng điều khiển riêng tư giúp tạo album thông minh và làm giàu dữ liệu ảnh nội bộ.",
+      "use_case_vi": "Cài đặt trên server nội bộ doanh nghiệp để quản lý và phân loại tự động kho ảnh chụp tiến độ thi công công trường.",
+      "tags": [
+        "Self Hosted",
+        "Immich",
+        "Image AI"
+      ],
+      "published_at": "2026-12-27T02:14:13Z",
+      "fetched_at": "2026-12-27T02:21:22Z",
+      "is_curated": true
+    },
+    {
+      "id": "818172e5bf56",
+      "title": "Gemini Desktop Control: Engine tự động hóa Windows OS tốc độ cao qua MCP",
+      "url": "https://github.com/zhouzihaolucky77-svg/gemini-desktop-control",
+      "source": "GitHub",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 1,
+      "summary_vi": "Hệ thống tự động hóa hệ điều hành Windows tích hợp MCP Server cho phép AI tương tác trực tiếp với giao diện Office, WPS và Explorer qua COM và UIA. Công cụ hỗ trợ nhận diện màn hình đa kênh và thao tác không cần con trỏ chuột.",
+      "use_case_vi": "Kết nối AI để tự động thao tác nhập liệu bảng tính Excel và quản lý hệ thống file hồ sơ dự án trên Windows.",
+      "tags": [
+        "Windows Automation",
+        "MCP Server",
+        "OS Control"
+      ],
+      "published_at": "2026-12-27T02:15:13Z",
+      "fetched_at": "2026-12-27T02:21:22Z",
+      "is_curated": true
+    },
+    {
+      "id": "d540ca06627d",
+      "title": "Powerbeat Skills: Bộ kết nối giám sát năng lượng và dựng nhà 3D cho Claude",
+      "url": "https://github.com/Powerbeat/Powerbeat-Skills",
+      "source": "GitHub",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 1,
+      "summary_vi": "Tập hợp các skill dành cho Claude và trợ lý AI để kết nối dữ liệu điện mặt trời, pin lưu trữ và trạm sạc EV theo thời gian thực. Hệ thống tích hợp tính năng dựng mô hình nhà 3D phục vụ phân tích năng lượng.",
+      "use_case_vi": "Ứng dụng trong việc phân tích hiệu quả năng lượng công trình và dựng phác thảo 3D không gian kiến trúc.",
+      "tags": [
+        "Smart Home",
+        "3D Modeling",
+        "Claude Skill"
+      ],
+      "published_at": "2026-12-27T02:21:05Z",
+      "fetched_at": "2026-12-27T02:21:22Z",
+      "is_curated": true
+    },
+    {
+      "id": "6cd86eead6df",
+      "title": "Mẹo khắc phục hiện tượng AI bị cản trở bởi quy tắc an toàn tự tạo",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "source": "RSS",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 0,
+      "summary_vi": "Chia sẻ kinh nghiệm thực tế từ kỹ sư Anthropic về cách xử lý các mô hình AI thế hệ mới khi chúng quá cẩn trọng với quy tắc. Bài viết hướng dẫn định kỳ làm sạch các rule do AI tự sinh để khôi phục hiệu suất phản hồi.",
+      "use_case_vi": "Áp dụng kỹ thuật dọn dẹp ngữ cảnh để tránh tình trạng AI từ chối sinh kịch bản AutoLISP/VBA phức tạp.",
+      "tags": [
+        "Prompt Engineering",
+        "Claude",
+        "LLM Tuning"
+      ],
+      "published_at": "2026-12-26T05:10:47Z",
+      "fetched_at": "2026-12-27T02:21:22Z",
+      "is_curated": true
+    },
+    {
+      "id": "f5edce44daa7",
+      "title": "datasette-sparklines: Plugin vẽ biểu đồ đường thu nhỏ cho Datasette",
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "source": "RSS",
+      "category": "Repo/Code",
+      "score": 7,
+      "stars_or_votes": 0,
+      "summary_vi": "Plugin mở rộng dành cho Datasette cho phép hiển thị biểu đồ Sparkline trực tiếp trong các bảng dữ liệu SQLite. Công cụ hỗ trợ trực quan hóa nhanh xu hướng dữ liệu mà không cần tải lại trang.",
+      "use_case_vi": "Tích hợp vào cơ sở dữ liệu quan trắc công trình để theo dõi nhanh xu hướng biến dạng hoặc chuyển vị.",
+      "tags": [
+        "Datasette",
+        "Data Visualization",
+        "SQLite"
+      ],
+      "published_at": "2026-12-25T08:57:27Z",
+      "fetched_at": "2026-12-27T02:21:22Z",
+      "is_curated": true
+    },
     {
       "id": "3c6480f62b15",
       "title": "thanhvannguyendiy-tech/civil3d-mcp-server",
