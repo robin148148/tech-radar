@@ -1,7 +1,197 @@
 {
-  "updated_at": "2026-12-27T02:24:26Z",
-  "count": 370,
+  "updated_at": "2026-12-28T02:48:58Z",
+  "count": 380,
   "items": [
+    {
+      "id": "3ac478ed87ee",
+      "title": "autocad-mcp: Máy chủ MCP điều khiển AutoCAD và sửa file DXF",
+      "url": "https://github.com/C48H74/autocad-mcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 8,
+      "summary_vi": "Máy chủ giao thức MCP (Model Context Protocol) cho phép các trợ lý AI như Claude đọc và chỉnh sửa trực tiếp các bản vẽ đang mở trong AutoCAD hoặc Plant 3D qua giao tiếp COM. Ngoài ra, công cụ còn hỗ trợ biên tập file DXF ở chế độ headless không cần mở giao diện đồ họa.",
+      "use_case_vi": "Tích hợp vào Claude Desktop để tự động bóc tách text, kích thước hoặc sửa đổi hàng loạt layer trên bản vẽ AutoCAD công trình mà không cần thao tác tay.",
+      "tags": [
+        "AutoCAD",
+        "MCP Server",
+        "DXF"
+      ],
+      "published_at": "2026-12-27T22:41:43Z",
+      "fetched_at": "2026-12-28T02:43:16Z",
+      "is_curated": true
+    },
+    {
+      "id": "86e1ec5ab9af",
+      "title": "revit2018-mcp: MCP Server không phụ thuộc cho Autodesk Revit",
+      "url": "https://github.com/qxianhong177-blip/revit2018-mcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 2,
+      "summary_vi": "Máy chủ MCP độc lập không phụ thuộc thư viện ngoài cho Revit, tích hợp 48 công cụ mạnh mẽ từ chuyển đổi CAD thông minh sang BIM, dựng khung bê tông cốt thép đến bố trí thép 3D. Hệ thống còn hỗ trợ quét va chạm tự động và trích xuất bảng tiên lượng BOM ra file CSV.",
+      "use_case_vi": "Tự động hóa quá trình chuyển đổi mặt bằng kết cấu từ CAD 2D sang mô hình Revit 3D và bố trí cốt thép dầm cột theo tiêu chuẩn.",
+      "tags": [
+        "Revit",
+        "BIM",
+        "MCP Server"
+      ],
+      "published_at": "2026-12-27T10:26:32Z",
+      "fetched_at": "2026-12-28T02:43:16Z",
+      "is_curated": true
+    },
+    {
+      "id": "218757b10d9c",
+      "title": "Urban-Cad Civil3D-MCP: Bộ 734 công cụ AI cho AutoCAD và Civil 3D",
+      "url": "https://github.com/nasr95/Urban-Cad_Civil3D-MCP",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 1,
+      "summary_vi": "Dự án MCP server cung cấp thư viện đồ sộ với hơn 700 công cụ tự động hóa dành riêng cho AutoCAD, Civil 3D và Blender. Công cụ giúp các AI client tương tác trực tiếp với đối tượng hạ tầng, bề mặt địa hình và mô hình tuyến giao thông.",
+      "use_case_vi": "Áp dụng để ra lệnh cho trợ lý AI xuất trắc dọc, trắc ngang và tính toán khối lượng đào đắp tự động trong các đồ án thiết kế đường Civil 3D.",
+      "tags": [
+        "Civil 3D",
+        "AutoCAD",
+        "MCP Server"
+      ],
+      "published_at": "2026-12-27T18:52:54Z",
+      "fetched_at": "2026-12-28T02:43:16Z",
+      "is_curated": true
+    },
+    {
+      "id": "b1b1542da472",
+      "title": "Cherry Studio: AI Workspace đa mô hình hỗ trợ kết nối MCP mạnh mẽ",
+      "url": "https://github.com/CherryHQ/cherry-studio",
+      "source": "GitHub",
+      "category": "Phần mềm miễn phí",
+      "score": 8,
+      "stars_or_votes": 54869,
+      "summary_vi": "Ứng dụng máy tính nguồn mở hàng đầu cho phép làm việc với nhiều mô hình AI cùng lúc, xây dựng quy trình tự động hóa với Skills và MCP Server. Ứng dụng cung cấp giao diện trực quan để người dùng kết nối các máy chủ công cụ như AutoCAD MCP hay file hệ thống cục bộ.",
+      "use_case_vi": "Làm giao diện máy trạm trung tâm để kỹ sư kết nối Claude với các MCP server điều khiển AutoCAD, Civil 3D và quản lý tài liệu dự án nội bộ.",
+      "tags": [
+        "Cherry Studio",
+        "MCP Client",
+        "AI Workspace"
+      ],
+      "published_at": "2026-12-28T02:42:27Z",
+      "fetched_at": "2026-12-28T02:43:16Z",
+      "is_curated": true
+    },
+    {
+      "id": "1f596d3d046c",
+      "title": "barocss/cad: Nền tảng CAD chạy trên trình duyệt tích hợp MCP Copilot",
+      "url": "https://github.com/barocss/cad",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 2,
+      "summary_vi": "Hệ thống CAD nền web thuần TypeScript với nhân B-Rep độc lập, không dùng WebAssembly cồng kềnh, kết hợp bộ dựng hình WebGPU tốc độ cao. Dự án tích hợp sẵn trợ lý AI Copilot giao tiếp qua MCP để xem xét thiết kế và tương tác mô hình 3D trực tiếp.",
+      "use_case_vi": "Triển khai nền tảng xem và chỉnh sửa mô hình CAD/BIM trực tuyến nhẹ nhàng trên trình duyệt cho các thành viên công trường mà không cần cài phần mềm nặng.",
+      "tags": [
+        "WebCAD",
+        "WebGPU",
+        "MCP Copilot"
+      ],
+      "published_at": "2026-12-28T02:42:40Z",
+      "fetched_at": "2026-12-28T02:43:16Z",
+      "is_curated": true
+    },
+    {
+      "id": "35164a248374",
+      "title": "ai-cad-dual-engine: Điều khiển song song SolidWorks và AutoCAD bằng AI",
+      "url": "https://github.com/yyzx1010/ai-cad-dual-engine",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 1,
+      "summary_vi": "Công cụ động cơ kép viết bằng C# cho phép các mô hình AI trực tiếp thao tác và vẽ hình theo thời gian thực trên cả SolidWorks và AutoCAD. Phần mềm hỗ trợ kết nối qua cả giao diện dòng lệnh (CLI) lẫn máy chủ MCP.",
+      "use_case_vi": "Cho phép kỹ sư cơ điện/kết cấu mô tả thông số kỹ thuật qua prompt để AI tự sinh bản vẽ chi tiết 2D trong AutoCAD và mô hình chi tiết 3D trong SolidWorks.",
+      "tags": [
+        "AutoCAD",
+        "SolidWorks",
+        "AI CAD"
+      ],
+      "published_at": "2026-12-28T02:07:12Z",
+      "fetched_at": "2026-12-28T02:43:16Z",
+      "is_curated": true
+    },
+    {
+      "id": "fd425b83a338",
+      "title": "Tracely-ai: CI/CD phát hiện và đóng băng lỗi thực thi cho AI Agent",
+      "url": "https://github.com/Jwuthri/Tracely-ai",
+      "source": "GitHub",
+      "category": "Repo/Code",
+      "score": 7,
+      "stars_or_votes": 1116,
+      "summary_vi": "Giải pháp CI/CD chuyên biệt cho AI agent, tự động nhận diện các lỗi vận hành trên môi trường thực tế và chuyển chúng thành các ca kiểm thử hồi quy khép kín (hermetic tests). Nhờ đó, đội ngũ kỹ thuật có thể tái hiện và chặn đứng các lần triển khai mã nguồn gây lỗi trong pipeline mà không tốn chi phí gọi lại API.",
+      "use_case_vi": "Kiểm thử độ ổn định của các AI agent tự động sinh bản vẽ hoặc phân tích mô hình trước khi đẩy cập nhật lên môi trường sản xuất của công ty.",
+      "tags": [
+        "AI Testing",
+        "CI/CD",
+        "Observability"
+      ],
+      "published_at": "2026-12-28T02:43:06Z",
+      "fetched_at": "2026-12-28T02:43:16Z",
+      "is_curated": true
+    },
+    {
+      "id": "cf6fa1146daf",
+      "title": "Tối ưu số vòng lặp AI Agent: Dừng lại ở 2 chu kỳ phản biện",
+      "url": "https://dev.to/gde/how-many-times-should-an-ai-agent-loop-run-two-rounds-and-stop-5bb4",
+      "source": "Dev.to",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 18,
+      "summary_vi": "Bài viết phân tích thực nghiệm dựa trên mô hình nghiên cứu kết hợp phản biện (researcher - critic) và chỉ ra điểm bão hòa về hiệu quả. Kết quả cho thấy vòng lặp thứ hai mang lại phần lớn giá trị cải thiện chất lượng, trong khi vòng thứ ba hầu như không đem lại thông tin mới nhưng tiêu tốn tài nguyên gấp đôi.",
+      "use_case_vi": "Áp dụng để giới hạn số vòng lặp kiểm tra va chạm hoặc rà soát tiêu chuẩn thiết kế của AI agent, giúp tiết kiệm chi phí API và rút ngắn thời gian xử lý.",
+      "tags": [
+        "AI Workflow",
+        "Agent Loop",
+        "Tối ưu chi phí"
+      ],
+      "published_at": "2026-12-25T19:40:55Z",
+      "fetched_at": "2026-12-28T02:43:16Z",
+      "is_curated": true
+    },
+    {
+      "id": "2c7939e3ee41",
+      "title": "Blackbird: Engine mô phỏng khí động học bằng Rust tích hợp CAD và MCP",
+      "url": "https://github.com/Vayu-Dynamics/Blackbird",
+      "source": "GitHub",
+      "category": "Repo/Code",
+      "score": 7,
+      "stars_or_votes": 2,
+      "summary_vi": "Engine mô phỏng vật lý khí động học viết bằng Rust tối ưu cho các tác tử AI, tích hợp sẵn nhân hình học CAD và kiểm thử tự động. Phần mềm cho phép các agent điều khiển toàn bộ quá trình phân tích và tinh chỉnh mô hình từ xa qua CLI và giao thức MCP.",
+      "use_case_vi": "Phục vụ tính toán tải trọng gió và mô phỏng khí động học cho các công trình cầu dây văng hoặc kết cấu mái che đặc biệt qua kịch bản tự động.",
+      "tags": [
+        "Rust",
+        "Khí động học",
+        "Mô phỏng CAD"
+      ],
+      "published_at": "2026-12-28T02:26:55Z",
+      "fetched_at": "2026-12-28T02:43:16Z",
+      "is_curated": true
+    },
+    {
+      "id": "bd28c6e52996",
+      "title": "Xuất bản kho Git qua Hosting tĩnh với Dumb Protocol",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "source": "RSS",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 0,
+      "summary_vi": "Hướng dẫn khai thác 'dumb protocol' cổ điển của Git để lưu trữ và phân phối các kho mã nguồn chỉ đọc hoàn toàn trên các nền tảng web tĩnh thông thường. Cách tiếp cận này giúp đơn giản hóa hạ tầng, giảm chi phí máy chủ và tránh phụ thuộc vào các dịch vụ lưu trữ tập trung.",
+      "use_case_vi": "Tự dựng kho lưu trữ nội bộ miễn phí để chia sẻ các thư viện AutoLISP, macro CAD và script nội bộ an toàn cho các kỹ sư trong phòng thiết kế.",
+      "tags": [
+        "Git",
+        "Static Hosting",
+        "DevOps"
+      ],
+      "published_at": "2026-12-27T12:25:25Z",
+      "fetched_at": "2026-12-28T02:43:16Z",
+      "is_curated": true
+    },
     {
       "id": "0feda606c5df",
       "title": "multiCAD-mcp: Server MCP điều khiển AutoCAD và phần mềm CAD bằng AI",
