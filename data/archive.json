@@ -1,7 +1,159 @@
 {
-  "updated_at": "2026-12-28T02:48:58Z",
-  "count": 380,
+  "updated_at": "2026-12-29T04:36:58Z",
+  "count": 388,
   "items": [
+    {
+      "id": "0463968c5a97",
+      "title": "Archi-MCP – Kết nối AI Agent điều khiển Autodesk Revit 2025",
+      "url": "https://github.com/one-aisama/archi-mcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 11,
+      "summary_vi": "Máy chủ MCP viết bằng C# giúp kết nối trực tiếp các AI agent như Claude Code, Cursor hay Grok vào môi trường Autodesk Revit 2025. Công cụ chuyển hóa các câu lệnh ngôn ngữ tự nhiên thành thao tác tạo lập, truy vấn và chỉnh sửa cấu kiện BIM trong Revit.",
+      "use_case_vi": "Tự động hóa tác vụ dựng hình, trích xuất bảng khối lượng và gắn thông số cấu kiện Revit thông qua prompt của kỹ sư thiết kế.",
+      "tags": [
+        "Revit",
+        "MCP Server",
+        "BIM"
+      ],
+      "published_at": "2026-12-28T15:07:08Z",
+      "fetched_at": "2026-12-29T04:35:26Z",
+      "is_curated": true
+    },
+    {
+      "id": "afe5389cb56c",
+      "title": "OpenBIM Editor – Trình biên tập BIM nguồn mở tích hợp MCP Server",
+      "url": "https://github.com/aks2002aks/openbim-editor",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 7,
+      "summary_vi": "Trình biên tập mô hình BIM trên nền web phát triển bằng lõi Rust và giao diện TypeScript, tích hợp sẵn MCP Server. Cho phép các AI agent như Claude hoặc Gemini đọc hiểu cấu trúc, tự động dựng hình và xuất nhập trực tiếp giữa định dạng Revit và IFC chuẩn mở.",
+      "use_case_vi": "Kết nối trợ lý AI để tự động sinh mô hình kiến trúc cơ bản hoặc kiểm tra nhanh va chạm và cấu trúc file IFC trực tiếp trên trình duyệt.",
+      "tags": [
+        "BIM",
+        "MCP Server",
+        "IFC"
+      ],
+      "published_at": "2026-12-28T10:10:09Z",
+      "fetched_at": "2026-12-29T04:35:26Z",
+      "is_curated": true
+    },
+    {
+      "id": "6a5c49768495",
+      "title": "Open-Zebra – Chuyển đổi tiến độ thi công sang AutoCAD DXF qua MCP",
+      "url": "https://github.com/yqy624/open-zebra",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 3,
+      "summary_vi": "Thư viện Rust hỗ trợ vẽ sơ đồ mạng kép tỉ lệ thời gian (JGJ/T 121) cho tiến độ thi công, tự động đọc dữ liệu từ MS Project (.mpp) hoặc Excel để xuất bản vẽ AutoCAD .dxf. Tích hợp sẵn engine MCP giúp các AI agent trực tiếp phân tích đường găng và tối ưu tiến độ.",
+      "use_case_vi": "Tự động xuất sơ đồ mạng tiến độ thi công chuẩn xác ra bản vẽ DXF để biên tập trực tiếp trên AutoCAD, ZWCAD hoặc Civil 3D.",
+      "tags": [
+        "AutoCAD",
+        "DXF",
+        "Tiến độ thi công"
+      ],
+      "published_at": "2026-12-29T03:10:19Z",
+      "fetched_at": "2026-12-29T04:35:26Z",
+      "is_curated": true
+    },
+    {
+      "id": "6bd91c10882e",
+      "title": "Awesome Construction MCP Servers – Bộ sưu tập MCP cho AEC và CAD",
+      "url": "https://github.com/constructelligence-lab/awesome-construction-mcp-servers",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 1,
+      "summary_vi": "Kho lưu trữ tổng hợp các MCP server chuyên dụng cho ngành xây dựng và phần mềm kiến trúc như Revit, AutoCAD, Archicad, IFC và Procore. Tài liệu đi kèm phân tích kỹ thuật và lưu ý thực chiến, giúp người dùng lựa chọn đúng giải pháp AI agent cho dự án.",
+      "use_case_vi": "Tham chiếu để nhanh chóng thiết lập hệ thống MCP kết nối AI vào hạ tầng CAD/BIM sẵn có của văn phòng thiết kế.",
+      "tags": [
+        "AEC",
+        "MCP Server",
+        "CAD"
+      ],
+      "published_at": "2026-12-28T16:09:23Z",
+      "fetched_at": "2026-12-29T04:35:26Z",
+      "is_curated": true
+    },
+    {
+      "id": "0acba08ea63d",
+      "title": "Bary – Headless CAD Renderer siêu nhẹ bằng Rust tích hợp Slim MCP",
+      "url": "https://github.com/bary-lab/bary",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 1,
+      "summary_vi": "Engine đồ họa 3D/CAD không giao diện viết bằng Rust với dung lượng siêu nhỏ (~3.8 MiB), tối ưu hóa GPU qua WGSL cho tốc độ path-tracing nhanh gấp 2-6 lần Blender Cycles. Hỗ trợ giao thức Slim MCP cực kỳ tiết kiệm token giúp AI agent dễ dàng điều khiển kết xuất hình ảnh 3D kỹ thuật số.",
+      "use_case_vi": "Tích hợp vào pipeline tự động render mô hình 3D công trình từ xa theo lệnh gọi từ AI agent mà không cần mở phần mềm đồ họa nặng.",
+      "tags": [
+        "CAD 3D",
+        "Rust",
+        "Path Tracing"
+      ],
+      "published_at": "2026-12-29T04:34:38Z",
+      "fetched_at": "2026-12-29T04:35:26Z",
+      "is_curated": true
+    },
+    {
+      "id": "6e18aa23e1f0",
+      "title": "HyperFrames – Nền tảng dựng video bằng mã nguồn cho AI Agent",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "source": "GitHub",
+      "category": "Repo/Code",
+      "score": 7,
+      "stars_or_votes": 115782,
+      "summary_vi": "Trình tạo và biên tập video nguồn mở cho phép người dùng mô tả khung hình bằng HTML/CSS và render trực tiếp thành tệp MP4 chất lượng cao. Nền tảng được tối ưu hóa cho các công cụ như Claude Code hoặc Codex tự động biên dịch kịch bản thành video hoàn chỉnh.",
+      "use_case_vi": "Tự động hóa việc tạo video diễn họa tiến độ hoặc video trình chiếu báo cáo dự án kỹ thuật từ dữ liệu tiến độ công trình.",
+      "tags": [
+        "Video Generation",
+        "TypeScript",
+        "Tự động hóa"
+      ],
+      "published_at": "2026-12-29T04:32:41Z",
+      "fetched_at": "2026-12-29T04:35:26Z",
+      "is_curated": true
+    },
+    {
+      "id": "784c761ada16",
+      "title": "Weather-MCP – Bộ 21 công cụ khí tượng và thủy văn cho AI Agent",
+      "url": "https://github.com/weather-mcp/weather-mcp",
+      "source": "GitHub",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 67,
+      "summary_vi": "Máy chủ MCP mã nguồn mở miễn phí cung cấp 21 công cụ dữ liệu thời tiết và môi trường không cần API key, khai thác từ nguồn dữ liệu công của NOAA và Open-Meteo. Hỗ trợ đầy đủ dữ liệu thủy văn sông ngòi, radar thời tiết, cảnh báo thiên tai và chuỗi khí hậu từ năm 1940.",
+      "use_case_vi": "Cung cấp ngữ cảnh khí tượng và lượng mưa lịch sử cho AI agent khi tính toán thủy văn thoát nước hoặc lập biện pháp thi công hạ tầng giao thông.",
+      "tags": [
+        "MCP Server",
+        "Khí tượng",
+        "Thủy văn"
+      ],
+      "published_at": "2026-12-29T04:34:44Z",
+      "fetched_at": "2026-12-29T04:35:26Z",
+      "is_curated": true
+    },
+    {
+      "id": "3ad1b3156142",
+      "title": "Kiểm chuẩn độ dài tối ưu cho file hướng dẫn CLAUDE.md",
+      "url": "https://dev.to/burakboduroglu/how-to-test-whether-your-claudemd-is-too-long-4knh",
+      "source": "Dev.to",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 9,
+      "summary_vi": "Hướng dẫn thực chiến phương pháp đo lường và đánh giá tác động của file CLAUDE.md đối với hiệu năng của AI coding agent. Bài viết cung cấp giải pháp so sánh benchmark giữa các kịch bản không cấu hình, cấu hình tinh gọn và cấu hình chi tiết để tránh làm loãng context.",
+      "use_case_vi": "Tối ưu hóa file quy chuẩn dự án CAD/AutoLISP để Claude Code hiểu đúng tiêu chuẩn thiết kế mà không làm tràn bộ nhớ ngữ cảnh.",
+      "tags": [
+        "Claude Code",
+        "AI Context",
+        "Tối ưu hóa"
+      ],
+      "published_at": "2026-12-26T12:24:05Z",
+      "fetched_at": "2026-12-29T04:35:26Z",
+      "is_curated": true
+    },
     {
       "id": "3ac478ed87ee",
       "title": "autocad-mcp: Máy chủ MCP điều khiển AutoCAD và sửa file DXF",
