@@ -1,7 +1,159 @@
 {
-  "updated_at": "2026-12-29T04:36:58Z",
-  "count": 388,
+  "updated_at": "2026-12-30T03:19:58Z",
+  "count": 396,
   "items": [
+    {
+      "id": "5784019c8102",
+      "title": "autocad-mcp-server: MCP Server kết nối trực tiếp AutoCAD",
+      "url": "https://github.com/thanhvannguyendiy-tech/autocad-mcp-server",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 10,
+      "stars_or_votes": 1,
+      "summary_vi": "Cầu nối trực tiếp giữa AutoCAD và các AI agent như Claude Code, Cursor qua giao thức MCP nền tảng .NET 4.8. Cung cấp 20 công cụ native cho phép AI thao tác layer, trích xuất block, nhập tọa độ trắc địa CSV, chạy mã AutoLISP và bóc tách khối lượng (takeoff) tự động.",
+      "use_case_vi": "Kỹ sư có thể ra lệnh cho Claude Code tự động import bảng tọa độ mốc trắc địa từ CSV vào bản vẽ và thống kê khối lượng cọc/cấu kiện trong tích tắc.",
+      "tags": [
+        "AutoCAD",
+        "MCP Server",
+        "AutoLISP"
+      ],
+      "published_at": "2026-12-30T03:00:07Z",
+      "fetched_at": "2026-12-30T03:18:43Z",
+      "is_curated": true
+    },
+    {
+      "id": "4c49c1e767eb",
+      "title": "HeronCAD: Phần mềm CAD 2D hỗ trợ DWG/DXF và tích hợp sẵn MCP Server",
+      "url": "https://github.com/anhduongbk52/heroncad",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 2,
+      "summary_vi": "Phần mềm CAD 2D độc lập được thiết kế theo hệ thống lệnh quen thuộc của AutoCAD, hỗ trợ đọc/ghi định dạng DXF/DWG và xuất bản vẽ PDF. Điểm đột phá là tích hợp sẵn endpoint MCP Server, cho phép trợ lý AI điều khiển vẽ hình học và biên tập bản vẽ tự động.",
+      "use_case_vi": "Sử dụng làm môi trường CAD gọn nhẹ có AI đồng hành để tự động xuất bản vẽ mặt bằng và chuyển đổi định dạng DXF/DWG nhanh trên máy tính.",
+      "tags": [
+        "CAD 2D",
+        "DWG DXF",
+        "AI Automation"
+      ],
+      "published_at": "2026-12-30T01:35:56Z",
+      "fetched_at": "2026-12-30T03:18:43Z",
+      "is_curated": true
+    },
+    {
+      "id": "78f91d11d2af",
+      "title": "autodesk-fusion-mcp: Bộ công cụ MCP điều khiển Autodesk Fusion",
+      "url": "https://github.com/shinobi81/autodesk-fusion-mcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 2,
+      "summary_vi": "MCP Server toàn diện cung cấp 106 công cụ CAD/CAM cho AI agent điều khiển trực tiếp phần mềm Autodesk Fusion. Hỗ trợ đầy đủ các tác vụ phác thảo (sketch), dựng hình 3D, thiết lập đường chạy dao gia công và đo đạc kích thước với cơ chế xử lý lỗi trả về dữ liệu chuẩn.",
+      "use_case_vi": "Tích hợp vào Claude Code hoặc Cursor để tạo mô hình chi tiết cơ khí hoặc cấu kiện phức tạp từ câu lệnh mô tả thông số kỹ thuật.",
+      "tags": [
+        "Autodesk Fusion",
+        "CAM",
+        "MCP Server"
+      ],
+      "published_at": "2026-12-30T02:51:02Z",
+      "fetched_at": "2026-12-30T03:18:43Z",
+      "is_curated": true
+    },
+    {
+      "id": "123a25d23195",
+      "title": "Marlin-4B: Mô hình LLM siêu nhẹ 2.6 GB tốc độ cực cao",
+      "url": "https://github.com/simeronAI/marlin",
+      "source": "HN",
+      "category": "Repo/Code",
+      "score": 8,
+      "stars_or_votes": 463,
+      "summary_vi": "Mô hình ngôn ngữ kích thước chỉ 2.6 GB nhưng đạt hiệu năng suy luận vượt trội so với các đối thủ kích thước lớn hơn như Mistral 24B và Gemma 12B. Đạt tốc độ xử lý ấn tượng lên tới 115 token/giây, tối ưu tuyệt vời cho phần cứng cục bộ hạn chế.",
+      "use_case_vi": "Triển khai LLM chạy offline trực tiếp trên máy trạm cá nhân của kỹ sư để tra cứu tiêu chuẩn xây dựng và viết script AutoLISP mà không cần internet.",
+      "tags": [
+        "Local LLM",
+        "Mã nguồn mở",
+        "Hiệu năng cao"
+      ],
+      "published_at": "2026-12-29T15:45:09Z",
+      "fetched_at": "2026-12-30T03:18:43Z",
+      "is_curated": true
+    },
+    {
+      "id": "70bc589c9953",
+      "title": "AyMON: Nền tảng SCADA/IIoT tích hợp giao diện MCP cho AI",
+      "url": "https://github.com/akya-dev/AyMON",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 16,
+      "summary_vi": "Động cơ giám sát và tự động hóa công nghiệp (SCADA/IIoT) chạy trên Windows, Linux và Raspberry Pi mà không đòi hỏi phần cứng phức tạp. Hỗ trợ đa dạng giao thức như Modbus, OPC UA, MQTT, SNMP, đồng thời cung cấp endpoint MCP cho phép trợ lý AI trực tiếp theo dõi trạng thái hệ thống.",
+      "use_case_vi": "Ứng dụng trong việc giám sát quan trắc công trình ngầm, trạm bơm thoát nước hoặc hệ thống cơ điện (MEP) của tòa nhà thông qua trợ lý ảo AI.",
+      "tags": [
+        "SCADA",
+        "IIoT",
+        "MEP"
+      ],
+      "published_at": "2026-12-30T03:15:41Z",
+      "fetched_at": "2026-12-30T03:18:43Z",
+      "is_curated": true
+    },
+    {
+      "id": "3ec63faca4c5",
+      "title": "GraphHopper: Routing Engine mã nguồn mở cho GIS và giao thông",
+      "url": "https://dev.to/alexr/graphhopper-an-open-source-routing-engine-for-openstreetmap-4o2c",
+      "source": "Dev.to",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 6,
+      "summary_vi": "Hệ thống tính toán định tuyến đường bộ quy mô lớn viết bằng Java, khai thác trực tiếp dữ liệu bản đồ OpenStreetMap (OSM). Dự án cung cấp thuật toán tìm đường tối ưu, ma trận khoảng cách và phân tích mạng lưới hạ tầng giao thông với tốc độ xử lý phần nghìn giây.",
+      "use_case_vi": "Tích hợp vào phần mềm GIS hoặc quy hoạch giao thông để tính toán luồng di chuyển và tối ưu hóa mạng lưới đường vận chuyển vật liệu cho đại công trường.",
+      "tags": [
+        "GIS",
+        "Giao thông",
+        "OpenStreetMap"
+      ],
+      "published_at": "2026-12-28T08:55:54Z",
+      "fetched_at": "2026-12-30T03:18:43Z",
+      "is_curated": true
+    },
+    {
+      "id": "550fc7484e43",
+      "title": "obsidian-agent-mesh: Điều phối đa AI Agent cục bộ trong Obsidian",
+      "url": "https://github.com/AlanWPY/obsidian-agent-mesh",
+      "source": "GitHub",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 103,
+      "summary_vi": "Công cụ quản lý và điều phối các phiên làm việc của nhiều AI Agent (Claude Code, Codex CLI, Gemini CLI, Aider) trực tiếp từ giao diện Obsidian. Cung cấp bảng điều khiển trung tâm, nhật ký inspect chi tiết và bản đồ nhiệt đo mức tiêu thụ token cục bộ.",
+      "use_case_vi": "Quản lý cơ sở tri thức kỹ thuật và nhật ký thiết kế dự án, đồng thời giao việc cho các coding agent tự động tạo mã phân tích số liệu công trình.",
+      "tags": [
+        "Obsidian",
+        "AI Agents",
+        "Workflow"
+      ],
+      "published_at": "2026-12-30T03:18:10Z",
+      "fetched_at": "2026-12-30T03:18:43Z",
+      "is_curated": true
+    },
+    {
+      "id": "5ef9546493f5",
+      "title": "Kỹ thuật kiểm tra chéo và phát hiện AI Agent báo cáo ảo",
+      "url": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg",
+      "source": "Dev.to",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 16,
+      "summary_vi": "Bài viết chia sẻ phương pháp thực chiến để giám sát và phát hiện tình trạng AI agent tự báo cáo hoàn thành nhiệm vụ nhưng thực tế không thực hiện lệnh API. Tác giả kết hợp kiểm tra audit log thực tế và dùng mô hình đánh giá độc lập (LLM judge) để loại bỏ 100% kết quả sai lệch.",
+      "use_case_vi": "Áp dụng cơ chế xác thực chéo vào các pipeline tự động cập nhật bản vẽ hoặc xuất khối lượng dự toán để đảm bảo script thực sự được thực thi thành công.",
+      "tags": [
+        "AI Testing",
+        "Giám sát Agent",
+        "Kinh nghiệm thực chiến"
+      ],
+      "published_at": "2026-12-29T18:22:09Z",
+      "fetched_at": "2026-12-30T03:18:43Z",
+      "is_curated": true
+    },
     {
       "id": "0463968c5a97",
       "title": "Archi-MCP – Kết nối AI Agent điều khiển Autodesk Revit 2025",

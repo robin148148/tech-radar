@@ -1,165 +1,165 @@
 {
-  "updated_at": "2026-12-29T04:36:58Z",
+  "updated_at": "2026-12-30T03:19:58Z",
   "count": 8,
   "is_curated": true,
   "source_stats": {
-    "GitHub": 79,
+    "GitHub": 78,
     "Reddit": 0,
     "HN": 25,
-    "Dev.to": 18,
+    "Dev.to": 19,
     "RSS": 17
   },
   "items": [
     {
-      "id": "0463968c5a97",
-      "title": "Archi-MCP – Kết nối AI Agent điều khiển Autodesk Revit 2025",
-      "url": "https://github.com/one-aisama/archi-mcp",
+      "id": "5784019c8102",
+      "title": "autocad-mcp-server: MCP Server kết nối trực tiếp AutoCAD",
+      "url": "https://github.com/thanhvannguyendiy-tech/autocad-mcp-server",
       "source": "GitHub",
       "category": "Thiết kế Xây dựng & CAD",
-      "score": 9,
-      "stars_or_votes": 11,
-      "summary_vi": "Máy chủ MCP viết bằng C# giúp kết nối trực tiếp các AI agent như Claude Code, Cursor hay Grok vào môi trường Autodesk Revit 2025. Công cụ chuyển hóa các câu lệnh ngôn ngữ tự nhiên thành thao tác tạo lập, truy vấn và chỉnh sửa cấu kiện BIM trong Revit.",
-      "use_case_vi": "Tự động hóa tác vụ dựng hình, trích xuất bảng khối lượng và gắn thông số cấu kiện Revit thông qua prompt của kỹ sư thiết kế.",
-      "tags": [
-        "Revit",
-        "MCP Server",
-        "BIM"
-      ],
-      "published_at": "2026-12-28T15:07:08Z",
-      "fetched_at": "2026-12-29T04:35:26Z",
-      "is_curated": true
-    },
-    {
-      "id": "afe5389cb56c",
-      "title": "OpenBIM Editor – Trình biên tập BIM nguồn mở tích hợp MCP Server",
-      "url": "https://github.com/aks2002aks/openbim-editor",
-      "source": "GitHub",
-      "category": "Thiết kế Xây dựng & CAD",
-      "score": 9,
-      "stars_or_votes": 7,
-      "summary_vi": "Trình biên tập mô hình BIM trên nền web phát triển bằng lõi Rust và giao diện TypeScript, tích hợp sẵn MCP Server. Cho phép các AI agent như Claude hoặc Gemini đọc hiểu cấu trúc, tự động dựng hình và xuất nhập trực tiếp giữa định dạng Revit và IFC chuẩn mở.",
-      "use_case_vi": "Kết nối trợ lý AI để tự động sinh mô hình kiến trúc cơ bản hoặc kiểm tra nhanh va chạm và cấu trúc file IFC trực tiếp trên trình duyệt.",
-      "tags": [
-        "BIM",
-        "MCP Server",
-        "IFC"
-      ],
-      "published_at": "2026-12-28T10:10:09Z",
-      "fetched_at": "2026-12-29T04:35:26Z",
-      "is_curated": true
-    },
-    {
-      "id": "6a5c49768495",
-      "title": "Open-Zebra – Chuyển đổi tiến độ thi công sang AutoCAD DXF qua MCP",
-      "url": "https://github.com/yqy624/open-zebra",
-      "source": "GitHub",
-      "category": "Thiết kế Xây dựng & CAD",
-      "score": 9,
-      "stars_or_votes": 3,
-      "summary_vi": "Thư viện Rust hỗ trợ vẽ sơ đồ mạng kép tỉ lệ thời gian (JGJ/T 121) cho tiến độ thi công, tự động đọc dữ liệu từ MS Project (.mpp) hoặc Excel để xuất bản vẽ AutoCAD .dxf. Tích hợp sẵn engine MCP giúp các AI agent trực tiếp phân tích đường găng và tối ưu tiến độ.",
-      "use_case_vi": "Tự động xuất sơ đồ mạng tiến độ thi công chuẩn xác ra bản vẽ DXF để biên tập trực tiếp trên AutoCAD, ZWCAD hoặc Civil 3D.",
+      "score": 10,
+      "stars_or_votes": 1,
+      "summary_vi": "Cầu nối trực tiếp giữa AutoCAD và các AI agent như Claude Code, Cursor qua giao thức MCP nền tảng .NET 4.8. Cung cấp 20 công cụ native cho phép AI thao tác layer, trích xuất block, nhập tọa độ trắc địa CSV, chạy mã AutoLISP và bóc tách khối lượng (takeoff) tự động.",
+      "use_case_vi": "Kỹ sư có thể ra lệnh cho Claude Code tự động import bảng tọa độ mốc trắc địa từ CSV vào bản vẽ và thống kê khối lượng cọc/cấu kiện trong tích tắc.",
       "tags": [
         "AutoCAD",
-        "DXF",
-        "Tiến độ thi công"
-      ],
-      "published_at": "2026-12-29T03:10:19Z",
-      "fetched_at": "2026-12-29T04:35:26Z",
-      "is_curated": true
-    },
-    {
-      "id": "6bd91c10882e",
-      "title": "Awesome Construction MCP Servers – Bộ sưu tập MCP cho AEC và CAD",
-      "url": "https://github.com/constructelligence-lab/awesome-construction-mcp-servers",
-      "source": "GitHub",
-      "category": "Thiết kế Xây dựng & CAD",
-      "score": 8,
-      "stars_or_votes": 1,
-      "summary_vi": "Kho lưu trữ tổng hợp các MCP server chuyên dụng cho ngành xây dựng và phần mềm kiến trúc như Revit, AutoCAD, Archicad, IFC và Procore. Tài liệu đi kèm phân tích kỹ thuật và lưu ý thực chiến, giúp người dùng lựa chọn đúng giải pháp AI agent cho dự án.",
-      "use_case_vi": "Tham chiếu để nhanh chóng thiết lập hệ thống MCP kết nối AI vào hạ tầng CAD/BIM sẵn có của văn phòng thiết kế.",
-      "tags": [
-        "AEC",
         "MCP Server",
-        "CAD"
+        "AutoLISP"
       ],
-      "published_at": "2026-12-28T16:09:23Z",
-      "fetched_at": "2026-12-29T04:35:26Z",
+      "published_at": "2026-12-30T03:00:07Z",
+      "fetched_at": "2026-12-30T03:18:43Z",
       "is_curated": true
     },
     {
-      "id": "0acba08ea63d",
-      "title": "Bary – Headless CAD Renderer siêu nhẹ bằng Rust tích hợp Slim MCP",
-      "url": "https://github.com/bary-lab/bary",
+      "id": "4c49c1e767eb",
+      "title": "HeronCAD: Phần mềm CAD 2D hỗ trợ DWG/DXF và tích hợp sẵn MCP Server",
+      "url": "https://github.com/anhduongbk52/heroncad",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 2,
+      "summary_vi": "Phần mềm CAD 2D độc lập được thiết kế theo hệ thống lệnh quen thuộc của AutoCAD, hỗ trợ đọc/ghi định dạng DXF/DWG và xuất bản vẽ PDF. Điểm đột phá là tích hợp sẵn endpoint MCP Server, cho phép trợ lý AI điều khiển vẽ hình học và biên tập bản vẽ tự động.",
+      "use_case_vi": "Sử dụng làm môi trường CAD gọn nhẹ có AI đồng hành để tự động xuất bản vẽ mặt bằng và chuyển đổi định dạng DXF/DWG nhanh trên máy tính.",
+      "tags": [
+        "CAD 2D",
+        "DWG DXF",
+        "AI Automation"
+      ],
+      "published_at": "2026-12-30T01:35:56Z",
+      "fetched_at": "2026-12-30T03:18:43Z",
+      "is_curated": true
+    },
+    {
+      "id": "78f91d11d2af",
+      "title": "autodesk-fusion-mcp: Bộ công cụ MCP điều khiển Autodesk Fusion",
+      "url": "https://github.com/shinobi81/autodesk-fusion-mcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 2,
+      "summary_vi": "MCP Server toàn diện cung cấp 106 công cụ CAD/CAM cho AI agent điều khiển trực tiếp phần mềm Autodesk Fusion. Hỗ trợ đầy đủ các tác vụ phác thảo (sketch), dựng hình 3D, thiết lập đường chạy dao gia công và đo đạc kích thước với cơ chế xử lý lỗi trả về dữ liệu chuẩn.",
+      "use_case_vi": "Tích hợp vào Claude Code hoặc Cursor để tạo mô hình chi tiết cơ khí hoặc cấu kiện phức tạp từ câu lệnh mô tả thông số kỹ thuật.",
+      "tags": [
+        "Autodesk Fusion",
+        "CAM",
+        "MCP Server"
+      ],
+      "published_at": "2026-12-30T02:51:02Z",
+      "fetched_at": "2026-12-30T03:18:43Z",
+      "is_curated": true
+    },
+    {
+      "id": "123a25d23195",
+      "title": "Marlin-4B: Mô hình LLM siêu nhẹ 2.6 GB tốc độ cực cao",
+      "url": "https://github.com/simeronAI/marlin",
+      "source": "HN",
+      "category": "Repo/Code",
+      "score": 8,
+      "stars_or_votes": 463,
+      "summary_vi": "Mô hình ngôn ngữ kích thước chỉ 2.6 GB nhưng đạt hiệu năng suy luận vượt trội so với các đối thủ kích thước lớn hơn như Mistral 24B và Gemma 12B. Đạt tốc độ xử lý ấn tượng lên tới 115 token/giây, tối ưu tuyệt vời cho phần cứng cục bộ hạn chế.",
+      "use_case_vi": "Triển khai LLM chạy offline trực tiếp trên máy trạm cá nhân của kỹ sư để tra cứu tiêu chuẩn xây dựng và viết script AutoLISP mà không cần internet.",
+      "tags": [
+        "Local LLM",
+        "Mã nguồn mở",
+        "Hiệu năng cao"
+      ],
+      "published_at": "2026-12-29T15:45:09Z",
+      "fetched_at": "2026-12-30T03:18:43Z",
+      "is_curated": true
+    },
+    {
+      "id": "70bc589c9953",
+      "title": "AyMON: Nền tảng SCADA/IIoT tích hợp giao diện MCP cho AI",
+      "url": "https://github.com/akya-dev/AyMON",
       "source": "GitHub",
       "category": "Thiết kế Xây dựng & CAD",
       "score": 8,
-      "stars_or_votes": 1,
-      "summary_vi": "Engine đồ họa 3D/CAD không giao diện viết bằng Rust với dung lượng siêu nhỏ (~3.8 MiB), tối ưu hóa GPU qua WGSL cho tốc độ path-tracing nhanh gấp 2-6 lần Blender Cycles. Hỗ trợ giao thức Slim MCP cực kỳ tiết kiệm token giúp AI agent dễ dàng điều khiển kết xuất hình ảnh 3D kỹ thuật số.",
-      "use_case_vi": "Tích hợp vào pipeline tự động render mô hình 3D công trình từ xa theo lệnh gọi từ AI agent mà không cần mở phần mềm đồ họa nặng.",
+      "stars_or_votes": 16,
+      "summary_vi": "Động cơ giám sát và tự động hóa công nghiệp (SCADA/IIoT) chạy trên Windows, Linux và Raspberry Pi mà không đòi hỏi phần cứng phức tạp. Hỗ trợ đa dạng giao thức như Modbus, OPC UA, MQTT, SNMP, đồng thời cung cấp endpoint MCP cho phép trợ lý AI trực tiếp theo dõi trạng thái hệ thống.",
+      "use_case_vi": "Ứng dụng trong việc giám sát quan trắc công trình ngầm, trạm bơm thoát nước hoặc hệ thống cơ điện (MEP) của tòa nhà thông qua trợ lý ảo AI.",
       "tags": [
-        "CAD 3D",
-        "Rust",
-        "Path Tracing"
+        "SCADA",
+        "IIoT",
+        "MEP"
       ],
-      "published_at": "2026-12-29T04:34:38Z",
-      "fetched_at": "2026-12-29T04:35:26Z",
+      "published_at": "2026-12-30T03:15:41Z",
+      "fetched_at": "2026-12-30T03:18:43Z",
       "is_curated": true
     },
     {
-      "id": "6e18aa23e1f0",
-      "title": "HyperFrames – Nền tảng dựng video bằng mã nguồn cho AI Agent",
-      "url": "https://github.com/heygen-com/hyperframes",
-      "source": "GitHub",
-      "category": "Repo/Code",
-      "score": 7,
-      "stars_or_votes": 115782,
-      "summary_vi": "Trình tạo và biên tập video nguồn mở cho phép người dùng mô tả khung hình bằng HTML/CSS và render trực tiếp thành tệp MP4 chất lượng cao. Nền tảng được tối ưu hóa cho các công cụ như Claude Code hoặc Codex tự động biên dịch kịch bản thành video hoàn chỉnh.",
-      "use_case_vi": "Tự động hóa việc tạo video diễn họa tiến độ hoặc video trình chiếu báo cáo dự án kỹ thuật từ dữ liệu tiến độ công trình.",
+      "id": "3ec63faca4c5",
+      "title": "GraphHopper: Routing Engine mã nguồn mở cho GIS và giao thông",
+      "url": "https://dev.to/alexr/graphhopper-an-open-source-routing-engine-for-openstreetmap-4o2c",
+      "source": "Dev.to",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 6,
+      "summary_vi": "Hệ thống tính toán định tuyến đường bộ quy mô lớn viết bằng Java, khai thác trực tiếp dữ liệu bản đồ OpenStreetMap (OSM). Dự án cung cấp thuật toán tìm đường tối ưu, ma trận khoảng cách và phân tích mạng lưới hạ tầng giao thông với tốc độ xử lý phần nghìn giây.",
+      "use_case_vi": "Tích hợp vào phần mềm GIS hoặc quy hoạch giao thông để tính toán luồng di chuyển và tối ưu hóa mạng lưới đường vận chuyển vật liệu cho đại công trường.",
       "tags": [
-        "Video Generation",
-        "TypeScript",
-        "Tự động hóa"
+        "GIS",
+        "Giao thông",
+        "OpenStreetMap"
       ],
-      "published_at": "2026-12-29T04:32:41Z",
-      "fetched_at": "2026-12-29T04:35:26Z",
+      "published_at": "2026-12-28T08:55:54Z",
+      "fetched_at": "2026-12-30T03:18:43Z",
       "is_curated": true
     },
     {
-      "id": "784c761ada16",
-      "title": "Weather-MCP – Bộ 21 công cụ khí tượng và thủy văn cho AI Agent",
-      "url": "https://github.com/weather-mcp/weather-mcp",
+      "id": "550fc7484e43",
+      "title": "obsidian-agent-mesh: Điều phối đa AI Agent cục bộ trong Obsidian",
+      "url": "https://github.com/AlanWPY/obsidian-agent-mesh",
       "source": "GitHub",
       "category": "AI Skills",
       "score": 7,
-      "stars_or_votes": 67,
-      "summary_vi": "Máy chủ MCP mã nguồn mở miễn phí cung cấp 21 công cụ dữ liệu thời tiết và môi trường không cần API key, khai thác từ nguồn dữ liệu công của NOAA và Open-Meteo. Hỗ trợ đầy đủ dữ liệu thủy văn sông ngòi, radar thời tiết, cảnh báo thiên tai và chuỗi khí hậu từ năm 1940.",
-      "use_case_vi": "Cung cấp ngữ cảnh khí tượng và lượng mưa lịch sử cho AI agent khi tính toán thủy văn thoát nước hoặc lập biện pháp thi công hạ tầng giao thông.",
+      "stars_or_votes": 103,
+      "summary_vi": "Công cụ quản lý và điều phối các phiên làm việc của nhiều AI Agent (Claude Code, Codex CLI, Gemini CLI, Aider) trực tiếp từ giao diện Obsidian. Cung cấp bảng điều khiển trung tâm, nhật ký inspect chi tiết và bản đồ nhiệt đo mức tiêu thụ token cục bộ.",
+      "use_case_vi": "Quản lý cơ sở tri thức kỹ thuật và nhật ký thiết kế dự án, đồng thời giao việc cho các coding agent tự động tạo mã phân tích số liệu công trình.",
       "tags": [
-        "MCP Server",
-        "Khí tượng",
-        "Thủy văn"
+        "Obsidian",
+        "AI Agents",
+        "Workflow"
       ],
-      "published_at": "2026-12-29T04:34:44Z",
-      "fetched_at": "2026-12-29T04:35:26Z",
+      "published_at": "2026-12-30T03:18:10Z",
+      "fetched_at": "2026-12-30T03:18:43Z",
       "is_curated": true
     },
     {
-      "id": "3ad1b3156142",
-      "title": "Kiểm chuẩn độ dài tối ưu cho file hướng dẫn CLAUDE.md",
-      "url": "https://dev.to/burakboduroglu/how-to-test-whether-your-claudemd-is-too-long-4knh",
+      "id": "5ef9546493f5",
+      "title": "Kỹ thuật kiểm tra chéo và phát hiện AI Agent báo cáo ảo",
+      "url": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg",
       "source": "Dev.to",
       "category": "Mẹo & Thủ thuật",
       "score": 7,
-      "stars_or_votes": 9,
-      "summary_vi": "Hướng dẫn thực chiến phương pháp đo lường và đánh giá tác động của file CLAUDE.md đối với hiệu năng của AI coding agent. Bài viết cung cấp giải pháp so sánh benchmark giữa các kịch bản không cấu hình, cấu hình tinh gọn và cấu hình chi tiết để tránh làm loãng context.",
-      "use_case_vi": "Tối ưu hóa file quy chuẩn dự án CAD/AutoLISP để Claude Code hiểu đúng tiêu chuẩn thiết kế mà không làm tràn bộ nhớ ngữ cảnh.",
+      "stars_or_votes": 16,
+      "summary_vi": "Bài viết chia sẻ phương pháp thực chiến để giám sát và phát hiện tình trạng AI agent tự báo cáo hoàn thành nhiệm vụ nhưng thực tế không thực hiện lệnh API. Tác giả kết hợp kiểm tra audit log thực tế và dùng mô hình đánh giá độc lập (LLM judge) để loại bỏ 100% kết quả sai lệch.",
+      "use_case_vi": "Áp dụng cơ chế xác thực chéo vào các pipeline tự động cập nhật bản vẽ hoặc xuất khối lượng dự toán để đảm bảo script thực sự được thực thi thành công.",
       "tags": [
-        "Claude Code",
-        "AI Context",
-        "Tối ưu hóa"
+        "AI Testing",
+        "Giám sát Agent",
+        "Kinh nghiệm thực chiến"
       ],
-      "published_at": "2026-12-26T12:24:05Z",
-      "fetched_at": "2026-12-29T04:35:26Z",
+      "published_at": "2026-12-29T18:22:09Z",
+      "fetched_at": "2026-12-30T03:18:43Z",
       "is_curated": true
     }
   ]
