@@ -1,7 +1,159 @@
 {
-  "updated_at": "2026-12-30T03:19:58Z",
-  "count": 396,
+  "updated_at": "2026-12-31T03:30:57Z",
+  "count": 404,
   "items": [
+    {
+      "id": "c5a2606c6af4",
+      "title": "A-M-T: Revit Add-in & Local MCP Server",
+      "url": "https://github.com/abdallahmostafataha6-blip/A-M-T",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 4,
+      "summary_vi": "Tiện ích mở rộng miễn phí dành cho Autodesk Revit kết hợp máy chủ giao thức MCP cục bộ. Công cụ cho phép AI agent kết nối trực tiếp vào mô hình đang mở, tự động chạy lệnh và kiểm tra tự động quy chuẩn thiết kế xây dựng quốc tế.",
+      "use_case_vi": "Dùng kết hợp với Cursor hoặc Claude Desktop để tự động hóa việc kiểm tra xung đột quy chuẩn kiến trúc và xuất dữ liệu từ mô hình BIM Revit.",
+      "tags": [
+        "Revit",
+        "BIM",
+        "MCP Server"
+      ],
+      "published_at": "2026-12-30T20:04:12Z",
+      "fetched_at": "2026-12-31T03:29:43Z",
+      "is_curated": true
+    },
+    {
+      "id": "385c19a396dc",
+      "title": "OmniRoute: Smart LLM Router & Endpoint Hóa Đa Nguồn",
+      "url": "https://github.com/cheaper-inference/OmniRoute",
+      "source": "GitHub",
+      "category": "AI Skills",
+      "score": 8,
+      "stars_or_votes": 98125,
+      "summary_vi": "Cổng định tuyến thông minh mã nguồn mở kết nối hơn 500 nhà cung cấp và hàng trăm mô hình AI miễn phí qua một endpoint duy nhất chuẩn OpenAI. Hệ thống tích hợp tính năng tự động chuyển đổi dự phòng khi hết hạn ngạch, nén token và mã hóa an toàn.",
+      "use_case_vi": "Cấu hình làm proxy trung tâm cho các trợ lý lập trình như Cursor, Claude Code hoặc Cline để tận dụng tối đa token miễn phí mà không bị ngắt quãng công việc.",
+      "tags": [
+        "LLM",
+        "Proxy",
+        "AI Routing"
+      ],
+      "published_at": "2026-12-31T03:29:17Z",
+      "fetched_at": "2026-12-31T03:29:43Z",
+      "is_curated": true
+    },
+    {
+      "id": "8479509107b0",
+      "title": "How LLMs Work: Bản Đồ Trực Quan Về Mô Hình Ngôn Ngữ",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "source": "HN",
+      "category": "Mẹo & Thủ thuật",
+      "score": 8,
+      "stars_or_votes": 799,
+      "summary_vi": "Cẩm nang hướng dẫn dạng tương tác trực quan giải thích chi tiết cách thức vận hành bên dưới của các mô hình ngôn ngữ lớn. Tài liệu mô tả trực quan các khái niệm từ token hóa, ma trận chú ý (attention) đến cơ chế sinh văn bản mà không bị phức tạp hóa bởi toán học.",
+      "use_case_vi": "Thích hợp cho kỹ sư và lập trình viên tìm hiểu bản chất kỹ thuật của LLM nhằm tối ưu hóa prompt và thiết kế workflow AI agent chính xác hơn.",
+      "tags": [
+        "LLM",
+        "Visual Guide",
+        "AI Architecture"
+      ],
+      "published_at": "2026-12-30T16:38:29Z",
+      "fetched_at": "2026-12-31T03:29:43Z",
+      "is_curated": true
+    },
+    {
+      "id": "846ebfac90a0",
+      "title": "ESPHome: Nền Tảng Điều Khiển Vi Điều Khiển Không Cần Code",
+      "url": "https://github.com/esphome/esphome",
+      "source": "GitHub",
+      "category": "Phần mềm miễn phí",
+      "score": 7,
+      "stars_or_votes": 12403,
+      "summary_vi": "Hệ thống quản lý và nạp firmware cho dòng vi điều khiển ESP32 và ESP8266 thông qua các file cấu hình YAML trực quan. Hỗ trợ tích hợp cực nhanh vào các hệ thống tự động hóa và bảng điều khiển nhà thông minh.",
+      "use_case_vi": "Ứng dụng làm các module cảm biến thu thập thông số môi trường, nhiệt độ, độ ẩm tại các trạm đo công trường hoặc phòng server kỹ thuật.",
+      "tags": [
+        "IoT",
+        "ESP32",
+        "Home Automation"
+      ],
+      "published_at": "2026-12-31T03:27:26Z",
+      "fetched_at": "2026-12-31T03:29:43Z",
+      "is_curated": true
+    },
+    {
+      "id": "f5abf5aeb9a8",
+      "title": "Ladybird Web Browser: Bản Alpha Dành Cho Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "source": "HN",
+      "category": "Phần mềm miễn phí",
+      "score": 7,
+      "stars_or_votes": 972,
+      "summary_vi": "Trình duyệt web độc lập mã nguồn mở Ladybird chính thức ra mắt phiên bản thử nghiệm Alpha trên hệ điều hành Windows. Đây là dự án hiếm hoi xây dựng hoàn toàn từ đầu, không phụ thuộc vào mã nguồn của Chromium hay Gecko.",
+      "use_case_vi": "Dùng để kiểm thử khả năng tương thích web chuẩn cho các ứng dụng nội bộ hoặc sử dụng như một môi trường duyệt web độc lập, không theo dõi người dùng.",
+      "tags": [
+        "Browser",
+        "Open Source",
+        "Ladybird"
+      ],
+      "published_at": "2026-12-30T16:50:14Z",
+      "fetched_at": "2026-12-31T03:29:43Z",
+      "is_curated": true
+    },
+    {
+      "id": "3f286b415e79",
+      "title": "changelog-bot v1.0: Tự Động Sinh Changelog Bằng AI",
+      "url": "https://dev.to/necoz/changelog-bot-v100-is-here-1gcl",
+      "source": "Dev.to",
+      "category": "Repo/Code",
+      "score": 7,
+      "stars_or_votes": 68,
+      "summary_vi": "Công cụ dòng lệnh và GitHub Action mã nguồn mở hỗ trợ tổng hợp lịch sử thay đổi phiên bản phần mềm tự động từ commit và pull request. Giúp lập trình viên tinh gọn quy trình CI/CD và duy trì tài liệu phát hành nhất quán.",
+      "use_case_vi": "Áp dụng vào quy trình CI/CD cho các dự án plugin CAD/Revit hoặc kho script AutoLISP nội bộ để tự động cập nhật nhật ký phiên bản khi bàn giao.",
+      "tags": [
+        "GitHub Actions",
+        "Changelog",
+        "CI-CD"
+      ],
+      "published_at": "2026-12-30T17:22:49Z",
+      "fetched_at": "2026-12-31T03:29:43Z",
+      "is_curated": true
+    },
+    {
+      "id": "80fbecf2c799",
+      "title": "dsh-web-search: Tìm Kiếm Web & Dữ Liệu Nghiên Cứu Cho DeepSeek",
+      "url": "https://github.com/fangchenghao/dsh-web-search",
+      "source": "GitHub",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 7,
+      "summary_vi": "Công cụ trích xuất và tìm kiếm dữ liệu web không yêu cầu API key, tối ưu cho DeepSeek Harness và các agent nghiên cứu. Hỗ trợ đồng thời 8 công cụ tìm kiếm và 34 kho tư liệu học thuật chuyên sâu như arXiv.",
+      "use_case_vi": "Gắn vào quy trình agent AI để tự động tra cứu tài liệu khoa học, bài báo kỹ thuật xây dựng và các tiêu chuẩn quốc tế hoàn toàn miễn phí.",
+      "tags": [
+        "Web Search",
+        "DeepSeek",
+        "Research Agent"
+      ],
+      "published_at": "2026-12-31T03:29:36Z",
+      "fetched_at": "2026-12-31T03:29:43Z",
+      "is_curated": true
+    },
+    {
+      "id": "f41edccdecd1",
+      "title": "So Sánh & Chẩn Đoán Lỗi Nền Tảng Tự Triển Khai Self-Hosted",
+      "url": "https://dev.to/thegdsks/best-self-hosted-deployment-platform-for-2027-the-one-that-tells-you-why-it-broke-4n96",
+      "source": "Dev.to",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 5,
+      "summary_vi": "Bài viết phân tích thực chiến so sánh các nền tảng PaaS self-hosted hàng đầu như Coolify, Levelrail, Dokku và Kamal. Điểm nhấn là quy trình bắt lỗi khi quá trình triển khai gặp sự cố và các bước khắc phục cụ thể.",
+      "use_case_vi": "Hữu ích khi xây dựng máy chủ nội bộ (on-premise) của công ty thiết kế để tự host các ứng dụng web quản lý hồ sơ bản vẽ hoặc web service kỹ thuật.",
+      "tags": [
+        "Self-Hosted",
+        "DevOps",
+        "Coolify"
+      ],
+      "published_at": "2026-12-30T16:18:20Z",
+      "fetched_at": "2026-12-31T03:29:43Z",
+      "is_curated": true
+    },
     {
       "id": "5784019c8102",
       "title": "autocad-mcp-server: MCP Server kết nối trực tiếp AutoCAD",
