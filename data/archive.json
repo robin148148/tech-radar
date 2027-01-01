@@ -1,7 +1,140 @@
 {
-  "updated_at": "2026-12-31T03:30:57Z",
-  "count": 404,
+  "updated_at": "2027-01-01T03:38:51Z",
+  "count": 411,
   "items": [
+    {
+      "id": "f72c6b048439",
+      "title": "maiyulao-cad: Công cụ CAD mã nguồn mở tích hợp AI và MCP",
+      "url": "https://github.com/maiyulao-collective/maiyulao-cad",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 10,
+      "stars_or_votes": 1234,
+      "summary_vi": "Dự án CAD mã nguồn mở viết bằng Rust cho phép xem, đo lường và vẽ định dạng DWG/DXF hoàn toàn không cần AutoCAD hay phần mềm thương mại. Hệ thống hỗ trợ tích hợp MCP server để kết nối trực tiếp với LLM (như DeepSeek), hỗ trợ tạo mặt bằng từ câu lệnh, tự động bóc tách khối lượng và kiểm tra sai số kích thước.",
+      "use_case_vi": "Tự động hóa bóc tách khối lượng từ bản vẽ DWG và tích hợp AI agent để rà soát lỗi kích thước trên bản vẽ thi công.",
+      "tags": [
+        "CAD",
+        "DWG",
+        "MCP"
+      ],
+      "published_at": "2027-01-01T03:36:08Z",
+      "fetched_at": "2027-01-01T03:36:50Z",
+      "is_curated": true
+    },
+    {
+      "id": "2552217bbc15",
+      "title": "bim-bridge: Runtime tự động hóa BIM kết nối Revit và AutoCAD",
+      "url": "https://github.com/Sideswipe3751/bim-bridge",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 3,
+      "summary_vi": "Nền tảng runtime độc lập cung cấp các adapter kết nối giữa các AI agent tự động và phần mềm Autodesk Revit, AutoCAD. Công cụ giải quyết rào cản tích hợp, cho phép các mô hình ngôn ngữ lớn điều khiển và tương tác với API thiết kế công trình hai chiều.",
+      "use_case_vi": "Xây dựng AI agent tự động trích xuất thông số mô hình BIM Revit và xuất hồ sơ bản vẽ AutoCAD theo yêu cầu thiết kế.",
+      "tags": [
+        "BIM",
+        "Revit",
+        "AutoCAD"
+      ],
+      "published_at": "2026-12-31T20:04:17Z",
+      "fetched_at": "2027-01-01T03:36:50Z",
+      "is_curated": true
+    },
+    {
+      "id": "7b7963c9427c",
+      "title": "revitoctopus/mcp: Native .NET 10 MCP Server và In-Revit AI Panel",
+      "url": "https://github.com/revitoctopus/mcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 9,
+      "stars_or_votes": 2,
+      "summary_vi": "Giải pháp MCP server viết bằng .NET 10 đi kèm add-in và panel trợ lý AI tích hợp trực tiếp trong giao diện Revit. Cho phép kỹ sư BIM tương tác, truy vấn thuộc tính phần tử và thực thi lệnh mô hình hóa thông qua các LLM hỗ trợ giao thức MCP.",
+      "use_case_vi": "Triển khai trợ lý AI nội bộ ngay trong Revit để tra cứu cấu kiện, kiểm tra tham số Family và sinh hình học tự động.",
+      "tags": [
+        "Revit",
+        "MCP Server",
+        "BIM"
+      ],
+      "published_at": "2027-01-01T03:06:32Z",
+      "fetched_at": "2027-01-01T03:36:50Z",
+      "is_curated": true
+    },
+    {
+      "id": "a760a239af0b",
+      "title": "elixcee: Tự động hóa bảng tính Excel không cần cài Office bằng Rust và Python",
+      "url": "https://github.com/kent-tokyo/elixcee",
+      "source": "GitHub",
+      "category": "Repo/Code",
+      "score": 8,
+      "stars_or_votes": 7,
+      "summary_vi": "Thư viện headless cho phép chỉnh sửa tệp .xlsx/.xlsm, tính toán lại công thức kỹ thuật phức tạp và chạy chẩn đoán mã VBA mà không cần cài đặt Microsoft Excel. Được viết bằng Rust hiệu năng cao với binding Python tiện dụng cho việc tích hợp vào pipeline xử lý dữ liệu.",
+      "use_case_vi": "Chạy tự động các bảng tính kết cấu, bảng tra thủy văn hoặc dự toán chi phí xây dựng trên server Linux/Docker trong quy trình CI/CD.",
+      "tags": [
+        "Excel",
+        "Rust",
+        "Python"
+      ],
+      "published_at": "2027-01-01T03:34:58Z",
+      "fetched_at": "2027-01-01T03:36:50Z",
+      "is_curated": true
+    },
+    {
+      "id": "d41d09cfdd54",
+      "title": "EngineerAgent: AI Agent thiết kế kỹ thuật kết nối AutoCAD và SolidWorks",
+      "url": "https://github.com/ptq0422/EngineerAgent",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 1,
+      "summary_vi": "Hệ thống AI kỹ sư thiết kế kết hợp suy luận mô hình ngôn ngữ lớn với đồ thị tri thức kỹ thuật và giao thức gọi công cụ MCP. Nền tảng tự động hóa toàn diện từ bước hiểu yêu cầu kỹ thuật tự nhiên đến xuất bản vẽ 2D trong AutoCAD và dựng khối 3D trên SolidWorks.",
+      "use_case_vi": "Tự động sinh bản vẽ kỹ thuật 2D chuẩn AutoCAD và dựng mô hình chi tiết cơ điện, kết cấu từ thông số đầu vào.",
+      "tags": [
+        "AutoCAD",
+        "AI Agent",
+        "SolidWorks"
+      ],
+      "published_at": "2026-12-31T16:01:36Z",
+      "fetched_at": "2027-01-01T03:36:50Z",
+      "is_curated": true
+    },
+    {
+      "id": "716bb1da2d4d",
+      "title": "unkernel: Nhân Linux thực thi trực tiếp trên WebAssembly",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "source": "RSS",
+      "category": "Repo/Code",
+      "score": 8,
+      "stars_or_votes": 0,
+      "summary_vi": "Dự án biên dịch nhân Linux thực tế sang môi trường WebAssembly (WASM), được phát triển bởi Pooya Parsa từ UnJS/Nitro. Thay vì giả lập cồng kềnh toàn bộ phần cứng, unkernel cung cấp một môi trường thực thi Linux siêu nhẹ chạy an toàn trên trình duyệt hoặc Node.js.",
+      "use_case_vi": "Tạo môi trường sandbox chạy các script Python và tiện ích CLI xử lý dữ liệu trắc địa, GIS ngay trên ứng dụng web người dùng.",
+      "tags": [
+        "WebAssembly",
+        "Linux",
+        "WASM"
+      ],
+      "published_at": "2026-12-31T23:47:39Z",
+      "fetched_at": "2027-01-01T03:36:50Z",
+      "is_curated": true
+    },
+    {
+      "id": "08072cb52d65",
+      "title": "agents-remember: Quản lý bộ nhớ và kiểm soát chủ đích cho AI Coding Agent",
+      "url": "https://github.com/Foxfire1st/agents-remember",
+      "source": "GitHub",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 47,
+      "summary_vi": "Hệ thống kiểm soát bộ nhớ cho AI agent phát triển phần mềm được neo chặt vào Git và cây cú pháp Tree-sitter. Công cụ đóng vai trò MCP server cho Claude Code và Codex, tự động chặn agent sửa đổi mã nguồn trái với các quyết định kiến trúc và bất biến kỹ thuật đã đề ra.",
+      "use_case_vi": "Cố định các quy chuẩn lập trình AutoLISP, plugin Revit và logic tính toán kết cấu khi giao cho Claude Code refactor mã nguồn dự án.",
+      "tags": [
+        "MCP Server",
+        "AI Agent",
+        "Git"
+      ],
+      "published_at": "2027-01-01T03:36:38Z",
+      "fetched_at": "2027-01-01T03:36:50Z",
+      "is_curated": true
+    },
     {
       "id": "c5a2606c6af4",
       "title": "A-M-T: Revit Add-in & Local MCP Server",
