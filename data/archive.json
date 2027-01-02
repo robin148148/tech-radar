@@ -1,7 +1,140 @@
 {
-  "updated_at": "2027-01-01T03:38:51Z",
-  "count": 411,
+  "updated_at": "2027-01-02T03:12:50Z",
+  "count": 418,
   "items": [
+    {
+      "id": "106174bc0458",
+      "title": "SageThumbs-2k",
+      "url": "https://github.com/LunarWerxs/SageThumbs-2k",
+      "source": "GitHub",
+      "category": "Phần mềm miễn phí",
+      "score": 8,
+      "stars_or_votes": 913,
+      "summary_vi": "Tiện ích mở rộng Windows Explorer viết bằng Rust giúp hiển thị ảnh thu nhỏ (thumbnail) và xem trước nhanh cho hơn 520 định dạng tệp, bao gồm các tệp CAD và mô hình 3D. Phần mềm còn hỗ trợ chuyển đổi định dạng hàng loạt, trích xuất OCR và tích hợp giao thức MCP cho các tác vụ AI.",
+      "use_case_vi": "Giúp kỹ sư xem nhanh nội dung tệp CAD và khối 3D trực tiếp trong File Explorer mà không cần chờ khởi động các phần mềm đồ họa nặng.",
+      "tags": [
+        "Thumbnail",
+        "CAD",
+        "Windows"
+      ],
+      "published_at": "2027-01-02T03:09:58Z",
+      "fetched_at": "2027-01-02T03:11:51Z",
+      "is_curated": true
+    },
+    {
+      "id": "676a053be939",
+      "title": "Microsoft TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "source": "HN",
+      "category": "AI Skills",
+      "score": 8,
+      "stars_or_votes": 709,
+      "summary_vi": "Dự án mã nguồn mở của Microsoft nghiên cứu tạo dựng mô hình 3D chất lượng cao từ ảnh đơn lẻ hoặc văn bản với cấu trúc lưới bề mặt chuẩn xác. Mô hình xuất ra các tệp asset 3D kèm vân bề mặt có thể đưa trực tiếp vào phần mềm thiết kế và diễn họa không gian.",
+      "use_case_vi": "Tạo nhanh các khối vật thể 3D và chi tiết phối cảnh từ ảnh chụp hiện trường để đưa vào mô hình kiến trúc hoặc sa bàn số.",
+      "tags": [
+        "3D AI",
+        "Mesh",
+        "Microsoft"
+      ],
+      "published_at": "2027-01-01T17:06:58Z",
+      "fetched_at": "2027-01-02T03:11:51Z",
+      "is_curated": true
+    },
+    {
+      "id": "5b6dedcb3865",
+      "title": "Performance Prompts (Brendan Gregg)",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "source": "HN",
+      "category": "Mẹo & Thủ thuật",
+      "score": 8,
+      "stars_or_votes": 362,
+      "summary_vi": "Tập hợp các mẫu prompt chuyên sâu của chuyên gia hiệu năng Brendan Gregg nhằm khai thác LLM phân tích hiệu năng hệ thống và hạ tầng máy chủ. Bài viết chỉ ra cách cung cấp dữ liệu profile, metric và biểu đồ flamegraph để AI chẩn đoán đúng điểm nghẽn kỹ thuật thay vì phỏng đoán chung chung.",
+      "use_case_vi": "Sử dụng prompt chuẩn để phối hợp cùng AI gỡ lỗi quá tải phần cứng trên các máy chủ GIS hoặc máy trạm render BIM.",
+      "tags": [
+        "Performance",
+        "Prompting",
+        "Linux"
+      ],
+      "published_at": "2026-12-31T12:15:39Z",
+      "fetched_at": "2027-01-02T03:11:51Z",
+      "is_curated": true
+    },
+    {
+      "id": "3087af1c2ab5",
+      "title": "cad-deliver-mcp",
+      "url": "https://github.com/27painter/cad-deliver-mcp",
+      "source": "GitHub",
+      "category": "Thiết kế Xây dựng & CAD",
+      "score": 8,
+      "stars_or_votes": 2,
+      "summary_vi": "Bộ công cụ CLI và MCP Server kiểm soát chất lượng bản vẽ CAD trước khi bàn giao mà không yêu cầu cài đặt phần mềm AutoCAD. Hệ thống tự động kiểm tra quy chuẩn phân lớp, đối tượng đồ họa ngoại tuyến theo tiêu chuẩn kỹ thuật rồi mới thực hiện commit dữ liệu.",
+      "use_case_vi": "Tích hợp vào quy trình CI/CD hoặc làm công cụ cho AI Agent tự động thẩm tra lỗi quy chuẩn bản vẽ DWG/DXF trước khi xuất hồ sơ giao nộp.",
+      "tags": [
+        "CAD",
+        "MCP",
+        "KiemTraBanVe"
+      ],
+      "published_at": "2027-01-02T02:30:25Z",
+      "fetched_at": "2027-01-02T03:11:51Z",
+      "is_curated": true
+    },
+    {
+      "id": "295548e2b100",
+      "title": "Tự động hóa Subdomain với localhost",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "source": "HN",
+      "category": "Mẹo & Thủ thuật",
+      "score": 7,
+      "stars_or_votes": 901,
+      "summary_vi": "Bài viết phân tích chuẩn RFC 6761 cho phép mọi tên miền con dạng *.localhost tự động phân giải về địa chỉ loopback 127.0.0.1 trên hệ điều hành và trình duyệt hiện đại. Kỹ thuật này loại bỏ hoàn toàn việc chỉnh sửa thủ công tệp hosts hoặc dựng DNS server nội bộ khi chạy thử nghiệm ứng dụng.",
+      "use_case_vi": "Thiết lập nhanh môi trường kiểm thử cho các dịch vụ web CAD nội bộ và bản đồ GIS đa tenant trên máy cá nhân một cách gọn gàng.",
+      "tags": [
+        "WebDev",
+        "Localhost",
+        "Networking"
+      ],
+      "published_at": "2027-01-01T12:46:10Z",
+      "fetched_at": "2027-01-02T03:11:51Z",
+      "is_curated": true
+    },
+    {
+      "id": "b7dca754d5ea",
+      "title": "mcpcast",
+      "url": "https://github.com/zhaizhoux/mcpcast",
+      "source": "GitHub",
+      "category": "Repo/Code",
+      "score": 7,
+      "stars_or_votes": 1,
+      "summary_vi": "Công cụ dòng lệnh bằng Go cho phép định nghĩa cấu hình MCP Server một lần duy nhất rồi tự động biên dịch sang định dạng tương thích với Claude Code, Cursor, VS Code, Windsurf và Codex. Tiện ích còn tích hợp bộ kiểm toán an toàn 7 quy tắc nhằm phát hiện rò rỉ khóa bí mật và lệch cấu hình môi trường.",
+      "use_case_vi": "Chuẩn hóa và đồng bộ cấu hình các MCP Server kết nối công cụ CAD và cơ sở dữ liệu nội bộ cho toàn bộ kỹ sư dùng nhiều IDE AI khác nhau.",
+      "tags": [
+        "MCP",
+        "DevTools",
+        "CLI"
+      ],
+      "published_at": "2027-01-02T03:11:48Z",
+      "fetched_at": "2027-01-02T03:11:51Z",
+      "is_curated": true
+    },
+    {
+      "id": "aafb8bd68d2a",
+      "title": "2026 in LLMs: The Year of Tools in a Loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "source": "RSS",
+      "category": "AI Skills",
+      "score": 7,
+      "stars_or_votes": 0,
+      "summary_vi": "Bài viết phân tích sâu sắc của Simon Willison về bước chuyển dịch then chốt của AI từ mô hình tạo sinh văn bản sang tác tử chạy công cụ trong vòng lặp khép kín. Tác giả tổng kết cách các AI agent tương tác trực tiếp với dòng lệnh và API để tự động thực thi các tác vụ kỹ thuật phức tạp.",
+      "use_case_vi": "Định hướng kiến trúc để xây dựng các agent AI tự động hóa chuỗi tác vụ xử lý bản vẽ và tính toán khối lượng kỹ thuật.",
+      "tags": [
+        "AI Agents",
+        "LLM",
+        "ToolCalling"
+      ],
+      "published_at": "2027-01-01T23:58:18Z",
+      "fetched_at": "2027-01-02T03:11:51Z",
+      "is_curated": true
+    },
     {
       "id": "f72c6b048439",
       "title": "maiyulao-cad: Công cụ CAD mã nguồn mở tích hợp AI và MCP",
